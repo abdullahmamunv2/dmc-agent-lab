@@ -1,0 +1,28 @@
+{
+  "id": "r20261128-064132-476e",
+  "name": "selected-within-block",
+  "group": "permutation",
+  "agent": "Research Engineer",
+  "command": "~/dmc-agent-labrun/.venv/bin/python -u scripts/wait_ready.py --stage permutation \u0026\u0026 ~/dmc-agent-labrun/.venv/bin/python -u scripts/permutation.py --scheme within_block --jobs 4",
+  "params": {
+    "scheme": "within_block",
+    "step": "permutation"
+  },
+  "seed": 0,
+  "status": "running",
+  "started": "2026-11-28T06:41:32.269982-06:00",
+  "code": "git:cf20fef1d134+untracked:bdeb282954d5035f",
+  "data": {
+    "~/dmc-agent-labrun/SpectroFood_dataset.csv": "9b4606da713a5229c352bd16e0fb8d1c3e5e0c7ef2984a2bf1fc49d682295204",
+    "~/dmc-agent-labrun/lab-review/experiments/frozen": "ed666f406f073cb08bab44c42560f257825ae58142388f712b62de6759717608"
+  },
+  "env": "0d561b29072c50333a430e9cedb8a596d05a5ba75de861733f50cb361aeb5fc3",
+  "threads": 1,
+  "device": "mps",
+  "pipeline": [
+    "wait for selection",
+    "observed",
+    "permutations",
+    "p-value"
+  ]
+}

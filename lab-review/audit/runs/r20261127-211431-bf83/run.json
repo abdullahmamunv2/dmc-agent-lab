@@ -1,0 +1,26 @@
+{
+  "id": "r20261127-211431-bf83",
+  "name": "extract notebook code + text outputs",
+  "group": "prepare",
+  "agent": "Research Engineer",
+  "command": "~/dmc-agent-labrun/.venv/bin/python scripts/extract_notebooks.py",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-27T21:14:31.874437-06:00",
+  "ended": "2026-11-27T21:14:33.315178-06:00",
+  "wall_s": 1.44,
+  "code": "git:cf20fef1d134+untracked:c648e1b6ba6a1261",
+  "env": "0d561b29072c50333a430e9cedb8a596d05a5ba75de861733f50cb361aeb5fc3",
+  "metrics": {
+    "Manual_training_ipynb_n_cells": 5,
+    "Manual_training_ipynb_n_code_cells": 4,
+    "final_trial_ipynb_n_cells": 32,
+    "final_trial_ipynb_n_code_cells": 22
+  },
+  "threads": 8,
+  "device": "mps",
+  "pipeline": [
+    "read notebooks",
+    "write extracts"
+  ]
+}

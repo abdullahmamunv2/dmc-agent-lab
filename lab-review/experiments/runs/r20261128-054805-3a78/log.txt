@@ -1,0 +1,9 @@
+RUN_PROGRESS 1/1 fold
+RUN_METRIC fold_rmse=0.13325 step=1
+  fold 0: n_train=96 n_test=104 inner=0.14037 cfg={'spectral': 'sg2_w15_p2_d2', 'target': 'log', 'lr': 0.0003463964459891804, 'weight_decay': 1.4584585665958887e-06, 'epochs': 100, 'dropout': 0, 'batch': 16, 'optimizer': 'adam', 'loss': 'mse', 'early_stopping': False}
+RUN_METRIC rmse=0.13325
+{
+ "rmse": 0.13324714091264817,
+ "oracle_rmse": 0.10005985728339112,
+ "wall_s": 85.53323221206665
+}

@@ -1,0 +1,63 @@
+# Check of REVIEW.md: NOT PASSED
+
+- Numbers: 48 checked, 0 measured (match a run), 0 reported (match verified evidence of a cited paper)
+- Citations: 8, to 6 papers
+- Figures: 0
+- Checks run: numbers, citations, figures
+
+## Must fix
+
+- [numbers] 10.1016 matches no run's metrics: "Earlier text, kept for the record: **The dataset is confirmed, but its structure is not documented.** `SpectroFood_dataset.csv` is the public SpectroFood met…"
+- [numbers] 2024.110040 matches no run's metrics: "Earlier text, kept for the record: **The dataset is confirmed, but its structure is not documented.** `SpectroFood_dataset.csv` is the public SpectroFood met…"
+- [numbers] 10.5281 matches no run's metrics: "Earlier text, kept for the record: **The dataset is confirmed, but its structure is not documented.** `SpectroFood_dataset.csv` is the public SpectroFood met…"
+- [numbers] 10.5281 matches no run's metrics: "Earlier text, kept for the record: **The dataset is confirmed, but its structure is not documented.** `SpectroFood_dataset.csv` is the public SpectroFood met…"
+- [numbers] 0.80 matches no run's metrics: "If the 250 rows are 50 mushrooms each measured at 5 stages, a shuffled 5-fold CV leaks mushroom identity between folds, and the team's R² ≈ 0.80 is optimi…"
+- [numbers] 0.868 matches no run's metrics: "But on what are very likely the same 250 mushrooms, Yang 2025 report, on a random held-out validation set, a best tungsten-halogen model of "R p ² of 0.868,…"
+- [numbers] 10.69 matches no run's metrics: "But on what are very likely the same 250 mushrooms, Yang 2025 report, on a random held-out validation set, a best tungsten-halogen model of "R p ² of 0.868,…"
+- [numbers] 0.972 matches no run's metrics: "But on what are very likely the same 250 mushrooms, Yang 2025 report, on a random held-out validation set, a best tungsten-halogen model of "R p ² of 0.868,…"
+- [numbers] 4.70 matches no run's metrics: "But on what are very likely the same 250 mushrooms, Yang 2025 report, on a random held-out validation set, a best tungsten-halogen model of "R p ² of 0.868,…"
+- [numbers] 0.868 matches no run's metrics: "SpectroFood lists 245 W halogen lighting, so the halogen figure (0.868 / 10.69 % moisture, the same scale as DM points) is the number to compare with."
+- [numbers] 10.69 matches no run's metrics: "SpectroFood lists 245 W halogen lighting, so the halogen figure (0.868 / 10.69 % moisture, the same scale as DM points) is the number to compare with."
+- [numbers] 0.80 matches no run's metrics: "The team's CNN (R² ≈ 0.80, RMSE ≈ 12 DM points) is below it, and its PLSR is further below."
+- [numbers] 4.1 matches no run's metrics and no verified evidence of malounas2024spectrofood: "| Camera | "SpecimIQ for mushroom", 25 cm from the sample (Table 1), with 245 W Specim halogen lighting (§4.1.1) | [@malounas2024spectrofood] Specs table [W…"
+- [numbers] 998.04 matches no run's metrics and no verified evidence of malounas2024spectrofood: "| Mushroom measurements and bands | Table 2: 250 measurements, 400–998 nm, 204 bands, FWHM 7 nm. This matches the team's CSV, whose header runs from 400 to…"
+- [numbers] 100% matches no run's metrics: "| Reference method | Samples were weighed fresh, then oven-dried in a convective air dryer to constant mass. "One moisture content value (% wet basis (w.b.))…"
+- [numbers] 4.2 matches no run's metrics: "| Reference method | Samples were weighed fresh, then oven-dried in a convective air dryer to constant mass. "One moisture content value (% wet basis (w.b.))…"
+- [numbers] 4.3 matches no run's metrics: "| Spectra preparation | Mean spectra; dead pixels and spikes removed by fixed thresholds; background removed by manual segmentation or Otsu | §4.3 [W PMC] |"
+- [numbers] 2.1 matches no run's metrics: "Yang 2025 (§2.1–2.3, [W]) fills the gap: 250 distinct *A. bisporus* (cap 5 ± 0.5 cm, Dublin farm), stored on a lab shelf at 22 °C for 11 days, about 50 …"
+- [numbers] 2.3 matches no run's metrics: "Yang 2025 (§2.1–2.3, [W]) fills the gap: 250 distinct *A. bisporus* (cap 5 ± 0.5 cm, Dublin farm), stored on a lab shelf at 22 °C for 11 days, about 50 …"
+- [numbers] 0.5 matches no run's metrics: "Yang 2025 (§2.1–2.3, [W]) fills the gap: 250 distinct *A. bisporus* (cap 5 ± 0.5 cm, Dublin farm), stored on a lab shelf at 22 °C for 11 days, about 50 …"
+- [numbers] 0.085 matches no run's metrics: "The team's CSV stores it as a fraction (for example M1 = 0.085), so an RMSE of 0.12 g/g equals 12 percentage points of DM."
+- [numbers] 0.12 matches no run's metrics: "The team's CSV stores it as a fraction (for example M1 = 0.085), so an RMSE of 0.12 g/g equals 12 percentage points of DM."
+- [numbers] 0.0137 matches no run's metrics and no verified evidence of malounas2024evaluation: "| Malounas et al. 2024, *Biosystems Eng.* 247:153-161 [@malounas2024evaluation] | SpectroFood apple, broccoli and leek, n = 779 (**no mushroom**) | PLS vs AR…"
+- [numbers] 0.0140 matches no run's metrics and no verified evidence of malounas2024evaluation: "| Malounas et al. 2024, *Biosystems Eng.* 247:153-161 [@malounas2024evaluation] | SpectroFood apple, broccoli and leek, n = 779 (**no mushroom**) | PLS vs AR…"
+- [numbers] 0.77 matches no run's metrics and no verified evidence of walsh2024evaluation: "| Walsh et al. 2024 [@walsh2024evaluation] | Mango DM, NIR | CNN vs ANN vs PLS on identical splits | Independent test set + new-season test | Benchmark RMSEP…"
+- [numbers] 1.18 matches no run's metrics and no verified evidence of walsh2024evaluation: "| Walsh et al. 2024 [@walsh2024evaluation] | Mango DM, NIR | CNN vs ANN vs PLS on identical splits | Independent test set + new-season test | Benchmark RMSEP…"
+- [numbers] 2.62 matches no run's metrics and no verified evidence of walsh2024evaluation: "| Walsh et al. 2024 [@walsh2024evaluation] | Mango DM, NIR | CNN vs ANN vs PLS on identical splits | Independent test set + new-season test | Benchmark RMSEP…"
+- [numbers] 1.87 matches no run's metrics and no verified evidence of walsh2024evaluation: "| Walsh et al. 2024 [@walsh2024evaluation] | Mango DM, NIR | CNN vs ANN vs PLS on identical splits | Independent test set + new-season test | Benchmark RMSEP…"
+- [numbers] 0.972 matches no run's metrics and no verified evidence of yang2025deep: "| Yang, Zhao & Argyropoulos 2025 [@yang2025deep] | 250 *A. bisporus*, Specim IQ, LED and tungsten-halogen (TH) light; very likely the SpectroFood mushroom se…"
+- [numbers] 4.70 matches no run's metrics and no verified evidence of yang2025deep: "| Yang, Zhao & Argyropoulos 2025 [@yang2025deep] | 250 *A. bisporus*, Specim IQ, LED and tungsten-halogen (TH) light; very likely the SpectroFood mushroom se…"
+- [numbers] 6.29 matches no run's metrics and no verified evidence of yang2025deep: "| Yang, Zhao & Argyropoulos 2025 [@yang2025deep] | 250 *A. bisporus*, Specim IQ, LED and tungsten-halogen (TH) light; very likely the SpectroFood mushroom se…"
+- [numbers] 0.977 matches no run's metrics and no verified evidence of yang2025deep: "| Yang, Zhao & Argyropoulos 2025 [@yang2025deep] | 250 *A. bisporus*, Specim IQ, LED and tungsten-halogen (TH) light; very likely the SpectroFood mushroom se…"
+- [numbers] 4.27 matches no run's metrics and no verified evidence of yang2025deep: "| Yang, Zhao & Argyropoulos 2025 [@yang2025deep] | 250 *A. bisporus*, Specim IQ, LED and tungsten-halogen (TH) light; very likely the SpectroFood mushroom se…"
+- [numbers] 0.868 matches no run's metrics and no verified evidence of yang2025deep: "| Yang, Zhao & Argyropoulos 2025 [@yang2025deep] | 250 *A. bisporus*, Specim IQ, LED and tungsten-halogen (TH) light; very likely the SpectroFood mushroom se…"
+- [numbers] 10.69 matches no run's metrics and no verified evidence of yang2025deep: "| Yang, Zhao & Argyropoulos 2025 [@yang2025deep] | 250 *A. bisporus*, Specim IQ, LED and tungsten-halogen (TH) light; very likely the SpectroFood mushroom se…"
+- [numbers] 2.75 matches no run's metrics and no verified evidence of yang2025deep: "| Yang, Zhao & Argyropoulos 2025 [@yang2025deep] | 250 *A. bisporus*, Specim IQ, LED and tungsten-halogen (TH) light; very likely the SpectroFood mushroom se…"
+- [numbers] 10.1007 matches no run's metrics: "These were found in search but not added or read: Taghizadeh et al. 2009 (*Agaricus* moisture HSI, doi 10.1007/s11694-009-9088-y), Lin, Xu & Sun 2019 (NIR-HS…"
+- [numbers] 1.800 matches no run's metrics: "- Reiter et al. 2026, a multi-dataset NIR benchmark under one protocol: "TabPFN-opt achieves the best average rank (1.800), followed by Ridge (3.075), Catboo…"
+- [numbers] 3.075 matches no run's metrics: "- Reiter et al. 2026, a multi-dataset NIR benchmark under one protocol: "TabPFN-opt achieves the best average rank (1.800), followed by Ridge (3.075), Catboo…"
+- [numbers] 3.650 matches no run's metrics: "- Reiter et al. 2026, a multi-dataset NIR benchmark under one protocol: "TabPFN-opt achieves the best average rank (1.800), followed by Ridge (3.075), Catboo…"
+- [numbers] 3.875 matches no run's metrics: "- Reiter et al. 2026, a multi-dataset NIR benchmark under one protocol: "TabPFN-opt achieves the best average rank (1.800), followed by Ridge (3.075), Catboo…"
+- [numbers] 4.050 matches no run's metrics: "- Reiter et al. 2026, a multi-dataset NIR benchmark under one protocol: "TabPFN-opt achieves the best average rank (1.800), followed by Ridge (3.075), Catboo…"
+- [numbers] 4.550 matches no run's metrics: "- Reiter et al. 2026, a multi-dataset NIR benchmark under one protocol: "TabPFN-opt achieves the best average rank (1.800), followed by Ridge (3.075), Catboo…"
+- [numbers] 0.80 matches no run's metrics: "The team reports CNN R² ≈ 0.80–0.82 and RMSE ≈ 0.12 g/g, against PLSR R² ≈ 0.68–0.73, from shuffled 5-fold CV on N = 213 (README)."
+- [numbers] 0.82 matches no run's metrics: "The team reports CNN R² ≈ 0.80–0.82 and RMSE ≈ 0.12 g/g, against PLSR R² ≈ 0.68–0.73, from shuffled 5-fold CV on N = 213 (README)."
+- [numbers] 0.12 matches no run's metrics: "The team reports CNN R² ≈ 0.80–0.82 and RMSE ≈ 0.12 g/g, against PLSR R² ≈ 0.68–0.73, from shuffled 5-fold CV on N = 213 (README)."
+- [numbers] 0.68 matches no run's metrics: "The team reports CNN R² ≈ 0.80–0.82 and RMSE ≈ 0.12 g/g, against PLSR R² ≈ 0.68–0.73, from shuffled 5-fold CV on N = 213 (README)."
+- [numbers] 0.73 matches no run's metrics: "The team reports CNN R² ≈ 0.80–0.82 and RMSE ≈ 0.12 g/g, against PLSR R² ≈ 0.68–0.73, from shuffled 5-fold CV on N = 213 (README)."
+- [citations] [@desandros2025sparse] is cited but the project has no library: search and add it with the papers tool
+- [citations] [@malounas2024evaluation] is cited but the project has no library: search and add it with the papers tool
+- [citations] [@malounas2024spectrofood] is cited but the project has no library: search and add it with the papers tool
+- [citations] [@meena2024noninvasive] is cited but the project has no library: search and add it with the papers tool
+- [citations] [@walsh2024evaluation] is cited but the project has no library: search and add it with the papers tool
+- [citations] [@yang2025deep] is cited but the project has no library: search and add it with the papers tool

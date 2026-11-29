@@ -1,0 +1,37 @@
+{
+  "id": "r20261128-054802-3cb7",
+  "name": "smoke 8 non-CNN candidates x A,B",
+  "group": "smoke",
+  "agent": "Research Engineer",
+  "command": "for m in mean stage_clf ridge plsr krr svr rf gbm; do for p in A B; do ~/dmc-agent-labrun/.venv/bin/python -u scripts/cv.py --protocol $p --method $m --seed 0 --smoke \u003e /dev/null || exit 1; echo \"smoke ok $p $m\"; done; done; echo RUN_PROGRESS 1/1 step",
+  "params": {
+    "n_configs": 2,
+    "outer_folds": 1,
+    "step": "smoke"
+  },
+  "seed": 0,
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-28T05:48:02.173329-06:00",
+  "ended": "2026-11-28T05:49:55.187729-06:00",
+  "wall_s": 113,
+  "code": "git:cf20fef1d134+untracked:b6ad75fea0544d42",
+  "data": {
+    "~/dmc-agent-labrun/SpectroFood_dataset.csv": "9b4606da713a5229c352bd16e0fb8d1c3e5e0c7ef2984a2bf1fc49d682295204"
+  },
+  "env": "0d561b29072c50333a430e9cedb8a596d05a5ba75de861733f50cb361aeb5fc3",
+  "metrics": {
+    "rmse": 0.017445782382079132,
+    "wall_s": 7.450582027435303
+  },
+  "threads": 8,
+  "device": "mps",
+  "pipeline": [
+    "each candidate x protocol, 1 fold, 2 configs"
+  ],
+  "progress": {
+    "done": 1,
+    "total": 1,
+    "unit": "step"
+  }
+}

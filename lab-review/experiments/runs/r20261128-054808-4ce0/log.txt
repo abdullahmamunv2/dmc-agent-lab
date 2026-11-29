@@ -1,0 +1,129 @@
+*** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[MPSNDArray arrayViewWithShape:strides:]: unrecognized selector sent to instance 0x1703e20f0'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x000000019b12f2ec __exceptionPreprocess + 176
+	1   libobjc.A.dylib                     0x000000019ac16788 objc_exception_throw + 60
+	2   CoreFoundation                      0x000000019b1e156c -[NSObject(NSObject) __retain_OA] + 0
+	3   CoreFoundation                      0x000000019b098f3c ___forwarding___ + 1580
+	4   CoreFoundation                      0x000000019b098850 _CF_forwarding_prep_0 + 96
+	5   libtorch_cpu.dylib                  0x000000031dc8b6bc _ZN2at6native3mps20getStridedMPSNDArrayERKNS_10TensorBaseEP10MPSNDArray + 924
+	6   libtorch_cpu.dylib                  0x000000031dc8b278 _ZN2at6native3mps13getMPSNDArrayERKNS_10TensorBaseEP7NSArrayIP8NSNumberES9_ + 392
+	7   libtorch_cpu.dylib                  0x000000031dd27794 ___ZN2at6nativeL19_mps_linear_nographERKNS_6TensorES3_S3_RS1__block_invoke + 212
+	8   libtorch_cpu.dylib                  0x000000031dc86884 ___ZN2at3mps26dispatch_sync_with_rethrowEPU28objcproto17OS_dispatch_queue8NSObjectU13block_pointerFvvE_block_invoke + 32
+	9   libdispatch.dylib                   0x000000019ae2a3e8 _dispatch_client_callout + 20
+	10  libdispatch.dylib                   0x000000019ae398d8 _dispatch_lane_barrier_sync_invoke_and_complete + 56
+	11  libtorch_cpu.dylib                  0x000000031dc85a50 _ZN2at3mps26dispatch_sync_with_rethrowEPU28objcproto17OS_dispatch_queue8NSObjectU13block_pointerFvvE + 124
+	12  libtorch_cpu.dylib                  0x000000031dd27590 _ZN2at6nativeL19_mps_linear_nographERKNS_6TensorES3_S3_RS1_ + 568
+	13  libtorch_cpu.dylib                  0x000000031dd26ab8 _ZN2at6native11_mps_linearERKNS_6TensorES3_RKNSt3__18optionalIS1_EE + 6904
+	14  libtorch_cpu.dylib                  0x000000031c625024 _ZN3c104impl28wrap_kernel_functor_unboxed_INS0_6detail24WrapFunctionIntoFunctor_INS_26CompileTimeFunctionPointerIFN2at6TensorENS_14DispatchKeySetERKS6_S9_RKNSt3__18optionalIS6_EEEXadL_ZN5torch8au	15  libtorch_cpu.dylib                  0x0000000319d64c5c _ZN2at4_ops6linear4callERKNS_6TensorES4_RKNSt3__18optionalIS2_EE + 340
+	16  libtorch_python.dylib               0x000000011c843760 _ZN5torch8autogradL18THPVariable_linearEP7_objectS2_S2_ + 1452
+	17  python3.11                          0x0000000105113280 cfunction_call + 60
+	18  python3.11                          0x0000000104f6147c _PyEval_EvalFrameDefault + 208012
+	19  python3.11                          0x00000001050cd090 _PyFunction_Vectorcall + 420
+	20  python3.11                          0x000000010519c514 method_vectorcall + 156
+	21  python3.11                          0x0000000104f64ff8 _PyEval_EvalFrameDefault + 223240
+	22  python3.11                          0x00000001050cd090 _PyFunction_Vectorcall + 420
+	23  python3.11                          0x000000010519c514 method_vectorcall + 156
+	24  python3.11                          0x0000000104f64ff8 _PyEval_EvalFrameDefault + 223240
+	25  python3.11                          0x00000001050cd090 _PyFunction_Vectorcall + 420
+	26  python3.11                          0x0000000104ec9934 _PyObject_Call_Prepend + 156
+	27  python3.11                          0x0000000104f83044 slot_tp_call + 104
+	28  python3.11                          0x0000000104f6147c _PyEval_EvalFrameDefault + 208012
+	29  python3.11                          0x00000001050cd090 _PyFunction_Vectorcall + 420
+	30  python3.11                          0x000000010519c514 method_vectorcall + 156
+	31  python3.11                          0x0000000104f64ff8 _PyEval_EvalFrameDefault + 223240
+	32  python3.11                          0x00000001050cd090 _PyFunction_Vectorcall + 420
+	33  python3.11                          0x000000010519c514 method_vectorcall + 156
+	34  python3.11                          0x0000000104f64ff8 _PyEval_EvalFrameDefault + 223240
+	35  python3.11                          0x00000001050cd090 _PyFunction_Vectorcall + 420
+	36  python3.11                          0x0000000104ec9934 _PyObject_Call_Prepend + 156
+	37  python3.11                          0x0000000104f83044 slot_tp_call + 104
+	38  python3.11                          0x0000000104f6147c _PyEval_EvalFrameDefault + 208012
+	39  python3.11                          0x00000001050cd090 _PyFunction_Vectorcall + 420
+	40  python3.11                          0x000000010519c514 method_vectorcall + 156
+	41  python3.11                          0x0000000104f64ff8 _PyEval_EvalFrameDefault + 223240
+	42  python3.11                          0x00000001050cd090 _PyFunction_Vectorcall + 420
+	43  python3.11                          0x000000010519c514 method_vectorcall + 156
+	44  python3.11                          0x0000000104f64ff8 _PyEval_EvalFrameDefault + 223240
+	45  python3.11                          0x00000001050cd090 _PyFunction_Vectorcall + 420
+	46  python3.11                          0x0000000104ec9934 _PyObject_Call_Prepend + 156
+	47  python3.11                          0x0000000104f83044 slot_tp_call + 104
+	48  python3.11                          0x0000000104f6147c _PyEval_EvalFrameDefault + 208012
+	49  python3.11                          0x00000001050cd090 _PyFunction_Vectorcall + 420
+	50  python3.11                          0x0000000104f64ff8 _PyEval_EvalFrameDefault + 223240
+	51  python3.11                          0x00000001050cd090 _PyFunction_Vectorcall + 420
+	52  python3.11                          0x0000000104ec9934 _PyObject_Call_Prepend + 156
+	53  python3.11                          0x0000000104f83044 slot_tp_call + 104
+	54  python3.11                          0x0000000104f650fc _PyEval_EvalFrameDefault + 223500
+	55  python3.11                          0x00000001050cd090 _PyFunction_Vectorcall + 420
+	56  python3.11                          0x0000000104ec9934 _PyObject_Call_Prepend + 156
+	57  python3.11                          0x0000000104f83044 slot_tp_call + 104
+	58  python3.11                          0x0000000104f6147c _PyEval_EvalFrameDefault + 208012
+	59  python3.11                          0x00000001050cd090 _PyFunction_Vectorcall + 420
+	60  python3.11                          0x0000000104f64ff8 _PyEval_EvalFrameDefault + 223240
+	61  python3.11                          0x0000000104fd4b78 _PyEval_Vector + 404
+	62  python3.11                          0x0000000105115054 builtin_exec + 400
+	63  python3.11                          0x00000001051b4390 cfunction_vectorcall_FASTCALL_KEYWORDS + 76
+	64  python3.11                          0x0000000104f61144 _PyEval_EvalFrameDefault + 207188
+	65  python3.11                          0x00000001050cd090 _PyFunction_Vectorcall + 420
+	66  python3.11                          0x0000000105086534 pymain_run_module + 232
+	67  python3.11                          0x0000000105085b58 Py_RunMain + 292
+	68  python3.11                          0x0000000105035884 pymain_main + 512
+	69  python3.11                          0x0000000105035678 main + 44
+	70  dyld                                0x000000019ac520e0 start + 2360
+)
+libc++abi: terminating due to uncaught exception of type NSException
+Fatal Python error: Aborted
+
+Current thread 0x0000000202e14c00 (most recent call first):
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/torch/nn/modules/linear.py", line 134 in forward
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1798 in _call_impl
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1787 in _wrapped_call_impl
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/torch/nn/modules/container.py", line 259 in forward
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1798 in _call_impl
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1787 in _wrapped_call_impl
+  File "<string>", line 27 in forward
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1798 in _call_impl
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1787 in _wrapped_call_impl
+  File "~/dmc-agent-labrun/lab-review/experiments/scripts/common.py", line 170 in fit_cnn
+  File "~/dmc-agent-labrun/lab-review/experiments/scripts/common.py", line 225 in fit_predict
+  File "~/dmc-agent-labrun/lab-review/experiments/scripts/common.py", line 268 in _inner_task
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 607 in <listcomp>
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 607 in __call__
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/joblib/externals/loky/process_executor.py", line 291 in __call__
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/joblib/externals/loky/process_executor.py", line 490 in _process_worker
+  File "~/.local/share/uv/python/cpython-3.11.15-macos-aarch64-none/lib/python3.11/multiprocessing/process.py", line 108 in run
+  File "~/.local/share/uv/python/cpython-3.11.15-macos-aarch64-none/lib/python3.11/multiprocessing/process.py", line 314 in _bootstrap
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/joblib/externals/loky/backend/popen_loky_posix.py", line 180 in <module>
+  File "<frozen runpy>", line 88 in _run_code
+  File "<frozen runpy>", line 198 in _run_module_as_main
+
+Extension modules: psutil._psutil_osx, numpy._core._multiarray_umath, numpy.linalg._umath_linalg, _cyutility, pandas._libs._cyutility, pandas._libs.tslibs.ccalendar, pandas._libs.tslibs.np_datetime, pandas._libs.tslibs.dtypes, pandas._libs.tslibs.base, pandas._libs.tslibs.nattype, pandas._libs.tslibs.timezones, pandas._libs.properties, pandas._libs.tslibs.fields, pandas._libs.tslibs.timedeltas, pandas._libs.tslibs.tzconversion, pandas._libs.tslibs.timestamps, pandas._libs.tslibs.offsets, pandas._libs.tslibs.strptime, pandas._libs.tslibs.parsing, pandas._libs.tslibs.conversion, pandas._libs.tslibs.period, pandas._libs.tslibs.vectorized, pandas._libs.ops_dispatch, pandas._libs.missing, pandas._libs.hashtable, pandas._libs.algos, pandas._libs.interval, pandas._libs.lib, pandas._libs.ops, pandas._libs.groupby, pandas._libs.hashing, pandas._libs.arrays, numpy.random._common, numpy.random.bit_generator, numpy.random._bounded_integers, numpy.random._pcg64, numpy.random._generator, numpy.random._mt19937, numpy.random._philox, numpy.random._sfc64, numpy.random.mtrand, pandas._libs.tslib, pandas._libs.sparse, pandas._libs.internals, pandas._libs.index, pandas._libs.writers, pandas._libs.join, pandas._libs.indexing, pandas._libs.window.aggregations, pandas._libs.window.indexers, pandas._libs.reshape, pandas._libs._ujson, pandas._libs.parsers, pandas._libs.testing, scipy._cyutility, scipy._lib._ccallback_c, charset_normalizer.md, charset_normalizer.cd, scipy.signal._sigtools, scipy.linalg._fblas, scipy.linalg._flapack, scipy.linalg.cython_lapack, scipy.linalg._cythonized_array_utils, scipy.linalg._solve_toeplitz, scipy.linalg._batched_linalg, scipy.linalg._decomp_lu_cython, scipy.linalg._matfuncs_schur_sqrtm, scipy.linalg._matfuncs_expm, scipy.linalg._linalg_pythran, scipy.linalg.cython_blas, scipy.linalg._decomp_update, scipy.special._ufuncs_cxx, scipy.special._ellip_harm_2, scipy.special._special_ufuncs, scipy.special._gufuncs, scipy.special._ufuncs, scipy.special._specfun, scipy.special._comb, scipy._lib._uarray._uarray, scipy.signal._max_len_seq_inner, scipy.signal._upfirdn_apply, scipy.signal._spline, scipy.sparse._sparsetools, _csparsetools, scipy.sparse._csparsetools, scipy.spatial._ckdtree, scipy._lib.messagestream, scipy.spatial._qhull, scipy.spatial._voronoi, scipy.spatial._hausdorff, scipy.spatial._distance_wrap, scipy.spatial.transform._rotation_cy, scipy.spatial.transform._rigid_transform_cy, scipy.interpolate._fitpack, scipy.interpolate._dfitpack, scipy.sparse.linalg._dsolve._superlu, scipy.sparse.linalg._eigen.arpack._arpacklib, scipy.sparse.linalg._propack, scipy.optimize._group_columns, scipy.optimize._trlib._trlib, scipy.optimize._lbfgsb, _moduleTNC, scipy.optimize._moduleTNC, scipy.optimize._slsqplib, scipy.optimize._minpack, scipy.optimize._lsq.givens_elimination, scipy.optimize._zeros, scipy.linalg._decomp_interpolative, scipy.optimize._bglu_dense, scipy.optimize._lsap, scipy.optimize._direct, scipy.interpolate._dierckx, scipy.interpolate._ppoly, scipy.interpolate._interpnd, scipy.interpolate._rbfinterp_pythran, scipy.interpolate._rgi_cython, scipy.ndimage._nd_image, scipy.ndimage._rank_filter_1d, _ni_label, scipy.ndimage._ni_label, scipy.signal._sosfilt, scipy.integrate._odepack, scipy.integrate._quadpack, scipy.integrate._vode, scipy.integrate._dop, scipy.special.cython_special, scipy.stats._stats, scipy.stats._biasedurn, scipy.stats._stats_pythran, scipy.stats._levy_stable.levyst, scipy.stats._ansari_swilk_statistics, scipy.sparse.csgraph._tools, scipy.sparse.csgraph._shortest_path, scipy.sparse.csgraph._traversal, scipy.sparse.csgraph._min_spanning_tree, scipy.sparse.csgraph._flow, scipy.sparse.csgraph._matching, scipy.sparse.csgraph._reordering, scipy.stats._sobol, scipy.stats._qmc_cy, scipy.stats._rcont.rcont, scipy.stats._qmvnt_cy, scipy.signal._peak_finding_utils, sklearn.__check_build._check_build, sklearn._cyutility, sklearn.utils._isfinite, sklearn.utils.sparsefuncs_fast, sklearn.utils.murmurhash, sklearn.utils._openmp_helpers, sklearn.metrics.cluster._expected_mutual_info_fast, sklearn.metrics._dist_metrics, sklearn.metrics._pairwise_distances_reduction._datasets_pair, sklearn.utils._cython_blas, sklearn.metrics._pairwise_distances_reduction._base, sklearn.metrics._pairwise_distances_reduction._middle_term_computer, sklearn.utils._heap, sklearn.utils._sorting, sklearn.metrics._pairwise_distances_reduction._argkmin, sklearn.metrics._pairwise_distances_reduction._argkmin_classmode, sklearn.utils._vector_sentinel, sklearn.metrics._pairwise_distances_reduction._radius_neighbors, sklearn.metrics._pairwise_distances_reduction._radius_neighbors_classmode, sklearn.metrics._pairwise_fast, sklearn.preprocessing._csr_polynomial_expansion, sklearn.preprocessing._target_encoder_fast, sklearn.utils._random, torch._C, torch._C._dynamo.autograd_compiler, torch._C._dynamo.eval_frame, torch._C._dynamo.guards, torch._C._dynamo.utils, torch._C._fft, torch._C._linalg, torch._C._nested, torch._C._nn, torch._C._sparse, torch._C._special (total: 177)
+Traceback (most recent call last):
+  File "~/dmc-agent-labrun/lab-review/experiments/scripts/cv.py", line 25, in <module>
+    oof, chosen = run_cv(method, a.protocol, a.seed, d, n_jobs=nthr if method in ("rf", "gbm", "cnn1d", "krr", "svr") else 1,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/dmc-agent-labrun/lab-review/experiments/scripts/common.py", line 311, in run_cv
+    pred, cfg, inner, ncfg = tune_predict(method, protocol, seed, fold, X, y, block, groups, tr, te,
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/dmc-agent-labrun/lab-review/experiments/scripts/common.py", line 284, in tune_predict
+    res = Parallel(n_jobs=n_jobs)(delayed(_inner_task)(method, cfgs[ci], X, y, block, a, b, seed, device) for ci, a, b in tasks)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 2098, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1704, in _get_outputs
+    yield from self._retrieve()
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1806, in _retrieve
+    self._raise_error_fast()
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1885, in _raise_error_fast
+    error_job.get_result(self.timeout)
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 780, in get_result
+    return self._return_or_raise()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 795, in _return_or_raise
+    raise self._result
+joblib.externals.loky.process_executor.TerminatedWorkerError: A worker process managed by the executor was unexpectedly terminated. This could be caused by a segmentation fault while calling the function or by an excessive memory usage causing the Operating System to kill the worker.
+
+The exit codes of the workers are {SIGABRT(-6)}
+Detailed tracebacks of the workers should have been printed to stderr in the executor process if faulthandler was not disabled.

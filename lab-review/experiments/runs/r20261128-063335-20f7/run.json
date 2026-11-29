@@ -1,0 +1,35 @@
+{
+  "id": "r20261128-063335-20f7",
+  "name": "A, four-nines twin groups, 9 candidates x seeds 0-1 (declared deviation, never feeds selection)",
+  "group": "sensitivity",
+  "agent": "Research Engineer",
+  "command": "~/dmc-agent-labrun/.venv/bin/python -u scripts/sens_four_nines.py --twin-r 0.9999 --seeds 0,1 --jobs 4",
+  "params": {
+    "candidates": 9,
+    "n_configs": 40,
+    "protocol": "A",
+    "reason": "pre-registered twin rule makes one 96-row group and a 104-row fold",
+    "seeds": [
+      0,
+      1
+    ],
+    "twin_r": 0.9999
+  },
+  "seed": 0,
+  "goal": "rmse:min",
+  "status": "running",
+  "started": "2026-11-28T06:33:35.177726-06:00",
+  "code": "git:cf20fef1d134+untracked:88fb372368332f59",
+  "data": {
+    "~/dmc-agent-labrun/SpectroFood_dataset.csv": "9b4606da713a5229c352bd16e0fb8d1c3e5e0c7ef2984a2bf1fc49d682295204",
+    "~/dmc-agent-labrun/lab-review/experiments/frozen": "ed666f406f073cb08bab44c42560f257825ae58142388f712b62de6759717608"
+  },
+  "env": "0d561b29072c50333a430e9cedb8a596d05a5ba75de861733f50cb361aeb5fc3",
+  "threads": 1,
+  "device": "mps",
+  "pipeline": [
+    "rebuild twin groups",
+    "nested CV per model x seed",
+    "summary"
+  ]
+}

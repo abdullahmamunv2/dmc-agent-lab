@@ -1,0 +1,30 @@
+{
+  "id": "r20261128-061237-1dc4",
+  "name": "B-cnn1d",
+  "group": "cv-leave-one-day-out",
+  "agent": "Research Engineer",
+  "command": "~/dmc-agent-labrun/.venv/bin/python -u scripts/cv.py --protocol B --method cnn1d --seed 0 --jobs 1",
+  "params": {
+    "method": "cnn1d",
+    "n_configs": 40,
+    "protocol": "B"
+  },
+  "seed": 0,
+  "goal": "rmse:min",
+  "status": "running",
+  "started": "2026-11-28T06:12:37.006735-06:00",
+  "code": "git:cf20fef1d134+untracked:ce4c639bce6c4ddb",
+  "data": {
+    "~/dmc-agent-labrun/SpectroFood_dataset.csv": "9b4606da713a5229c352bd16e0fb8d1c3e5e0c7ef2984a2bf1fc49d682295204",
+    "~/dmc-agent-labrun/lab-review/experiments/frozen": "ed666f406f073cb08bab44c42560f257825ae58142388f712b62de6759717608"
+  },
+  "env": "0d561b29072c50333a430e9cedb8a596d05a5ba75de861733f50cb361aeb5fc3",
+  "threads": 1,
+  "device": "mps",
+  "pipeline": [
+    "outer split",
+    "inner search",
+    "refit",
+    "score"
+  ]
+}

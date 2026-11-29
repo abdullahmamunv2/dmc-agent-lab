@@ -1,0 +1,42 @@
+[
+ {
+  "fold": 1,
+  "n_train": 160,
+  "n_test": 40,
+  "n_configs": 1,
+  "inner_rmse": NaN,
+  "config": {}
+ },
+ {
+  "fold": 2,
+  "n_train": 82,
+  "n_test": 40,
+  "n_configs": 1,
+  "inner_rmse": NaN,
+  "config": {}
+ },
+ {
+  "fold": 3,
+  "n_train": 73,
+  "n_test": 40,
+  "n_configs": 1,
+  "inner_rmse": NaN,
+  "config": {}
+ },
+ {
+  "fold": 4,
+  "n_train": 98,
+  "n_test": 40,
+  "n_configs": 1,
+  "inner_rmse": NaN,
+  "config": {}
+ },
+ {
+  "fold": 5,
+  "n_train": 93,
+  "n_test": 40,
+  "n_configs": 1,
+  "inner_rmse": NaN,
+  "config": {}
+ }
+]

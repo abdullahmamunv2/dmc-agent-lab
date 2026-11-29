@@ -1,0 +1,17 @@
+smoke ok A mean
+smoke ok B mean
+smoke ok A stage_clf
+smoke ok B stage_clf
+smoke ok A ridge
+smoke ok B ridge
+smoke ok A plsr
+smoke ok B plsr
+smoke ok A krr
+smoke ok B krr
+smoke ok A svr
+smoke ok B svr
+smoke ok A rf
+smoke ok B rf
+smoke ok A gbm
+smoke ok B gbm
+RUN_PROGRESS 1/1 step

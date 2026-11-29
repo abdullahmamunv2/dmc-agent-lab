@@ -1,0 +1,29 @@
+==========================================================================================
+      AGENTIC DMC: MODEL TRAINING & METRICS EVALUATION PIPELINE
+==========================================================================================
+Loading Dataset: ~/dmc-agent-labrun/SpectroFood_dataset.csv
+Loading Splits : ~/dmc-agent-labrun/plsr_split_ks70_15_15.csv
+Traceback (most recent call last):
+  File "~/dmc-agent-labrun/train_and_evaluate.py", line 302, in <module>
+    main()
+  File "~/dmc-agent-labrun/train_and_evaluate.py", line 180, in main
+    sp_df = pd.read_csv(split_csv).set_index("Mush No").loc[df["Mush No"]].reset_index()
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/pandas/core/indexing.py", line 1342, in __getitem__
+    return self._getitem_axis(maybe_callable, axis=axis)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/pandas/core/indexing.py", line 1923, in _getitem_axis
+    return self._getitem_iterable(key, axis=axis)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/pandas/core/indexing.py", line 1863, in _getitem_iterable
+    keyarr, indexer = self._get_listlike_indexer(key, axis)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/pandas/core/indexing.py", line 2093, in _get_listlike_indexer
+    keyarr, indexer = ax._get_indexer_strict(key, axis_name)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 6557, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 6606, in _raise_if_missing
+    raise KeyError(f"None of [{key}] are in the [{axis_name}]")
+KeyError: "None of [Index(['M1', 'M2', 'M3', 'M4', 'M5', 'M6', 'M7', 'M8', 'M9', 'M10',\n       ...\n       'M241', 'M242', 'M243', 'M244', 'M245', 'M246', 'M247', 'M248', 'M249',\n       'M250'],\n      dtype='str', name='Mush No', length=250)] are in the [index]"
+exit=1

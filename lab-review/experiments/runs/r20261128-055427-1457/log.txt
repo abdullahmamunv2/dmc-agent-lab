@@ -1,0 +1,54 @@
+RUN_PROGRESS 1/5 fold
+RUN_METRIC fold_rmse=0.03389 step=1
+  fold 1: n_train=160 n_test=40 inner=0.27530 cfg={'spectral': 'msc', 'target': 'log', 'alpha': 0.1597937877555027}
+RUN_PROGRESS 2/5 fold
+RUN_METRIC fold_rmse=0.10341 step=2
+  fold 2: n_train=82 n_test=40 inner=0.29571 cfg={'spectral': 'snv_sg1', 'target': 'log', 'alpha': 0.11411602125142026}
+RUN_PROGRESS 3/5 fold
+RUN_METRIC fold_rmse=0.15212 step=3
+  fold 3: n_train=73 n_test=40 inner=0.23787 cfg={'spectral': 'sg1_w11_p2_d1', 'target': 'log', 'alpha': 681.411619399205}
+RUN_PROGRESS 4/5 fold
+RUN_METRIC fold_rmse=0.17714 step=4
+  fold 4: n_train=98 n_test=40 inner=0.23252 cfg={'spectral': 'raw', 'target': 'log', 'alpha': 906.4307131890552}
+RUN_PROGRESS 5/5 fold
+RUN_METRIC fold_rmse=0.68391 step=5
+  fold 5: n_train=93 n_test=40 inner=0.10641 cfg={'spectral': 'sg1_w11_p2_d1', 'target': 'log', 'alpha': 6.539528401841036}
+RUN_METRIC rmse=0.32683
+{
+ "rmse": 0.3268310590360329,
+ "r2": -0.22290999330925865,
+ "rpd": 0.9065488527853107,
+ "bias": -0.1353432064564773,
+ "slope": 0.03574283343838206,
+ "rmse_within": 0.072072118216818,
+ "rpd_within": 0.5659079376539976,
+ "rmse_block1": 0.033889860432073975,
+ "spearman_block1": -0.15440900562851784,
+ "rmse_block2": 0.10340528673769302,
+ "spearman_block2": 0.25893611146883955,
+ "rmse_block3": 0.15212487424968207,
+ "spearman_block3": -0.07242026266416511,
+ "rmse_block4": 0.17714303218108304,
+ "spearman_block4": -0.03724377320106421,
+ "rmse_block5": 0.6839078143813494,
+ "spearman_block5": 0.24829947956203866,
+ "rmse_fold_1": 0.033889860432073975,
+ "rmse_fold_2": 0.10340528673769302,
+ "rmse_fold_3": 0.15212487424968207,
+ "rmse_fold_4": 0.17714303218108304,
+ "rmse_fold_5": 0.6839078143813494,
+ "interior_rmse": 0.14743844426414515,
+ "interior_r2": -0.9383769246675286,
+ "interior_rpd": 0.721270262310418,
+ "interior_bias": 0.007071076889356711,
+ "interior_slope": -0.12355846767216516,
+ "interior_rmse_within": 0.09020104737293294,
+ "interior_rpd_within": 0.5792272187001828,
+ "interior_rmse_block2": 0.10340528673769302,
+ "interior_spearman_block2": 0.25893611146883955,
+ "interior_rmse_block3": 0.15212487424968207,
+ "interior_spearman_block3": -0.07242026266416511,
+ "interior_rmse_block4": 0.17714303218108304,
+ "interior_spearman_block4": -0.03724377320106421,
+ "wall_s": 4.418570041656494
+}

@@ -1,0 +1,19 @@
+{
+  "id": "r20261128-053021-f928",
+  "name": "diagnose: state of rerun jobs",
+  "group": "prepare",
+  "agent": "Research Engineer",
+  "command": "ps -Ao pid,ppid,%cpu,etime,command | grep -E \"repro_\" | grep -v grep | cut -c1-160; sysctl -n hw.ncpu; for d in runs/r20261128-0527*/ runs/r20261128-0528*/; do echo \"== $d\"; ls $d; tail -n 3 $d/*.log 2\u003e/dev/null; done",
+  "status": "failed",
+  "exit": 1,
+  "started": "2026-11-28T05:30:21.813168-06:00",
+  "ended": "2026-11-28T05:30:22.664472-06:00",
+  "wall_s": 0.851,
+  "code": "git:cf20fef1d134+untracked:3213b439e1279619",
+  "env": "0d561b29072c50333a430e9cedb8a596d05a5ba75de861733f50cb361aeb5fc3",
+  "threads": 1,
+  "device": "mps",
+  "pipeline": [
+    "ps"
+  ]
+}

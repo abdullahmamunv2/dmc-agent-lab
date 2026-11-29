@@ -1,0 +1,21 @@
+[
+ {
+  "fold": 0,
+  "n_train": 96,
+  "n_test": 104,
+  "n_configs": 2,
+  "inner_rmse": 0.1403713364165429,
+  "config": {
+   "spectral": "sg2_w15_p2_d2",
+   "target": "log",
+   "lr": 0.0003463964459891804,
+   "weight_decay": 1.4584585665958887e-06,
+   "epochs": 100,
+   "dropout": 0,
+   "batch": 16,
+   "optimizer": "adam",
+   "loss": "mse",
+   "early_stopping": false
+  }
+ }
+]

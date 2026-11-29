@@ -1,0 +1,72 @@
+[
+ {
+  "fold": 1,
+  "n_train": 160,
+  "n_test": 40,
+  "n_configs": 40,
+  "inner_rmse": 0.2548022231320823,
+  "config": {
+   "spectral": "sg2_w15_p2_d2",
+   "target": "identity",
+   "C": 0.1361880885555763,
+   "epsilon": 0.028830594835290366,
+   "gamma": 2.9439561716758337e-05
+  }
+ },
+ {
+  "fold": 2,
+  "n_train": 82,
+  "n_test": 40,
+  "n_configs": 40,
+  "inner_rmse": 0.2787139727697474,
+  "config": {
+   "spectral": "sg2_w15_p2_d2",
+   "target": "log",
+   "C": 20.179683286866418,
+   "epsilon": 0.003887452435736558,
+   "gamma": 0.003266572266249579
+  }
+ },
+ {
+  "fold": 3,
+  "n_train": 73,
+  "n_test": 40,
+  "n_configs": 40,
+  "inner_rmse": 0.2396973290104004,
+  "config": {
+   "spectral": "snv_sg1",
+   "target": "identity",
+   "C": 0.12328725890702764,
+   "epsilon": 0.010748234506514904,
+   "gamma": 7.010358277589643e-05
+  }
+ },
+ {
+  "fold": 4,
+  "n_train": 98,
+  "n_test": 40,
+  "n_configs": 40,
+  "inner_rmse": 0.1987687199140047,
+  "config": {
+   "spectral": "sg2_w15_p2_d2",
+   "target": "log",
+   "C": 5.633592773725748,
+   "epsilon": 0.0176004408723412,
+   "gamma": 3.82023207249426e-05
+  }
+ },
+ {
+  "fold": 5,
+  "n_train": 93,
+  "n_test": 40,
+  "n_configs": 40,
+  "inner_rmse": 0.10827659498980252,
+  "config": {
+   "spectral": "sg2_w15_p2_d2",
+   "target": "identity",
+   "C": 0.36385515225033094,
+   "epsilon": 0.004468069965953272,
+   "gamma": 0.00025992739150568754
+  }
+ }
+]

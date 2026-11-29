@@ -1,0 +1,12 @@
+{
+ "kind": "cv",
+ "protocol": "A",
+ "method": "ridge",
+ "seed": 3,
+ "run_id": "r20261128-055407-5065",
+ "device": "cpu",
+ "threads": 1,
+ "data_sha256": "9b4606da713a5229c352bd16e0fb8d1c3e5e0c7ef2984a2bf1fc49d682295204",
+ "n_dev": 200,
+ "dropped_from_training": []
+}

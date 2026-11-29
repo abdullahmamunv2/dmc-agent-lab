@@ -1,0 +1,62 @@
+[
+ {
+  "fold": 0,
+  "n_train": 96,
+  "n_test": 104,
+  "n_configs": 40,
+  "inner_rmse": 0.11032040088900776,
+  "config": {
+   "spectral": "msc",
+   "target": "log",
+   "alpha": 0.07426788417800126
+  }
+ },
+ {
+  "fold": 1,
+  "n_train": 176,
+  "n_test": 24,
+  "n_configs": 40,
+  "inner_rmse": 0.10939876440509307,
+  "config": {
+   "spectral": "sg2_w15_p2_d2",
+   "target": "log",
+   "alpha": 1.6321560197137546
+  }
+ },
+ {
+  "fold": 2,
+  "n_train": 176,
+  "n_test": 24,
+  "n_configs": 40,
+  "inner_rmse": 0.12608387667600765,
+  "config": {
+   "spectral": "snv_sg1",
+   "target": "identity",
+   "alpha": 8.479454206409326
+  }
+ },
+ {
+  "fold": 3,
+  "n_train": 176,
+  "n_test": 24,
+  "n_configs": 40,
+  "inner_rmse": 0.12234140851847702,
+  "config": {
+   "spectral": "sg1_w11_p2_d1",
+   "target": "log",
+   "alpha": 0.052138899384076044
+  }
+ },
+ {
+  "fold": 4,
+  "n_train": 176,
+  "n_test": 24,
+  "n_configs": 40,
+  "inner_rmse": 0.11620226883691918,
+  "config": {
+   "spectral": "snv_sg1",
+   "target": "log",
+   "alpha": 4.36026398812043
+  }
+ }
+]

@@ -1,0 +1,24 @@
+{
+  "id": "r20261127-211950-5e1e",
+  "name": "train_and_evaluate.py as-is (no patches)",
+  "group": "faithful",
+  "agent": "Research Engineer",
+  "command": "cd ~/dmc-agent-labrun \u0026\u0026 .venv/bin/python train_and_evaluate.py; echo \"exit=$?\"; exit 0",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-27T21:19:50.991974-06:00",
+  "ended": "2026-11-27T21:20:06.298912-06:00",
+  "wall_s": 15.307,
+  "code": "git:cf20fef1d134+untracked:28529a06a30a6dc6",
+  "data": {
+    "~/dmc-agent-labrun/SpectroFood_dataset.csv": "9b4606da713a5229c352bd16e0fb8d1c3e5e0c7ef2984a2bf1fc49d682295204",
+    "~/dmc-agent-labrun/plsr_split_ks70_15_15.csv": "ea983ec1ddbc3dfff99f0f17c3f03d176626d2d3e45b5d666370f8ec9667cdf5"
+  },
+  "env": "0d561b29072c50333a430e9cedb8a596d05a5ba75de861733f50cb361aeb5fc3",
+  "note": "the run wrote no metrics.json, so it measured nothing the ledger can show",
+  "threads": 8,
+  "device": "mps",
+  "pipeline": [
+    "run unmodified"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "select_A": "stage_clf",
+ "select_B": "mean",
+ "best_mean_A": "stage_clf",
+ "best_mean_B": "stage_clf",
+ "eligible_A": [
+  "stage_clf",
+  "krr",
+  "svr"
+ ],
+ "eligible_B": [
+  "mean",
+  "stage_clf",
+  "svr"
+ ],
+ "analysis_run": "r20261128-060748-188f"
+}

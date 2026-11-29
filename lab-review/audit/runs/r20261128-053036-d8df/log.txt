@@ -1,0 +1,22 @@
+RUN_PROGRESS 1/5 fold
+RUN_METRIC fold_rmse_cnn=0.1051 fold_rmse_pls=0.1342 fold_rmse_svr=0.1199 step=1
+  fold 1: PLS LV={'n_components': 10} SVR={'svr__C': 10.0, 'svr__epsilon': 0.03, 'svr__gamma': 0.001} RF={'max_depth': 5, 'max_features': 0.2, 'max_samples': 1.0, 'min_samples_leaf': 3} CNN epochs=40
+RUN_PROGRESS 2/5 fold
+RUN_METRIC fold_rmse_cnn=0.1234 fold_rmse_pls=0.1446 fold_rmse_svr=0.1218 step=2
+  fold 2: PLS LV={'n_components': 10} SVR={'svr__C': 10.0, 'svr__epsilon': 0.03, 'svr__gamma': 0.001} RF={'max_depth': 5, 'max_features': 0.2, 'max_samples': 1.0, 'min_samples_leaf': 3} CNN epochs=40
+RUN_PROGRESS 3/5 fold
+RUN_METRIC fold_rmse_cnn=0.0997 fold_rmse_pls=0.1355 fold_rmse_svr=0.1217 step=3
+  fold 3: PLS LV={'n_components': 10} SVR={'svr__C': 10.0, 'svr__epsilon': 0.03, 'svr__gamma': 0.001} RF={'max_depth': 8, 'max_features': 0.2, 'max_samples': 1.0, 'min_samples_leaf': 3} CNN epochs=40
+RUN_PROGRESS 4/5 fold
+RUN_METRIC fold_rmse_cnn=0.1077 fold_rmse_pls=0.1406 fold_rmse_svr=0.1001 step=4
+  fold 4: PLS LV={'n_components': 10} SVR={'svr__C': 10.0, 'svr__epsilon': 0.05, 'svr__gamma': 0.001} RF={'max_depth': 5, 'max_features': 0.2, 'max_samples': 1.0, 'min_samples_leaf': 3} CNN epochs=40
+RUN_PROGRESS 5/5 fold
+RUN_METRIC fold_rmse_cnn=0.1303 fold_rmse_pls=0.1584 fold_rmse_svr=0.1262 step=5
+  fold 5: PLS LV={'n_components': 10} SVR={'svr__C': 10.0, 'svr__epsilon': 0.03, 'svr__gamma': 0.001} RF={'max_depth': 8, 'max_features': 0.1, 'max_samples': 1.0, 'min_samples_leaf': 3} CNN epochs=40
+PLSR          mean R2 0.7449 +/- 0.0668 | mean RMSE 0.1427 | OOF R2 0.7676 RMSE 0.1429
+SVR           mean R2 0.8248 +/- 0.0523 | mean RMSE 0.1180 | OOF R2 0.8405 RMSE 0.1183
+RandomForest  mean R2 0.6409 +/- 0.1195 | mean RMSE 0.1687 | OOF R2 0.6688 RMSE 0.1706
+CNN1D         mean R2 0.8368 +/- 0.0570 | mean RMSE 0.1133 | OOF R2 0.8525 RMSE 0.1138
+CNN vs PLSR: t=3.682 p=2.9401e-04 W=7013.0 p=1.1359e-06 d=0.252 | fold-level t=11.860 p=0.000
+CNN vs SVR: t=0.682 p=4.9602e-01 W=9895.0 p=9.5671e-02 d=0.047 | fold-level t=0.809 p=0.464
+CNN vs RandomForest: t=4.892 p=1.9688e-06 W=7607.0 p=2.5890e-05 d=0.335 | fold-level t=5.424 p=0.006

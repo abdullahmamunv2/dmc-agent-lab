@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "~/dmc-agent-labrun/lab-review/experiments/scripts/dq_identical.py", line 8, in <module>
+    iid, idm = hdr.index("Mush No"), hdr.index("Dry matter")
+               ^^^^^^^^^^^^^^^^^^^^
+ValueError: 'Mush No' is not in list

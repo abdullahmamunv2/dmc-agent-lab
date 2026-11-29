@@ -1,0 +1,30 @@
+23143 22601  16.5    02:27 ~/dmc-agent-labrun/.venv/bin/python -u scripts/repro_table4b.py --cnn-seed 42 --cv kfold --tag faithful
+23159 22601  34.3    02:24 ~/dmc-agent-labrun/.venv/bin/python -u scripts/repro_part1.py
+23190 22601  17.8    02:20 ~/dmc-agent-labrun/.venv/bin/python -u scripts/repro_table4b.py --cnn-seed 42 --cv groupkfold_twin --tag diagnos
+23207 22601  23.7    02:17 ~/dmc-agent-labrun/.venv/bin/python -u scripts/repro_table4b.py --cnn-seed 1 --cv kfold --tag spread
+23227 22601  24.6    02:14 ~/dmc-agent-labrun/.venv/bin/python -u scripts/repro_table4b.py --cnn-seed 2 --cv kfold --tag spread
+23280 22601  30.9    02:10 ~/dmc-agent-labrun/.venv/bin/python -u scripts/repro_table4b.py --cnn-seed 3 --cv kfold --tag spread
+8
+== runs/r20261128-052729-8e2f/
+env.txt
+log.txt
+run.json
+== runs/r20261128-052754-aff7/
+env.txt
+run.json
+== runs/r20261128-052757-4f33/
+curves.json
+env.txt
+run.json
+== runs/r20261128-052801-9925/
+env.txt
+run.json
+== runs/r20261128-052804-3c67/
+env.txt
+run.json
+== runs/r20261128-052807-d14c/
+env.txt
+run.json
+== runs/r20261128-052811-f8be/
+env.txt
+run.json

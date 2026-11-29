@@ -1,0 +1,182 @@
+{
+  "id": "r20261128-052811-f8be",
+  "name": "Table 4B, CNN seed 3 (run-to-run spread) — rerun",
+  "group": "spread",
+  "agent": "Research Engineer",
+  "command": "~/dmc-agent-labrun/.venv/bin/python -u scripts/repro_table4b.py --cnn-seed 3 --cv kfold --tag spread",
+  "params": {
+    "cnn_seed": 3,
+    "cv": "KFold(5,shuffle,rs=42)"
+  },
+  "seed": 3,
+  "goal": "cnn1d_oof_r2:max",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-28T05:28:11.021384-06:00",
+  "ended": "2026-11-28T05:32:19.719514-06:00",
+  "wall_s": 248.682,
+  "code": "git:cf20fef1d134+untracked:3213b439e1279619",
+  "data": {
+    "~/dmc-agent-labrun/SpectroFood_dataset.csv": "9b4606da713a5229c352bd16e0fb8d1c3e5e0c7ef2984a2bf1fc49d682295204",
+    "~/dmc-agent-labrun/plsr_split_ks70_15_15.csv": "ea983ec1ddbc3dfff99f0f17c3f03d176626d2d3e45b5d666370f8ec9667cdf5"
+  },
+  "env": "0d561b29072c50333a430e9cedb8a596d05a5ba75de861733f50cb361aeb5fc3",
+  "metrics": {
+    "cnn1d_fold1_rmse": 0.1405094199974622,
+    "cnn1d_fold2_rmse": 0.1377913711905617,
+    "cnn1d_fold3_rmse": 0.1445855062470855,
+    "cnn1d_fold4_rmse": 0.13102059078835257,
+    "cnn1d_fold5_rmse": 0.11653139193233522,
+    "cnn1d_mean_r2": 0.7722272180532257,
+    "cnn1d_mean_rmse": 0.1340876560311594,
+    "cnn1d_mean_rpd": 2.201206486833077,
+    "cnn1d_oof_r2": 0.7938745994710625,
+    "cnn1d_oof_rmse": 0.13454158707038513,
+    "cnn1d_oof_rpd": 2.2077816276494024,
+    "cnn1d_sd_r2": 0.07162490574324737,
+    "cnn1d_sd_rmse": 0.009826400316374329,
+    "cnn_mean_epochs_trained": 40,
+    "cnn_vs_plsr_W": 9715,
+    "cnn_vs_plsr_cohen_d": 0.0671022305396851,
+    "cnn_vs_plsr_foldlevel_p": 0.39778591342988645,
+    "cnn_vs_plsr_foldlevel_t": 0.9458427559802068,
+    "cnn_vs_plsr_p_t": 0.3285357496427287,
+    "cnn_vs_plsr_p_w": 0.06202821813928457,
+    "cnn_vs_plsr_t": 0.9793248134017759,
+    "cnn_vs_randomforest_W": 10403,
+    "cnn_vs_randomforest_cohen_d": 0.24325416633427296,
+    "cnn_vs_randomforest_foldlevel_p": 0.07951016255182528,
+    "cnn_vs_randomforest_foldlevel_t": 2.338483539765649,
+    "cnn_vs_randomforest_p_t": 0.00047416503991171117,
+    "cnn_vs_randomforest_p_w": 0.2704132265363627,
+    "cnn_vs_randomforest_t": 3.5501776787230233,
+    "cnn_vs_svr_W": 9044,
+    "cnn_vs_svr_cohen_d": -0.15046386945531434,
+    "cnn_vs_svr_foldlevel_p": 0.07888800579334579,
+    "cnn_vs_svr_foldlevel_t": -2.345666716968554,
+    "cnn_vs_svr_p_t": 0.029180205507148126,
+    "cnn_vs_svr_p_w": 0.009022536304925985,
+    "cnn_vs_svr_t": -2.195947879718968,
+    "plsr_fold1_rmse": 0.13418115479101914,
+    "plsr_fold2_rmse": 0.14461362115907228,
+    "plsr_fold3_rmse": 0.13554455557932066,
+    "plsr_fold4_rmse": 0.14058891552291786,
+    "plsr_fold5_rmse": 0.15839616392008926,
+    "plsr_mean_r2": 0.7449385910864859,
+    "plsr_mean_rmse": 0.14266488219448384,
+    "plsr_mean_rpd": 2.0616880392250243,
+    "plsr_oof_r2": 0.7675846938331707,
+    "plsr_oof_rmse": 0.14286411430177037,
+    "plsr_oof_rpd": 2.0791676450067618,
+    "plsr_sd_r2": 0.06675382302364435,
+    "plsr_sd_rmse": 0.008697736805247953,
+    "randomforest_fold1_rmse": 0.17584501964493918,
+    "randomforest_fold2_rmse": 0.17339751635269676,
+    "randomforest_fold3_rmse": 0.16662178325239796,
+    "randomforest_fold4_rmse": 0.12546933220813686,
+    "randomforest_fold5_rmse": 0.2022715481184547,
+    "randomforest_mean_r2": 0.6408737639354778,
+    "randomforest_mean_rmse": 0.16872103991532508,
+    "randomforest_mean_rpd": 1.7740210606032385,
+    "randomforest_oof_r2": 0.668761885043441,
+    "randomforest_oof_rmse": 0.17055362022959716,
+    "randomforest_oof_rpd": 1.741613245669715,
+    "randomforest_sd_r2": 0.11949626959364455,
+    "randomforest_sd_rmse": 0.02479263688222938,
+    "svr_fold1_rmse": 0.1199391366511497,
+    "svr_fold2_rmse": 0.1217792369791054,
+    "svr_fold3_rmse": 0.12174167641114714,
+    "svr_fold4_rmse": 0.10014482756916608,
+    "svr_fold5_rmse": 0.1261670384736076,
+    "svr_mean_r2": 0.8248295684140767,
+    "svr_mean_rmse": 0.11795438321683518,
+    "svr_mean_rpd": 2.499941607736297,
+    "svr_oof_r2": 0.8405063280866225,
+    "svr_oof_rmse": 0.1183484347474889,
+    "svr_oof_rpd": 2.5098637318064845,
+    "svr_sd_r2": 0.05227239650525596,
+    "svr_sd_rmse": 0.009138274683674941,
+    "wall_s": 219.594908952713
+  },
+  "curves": {
+    "fold_rmse_cnn": [
+      [
+        1,
+        0.1405
+      ],
+      [
+        2,
+        0.1378
+      ],
+      [
+        3,
+        0.1446
+      ],
+      [
+        4,
+        0.131
+      ],
+      [
+        5,
+        0.1165
+      ]
+    ],
+    "fold_rmse_pls": [
+      [
+        1,
+        0.1342
+      ],
+      [
+        2,
+        0.1446
+      ],
+      [
+        3,
+        0.1355
+      ],
+      [
+        4,
+        0.1406
+      ],
+      [
+        5,
+        0.1584
+      ]
+    ],
+    "fold_rmse_svr": [
+      [
+        1,
+        0.1199
+      ],
+      [
+        2,
+        0.1218
+      ],
+      [
+        3,
+        0.1217
+      ],
+      [
+        4,
+        0.1001
+      ],
+      [
+        5,
+        0.1262
+      ]
+    ]
+  },
+  "threads": 1,
+  "device": "mps",
+  "pipeline": [
+    "load+split",
+    "5 folds x 4 models",
+    "table 4B",
+    "paired tests"
+  ],
+  "progress": {
+    "done": 5,
+    "total": 5,
+    "unit": "fold"
+  }
+}

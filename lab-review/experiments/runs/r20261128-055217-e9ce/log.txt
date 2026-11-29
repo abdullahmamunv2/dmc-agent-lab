@@ -1,0 +1,48 @@
+RUN_PROGRESS 1/5 fold
+RUN_METRIC fold_rmse=0.27487 step=1
+  fold 1: n_train=160 n_test=40 inner=nan cfg={}
+RUN_PROGRESS 2/5 fold
+RUN_METRIC fold_rmse=0.11481 step=2
+  fold 2: n_train=82 n_test=40 inner=nan cfg={}
+RUN_PROGRESS 3/5 fold
+RUN_METRIC fold_rmse=0.07170 step=3
+  fold 3: n_train=73 n_test=40 inner=nan cfg={}
+RUN_PROGRESS 4/5 fold
+RUN_METRIC fold_rmse=0.15229 step=4
+  fold 4: n_train=98 n_test=40 inner=nan cfg={}
+RUN_PROGRESS 5/5 fold
+RUN_METRIC fold_rmse=0.74609 step=5
+  fold 5: n_train=93 n_test=40 inner=nan cfg={}
+~/dmc-agent-labrun/lab-review/experiments/scripts/common.py:354: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  M[f"spearman_block{b}"] = float(spearmanr(y[m], p[m]).correlation)
+RUN_METRIC rmse=0.36707
+{
+ "rmse": 0.36707424890797236,
+ "r2": -0.5426083904406724,
+ "rpd": 0.8071618276279712,
+ "bias": -0.08375639785643268,
+ "slope": -0.19652346457922634,
+ "rmse_within": 0.040273129600841395,
+ "rpd_within": 1.0127393670836664,
+ "rmse_block1": 0.2748684648699752,
+ "rmse_block2": 0.11480556256315709,
+ "rmse_block3": 0.07169738060974072,
+ "rmse_block4": 0.15228765165540703,
+ "rmse_block5": 0.7460914740488085,
+ "rmse_fold_1": 0.2748684648699752,
+ "rmse_fold_2": 0.11480556256315709,
+ "rmse_fold_3": 0.07169738060974072,
+ "rmse_fold_4": 0.15228765165540703,
+ "rmse_fold_5": 0.7460914740488085,
+ "interior_rmse": 0.11763270580987756,
+ "interior_r2": -0.2338800020462093,
+ "interior_rpd": 0.904025497304427,
+ "interior_bias": 0.01750053097538997,
+ "interior_slope": -0.09697363632716752,
+ "interior_rmse_within": 0.051589681898236164,
+ "interior_rpd_within": 1.0127393670836664,
+ "interior_rmse_block2": 0.11480556256315709,
+ "interior_rmse_block3": 0.07169738060974072,
+ "interior_rmse_block4": 0.15228765165540703,
+ "wall_s": 0.0028002262115478516
+}

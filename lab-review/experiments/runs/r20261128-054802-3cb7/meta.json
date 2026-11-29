@@ -1,0 +1,12 @@
+{
+ "kind": "smoke",
+ "protocol": "B",
+ "method": "gbm",
+ "seed": 0,
+ "run_id": "r20261128-054802-3cb7",
+ "device": "cpu",
+ "threads": 8,
+ "data_sha256": "9b4606da713a5229c352bd16e0fb8d1c3e5e0c7ef2984a2bf1fc49d682295204",
+ "n_dev": 200,
+ "dropped_from_training": []
+}

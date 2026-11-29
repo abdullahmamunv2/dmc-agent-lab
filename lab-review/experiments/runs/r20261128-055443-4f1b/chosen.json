@@ -1,0 +1,62 @@
+[
+ {
+  "fold": 0,
+  "n_train": 96,
+  "n_test": 104,
+  "n_configs": 40,
+  "inner_rmse": 0.12150328643175827,
+  "config": {
+   "spectral": "msc",
+   "target": "log",
+   "n_components": 21
+  }
+ },
+ {
+  "fold": 1,
+  "n_train": 176,
+  "n_test": 24,
+  "n_configs": 40,
+  "inner_rmse": 0.10585500779210526,
+  "config": {
+   "spectral": "sg1_w11_p2_d1",
+   "target": "log",
+   "n_components": 22
+  }
+ },
+ {
+  "fold": 2,
+  "n_train": 176,
+  "n_test": 24,
+  "n_configs": 40,
+  "inner_rmse": 0.09375431336343183,
+  "config": {
+   "spectral": "snv_sg1",
+   "target": "log",
+   "n_components": 14
+  }
+ },
+ {
+  "fold": 3,
+  "n_train": 176,
+  "n_test": 24,
+  "n_configs": 40,
+  "inner_rmse": 0.12691664339719314,
+  "config": {
+   "spectral": "sg1_w11_p2_d1",
+   "target": "log",
+   "n_components": 14
+  }
+ },
+ {
+  "fold": 4,
+  "n_train": 176,
+  "n_test": 24,
+  "n_configs": 40,
+  "inner_rmse": 0.11644433019701454,
+  "config": {
+   "spectral": "sg2_w15_p2_d2",
+   "target": "log",
+   "n_components": 11
+  }
+ }
+]

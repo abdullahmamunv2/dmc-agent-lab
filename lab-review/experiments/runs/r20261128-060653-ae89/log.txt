@@ -1,0 +1,31 @@
+candidates with all 10 runs: ['mean', 'stage_clf', 'ridge', 'plsr', 'krr', 'svr']
+RUN_PROGRESS 1/6 step
+selected A: stage_clf best stage_clf eligible ['stage_clf', 'krr', 'svr'] | B: mean best stage_clf eligible ['mean', 'stage_clf', 'svr']
+RUN_PROGRESS 2/6 step
+Traceback (most recent call last):
+  File "~/dmc-agent-labrun/lab-review/experiments/scripts/analysis.py", line 88, in <module>
+    SA = {m: seedavg("B", m) for m in P}
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/dmc-agent-labrun/lab-review/experiments/scripts/analysis.py", line 88, in <dictcomp>
+    SA = {m: seedavg("B", m) for m in P}
+             ^^^^^^^^^^^^^^^
+  File "~/dmc-agent-labrun/lab-review/experiments/scripts/analysis.py", line 43, in seedavg
+    return g.loc[d["ids"]]  # dev order
+           ~~~~~^^^^^^^^^^
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/pandas/core/indexing.py", line 1342, in __getitem__
+    return self._getitem_axis(maybe_callable, axis=axis)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/pandas/core/indexing.py", line 1923, in _getitem_axis
+    return self._getitem_iterable(key, axis=axis)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/pandas/core/indexing.py", line 1863, in _getitem_iterable
+    keyarr, indexer = self._get_listlike_indexer(key, axis)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/pandas/core/indexing.py", line 2093, in _get_listlike_indexer
+    keyarr, indexer = ax._get_indexer_strict(key, axis_name)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 6557, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "~/dmc-agent-labrun/.venv/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 6609, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['M201', 'M202', 'M203', 'M204', 'M205', 'M206', 'M207', 'M208', 'M209', 'M210', 'M211', 'M212', 'M213', 'M214', 'M215', 'M216', 'M217', 'M218', 'M219', 'M220', 'M221', 'M222', 'M223', 'M224', 'M225', 'M226', 'M227', 'M228', 'M229', 'M230', 'M231', 'M232', 'M233', 'M234', 'M235', 'M236', 'M237', 'M238', 'M239', 'M240', 'M241', 'M242', 'M243', 'M244', 'M245', 'M246', 'M247', 'M248', 'M249', 'M250'] not in index"

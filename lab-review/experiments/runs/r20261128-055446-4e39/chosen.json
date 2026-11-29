@@ -1,0 +1,62 @@
+[
+ {
+  "fold": 1,
+  "n_train": 160,
+  "n_test": 40,
+  "n_configs": 40,
+  "inner_rmse": 0.26165239488536696,
+  "config": {
+   "spectral": "msc",
+   "target": "log",
+   "n_components": 8
+  }
+ },
+ {
+  "fold": 2,
+  "n_train": 82,
+  "n_test": 40,
+  "n_configs": 40,
+  "inner_rmse": 0.2745919022347338,
+  "config": {
+   "spectral": "snv_sg1",
+   "target": "log",
+   "n_components": 11
+  }
+ },
+ {
+  "fold": 3,
+  "n_train": 73,
+  "n_test": 40,
+  "n_configs": 40,
+  "inner_rmse": 0.24474087717383905,
+  "config": {
+   "spectral": "snv",
+   "target": "log",
+   "n_components": 16
+  }
+ },
+ {
+  "fold": 4,
+  "n_train": 98,
+  "n_test": 40,
+  "n_configs": 40,
+  "inner_rmse": 0.2443528808306612,
+  "config": {
+   "spectral": "sg1_w11_p2_d1",
+   "target": "log",
+   "n_components": 15
+  }
+ },
+ {
+  "fold": 5,
+  "n_train": 93,
+  "n_test": 40,
+  "n_configs": 40,
+  "inner_rmse": 0.10307396519271572,
+  "config": {
+   "spectral": "sg2_w15_p2_d2",
+   "target": "log",
+   "n_components": 12
+  }
+ }
+]

@@ -1,0 +1,62 @@
+{
+  "id": "r20261128-054554-6cb4",
+  "name": "freeze-twins-holdout",
+  "group": "setup",
+  "agent": "Research Engineer",
+  "command": "~/dmc-agent-labrun/.venv/bin/python -u scripts/setup_freeze.py",
+  "params": {
+    "holdout_per_block": 10,
+    "settings": "protocol_settings.json",
+    "step": "setup"
+  },
+  "seed": 20261128,
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-28T05:45:54.947725-06:00",
+  "ended": "2026-11-28T05:46:06.123909-06:00",
+  "wall_s": 11.176,
+  "code": "git:cf20fef1d134+untracked:ec744d0af18d1523",
+  "data": {
+    "~/dmc-agent-labrun/SpectroFood_dataset.csv": "9b4606da713a5229c352bd16e0fb8d1c3e5e0c7ef2984a2bf1fc49d682295204",
+    "~/dmc-agent-labrun/lab-review/experiments/protocol_settings.json": "66accd21a1b8cfb55b3780ec5255e11f5bec4d18248836d89b63737d978f6cfb"
+  },
+  "env": "0d561b29072c50333a430e9cedb8a596d05a5ba75de861733f50cb361aeb5fc3",
+  "metrics": {
+    "data_sha256_prefix_matches_audit": 1,
+    "dev_n_total": 200,
+    "holdout_adjust_moves": 22,
+    "holdout_groups_crossing": 0,
+    "holdout_initial_fold_cost": 56,
+    "holdout_n_block1": 10,
+    "holdout_n_block2": 10,
+    "holdout_n_block3": 10,
+    "holdout_n_block4": 10,
+    "holdout_n_block5": 10,
+    "holdout_n_total": 50,
+    "largest_twin_group_rows_in_block1": 8,
+    "largest_twin_group_rows_in_block2": 19,
+    "largest_twin_group_rows_in_block3": 11,
+    "largest_twin_group_rows_in_block4": 37,
+    "largest_twin_group_rows_in_block5": 29,
+    "largest_twin_group_size": 96,
+    "n_rows": 250,
+    "n_rows_in_spanning_groups": 110,
+    "n_rows_in_twin_groups": 175,
+    "n_twin_groups_size_ge2": 29,
+    "n_twin_groups_spanning_blocks": 7,
+    "n_twin_groups_total": 104
+  },
+  "threads": 8,
+  "device": "mps",
+  "pipeline": [
+    "hash data",
+    "twin groups",
+    "draw holdout",
+    "write frozen"
+  ],
+  "progress": {
+    "done": 3,
+    "total": 3,
+    "unit": "step"
+  }
+}

@@ -1,0 +1,13 @@
+candidates with all 10 runs: ['mean', 'stage_clf', 'ridge', 'plsr', 'krr', 'svr']
+RUN_PROGRESS 1/6 step
+Traceback (most recent call last):
+  File "~/dmc-agent-labrun/lab-review/experiments/scripts/analysis.py", line 78, in <module>
+    selA, bestA, elA = select_A(); selB, bestB, elB = select_B()
+                       ^^^^^^^^^^
+  File "~/dmc-agent-labrun/lab-review/experiments/scripts/analysis.py", line 67, in select_A
+    mbar = {m: rA[m].mean() for m in P}; b = min(POOL, key=lambda m: mbar[m])
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/dmc-agent-labrun/lab-review/experiments/scripts/analysis.py", line 67, in <lambda>
+    mbar = {m: rA[m].mean() for m in P}; b = min(POOL, key=lambda m: mbar[m])
+                                                                     ~~~~^^^
+KeyError: 'rf'

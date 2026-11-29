@@ -1,0 +1,25 @@
+{
+  "id": "r20261127-211943-336e",
+  "name": "copy + patch train_and_evaluate.py",
+  "group": "prepare",
+  "agent": "Research Engineer",
+  "command": "~/dmc-agent-labrun/.venv/bin/python scripts/make_patched_train_and_evaluate.py",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-27T21:19:43.305182-06:00",
+  "ended": "2026-11-27T21:19:44.164939-06:00",
+  "wall_s": 0.859,
+  "code": "git:cf20fef1d134+untracked:d6b7980cd5abccba",
+  "env": "0d561b29072c50333a430e9cedb8a596d05a5ba75de861733f50cb361aeb5fc3",
+  "metrics": {
+    "diff_lines": 44,
+    "n_patches": 4
+  },
+  "threads": 8,
+  "device": "mps",
+  "pipeline": [
+    "copy",
+    "patch",
+    "diff"
+  ]
+}

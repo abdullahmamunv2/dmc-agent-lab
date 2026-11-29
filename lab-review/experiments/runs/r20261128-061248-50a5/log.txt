@@ -1,0 +1,54 @@
+RUN_PROGRESS 1/5 fold
+RUN_METRIC fold_rmse=0.01933 step=1
+  fold 1: n_train=160 n_test=40 inner=0.25565 cfg={'spectral': 'sg2_w15_p2_d2', 'target': 'log', 'lr': 0.00044643972582725347, 'weight_decay': 0.0006521486528114299, 'epochs': 400, 'dropout': 0, 'batch': 16, 'optimizer': 'adam', 'loss': 'mse', 'early_stopping': False}
+RUN_PROGRESS 2/5 fold
+RUN_METRIC fold_rmse=0.10085 step=2
+  fold 2: n_train=82 n_test=40 inner=0.29929 cfg={'spectral': 'sg2_w15_p2_d2', 'target': 'log', 'lr': 0.0003533786814848815, 'weight_decay': 5.2144490170647785e-05, 'epochs': 100, 'dropout': 0.2, 'batch': 16, 'optimizer': 'adam', 'loss': 'mse', 'early_stopping': False}
+RUN_PROGRESS 3/5 fold
+RUN_METRIC fold_rmse=0.16919 step=3
+  fold 3: n_train=73 n_test=40 inner=0.24380 cfg={'spectral': 'snv_sg1', 'target': 'log', 'lr': 0.009147669590707376, 'weight_decay': 3.3531297169244034e-06, 'epochs': 200, 'dropout': 0.4, 'batch': 32, 'optimizer': 'adam', 'loss': 'mse', 'early_stopping': False}
+RUN_PROGRESS 4/5 fold
+RUN_METRIC fold_rmse=0.18962 step=4
+  fold 4: n_train=98 n_test=40 inner=0.21597 cfg={'spectral': 'raw', 'target': 'log', 'lr': 0.00016610984513305103, 'weight_decay': 5.390399371529056e-05, 'epochs': 100, 'dropout': 0.4, 'batch': 16, 'optimizer': 'adam', 'loss': 'mse', 'early_stopping': False}
+RUN_PROGRESS 5/5 fold
+RUN_METRIC fold_rmse=0.70504 step=5
+  fold 5: n_train=93 n_test=40 inner=0.10300 cfg={'spectral': 'sg2_w15_p2_d2', 'target': 'log', 'lr': 0.00013670077485057304, 'weight_decay': 0.001098913436723106, 'epochs': 100, 'dropout': 0.2, 'batch': 32, 'optimizer': 'adam', 'loss': 'mse', 'early_stopping': False}
+RUN_METRIC rmse=0.33829
+{
+ "rmse": 0.33829073116045894,
+ "r2": -0.3101712010869677,
+ "rpd": 0.8758393131474463,
+ "bias": -0.12952437667849329,
+ "slope": -0.016035703567143813,
+ "rmse_within": 0.06743234090384387,
+ "rpd_within": 0.6048460313812069,
+ "rmse_block1": 0.01932873180727039,
+ "spearman_block1": -0.09118198874296438,
+ "rmse_block2": 0.10084677181099418,
+ "spearman_block2": 0.10094755650017079,
+ "rmse_block3": 0.16919363897865952,
+ "spearman_block3": 0.40919324577861166,
+ "rmse_block4": 0.18962121487425893,
+ "spearman_block4": 0.23256250318750168,
+ "rmse_block5": 0.7050366870498176,
+ "spearman_block5": 0.4037252581183401,
+ "rmse_fold_1": 0.01932873180727039,
+ "rmse_fold_2": 0.10084677181099418,
+ "rmse_fold_3": 0.16919363897865952,
+ "rmse_fold_4": 0.18962121487425893,
+ "rmse_fold_5": 0.7050366870498176,
+ "interior_rmse": 0.15785305823869825,
+ "interior_r2": -1.2218910133735603,
+ "interior_rpd": 0.6736832757983878,
+ "interior_bias": 0.013985914383191396,
+ "interior_slope": -0.194580327434119,
+ "interior_rmse_within": 0.08410734839640674,
+ "interior_rpd_within": 0.6211930680232869,
+ "interior_rmse_block2": 0.10084677181099418,
+ "interior_spearman_block2": 0.10094755650017079,
+ "interior_rmse_block3": 0.16919363897865952,
+ "interior_spearman_block3": 0.40919324577861166,
+ "interior_rmse_block4": 0.18962121487425893,
+ "interior_spearman_block4": 0.23256250318750168,
+ "wall_s": 32463.008373975754
+}

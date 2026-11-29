@@ -1,0 +1,20 @@
+67033 57545  36.7       03:38 ~/dmc-agent-labrun/.venv/bin/python scripts/repro_table4b.py --cnn-seed 42 --cv kfold --tag faithful
+67101 57545  38.8       03:35 ~/dmc-agent-labrun/.venv/bin/python scripts/repro_part1.py
+67234 67033   0.0       03:28 ~/dmc-agent-labrun/.venv/bin/python -B -c from joblib.externals.loky.backend.resource_tracker import main; main(4, False)
+67239 67033   0.0       03:28 ~/dmc-agent-labrun/.venv/bin/python -m joblib.externals.loky.backend.popen_loky_posix --process-name LokyProcess-1 --pipe 21
+67240 67033   0.0       03:28 ~/dmc-agent-labrun/.venv/bin/python -m joblib.externals.loky.backend.popen_loky_posix --process-name LokyProcess-2 --pipe 23
+67241 67033   0.0       03:28 ~/dmc-agent-labrun/.venv/bin/python -m joblib.externals.loky.backend.popen_loky_posix --process-name LokyProcess-3 --pipe 26
+67242 67033   0.0       03:28 ~/dmc-agent-labrun/.venv/bin/python -m joblib.externals.loky.backend.popen_loky_posix --process-name LokyProcess-4 --pipe 28
+67243 67033   0.0       03:28 ~/dmc-agent-labrun/.venv/bin/python -m joblib.externals.loky.backend.popen_loky_posix --process-name LokyProcess-5 --pipe 30
+67244 67033   0.0       03:28 ~/dmc-agent-labrun/.venv/bin/python -m joblib.externals.loky.backend.popen_loky_posix --process-name LokyProcess-6 --pipe 32
+67245 67033   0.0       03:28 ~/dmc-agent-labrun/.venv/bin/python -m joblib.externals.loky.backend.popen_loky_posix --process-name LokyProcess-7 --pipe 34
+67246 67033   0.0       03:28 ~/dmc-agent-labrun/.venv/bin/python -m joblib.externals.loky.backend.popen_loky_posix --process-name LokyProcess-8 --pipe 36
+67374 67101   0.0       03:22 ~/dmc-agent-labrun/.venv/bin/python -B -c from joblib.externals.loky.backend.resource_tracker import main; main(4, False)
+67376 67101   0.0       03:22 ~/dmc-agent-labrun/.venv/bin/python -m joblib.externals.loky.backend.popen_loky_posix --process-name LokyProcess-1 --pipe 21
+67377 67101   0.0       03:22 ~/dmc-agent-labrun/.venv/bin/python -m joblib.externals.loky.backend.popen_loky_posix --process-name LokyProcess-2 --pipe 23
+67378 67101   0.0       03:22 ~/dmc-agent-labrun/.venv/bin/python -m joblib.externals.loky.backend.popen_loky_posix --process-name LokyProcess-3 --pipe 26
+67379 67101   0.0       03:22 ~/dmc-agent-labrun/.venv/bin/python -m joblib.externals.loky.backend.popen_loky_posix --process-name LokyProcess-4 --pipe 28
+67380 67101   0.0       03:22 ~/dmc-agent-labrun/.venv/bin/python -m joblib.externals.loky.backend.popen_loky_posix --process-name LokyProcess-5 --pipe 30
+67381 67101   0.0       03:22 ~/dmc-agent-labrun/.venv/bin/python -m joblib.externals.loky.backend.popen_loky_posix --process-name LokyProcess-6 --pipe 32
+67382 67101   0.0       03:22 ~/dmc-agent-labrun/.venv/bin/python -m joblib.externals.loky.backend.popen_loky_posix --process-name LokyProcess-7 --pipe 34
+67383 67101   0.0       03:22 ~/dmc-agent-labrun/.venv/bin/python -m joblib.externals.loky.backend.popen_loky_posix --process-name LokyProcess-8 --pipe 36

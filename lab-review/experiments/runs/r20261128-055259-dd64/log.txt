@@ -1,0 +1,54 @@
+RUN_PROGRESS 1/5 fold
+RUN_METRIC fold_rmse=0.02236 step=1
+  fold 1: n_train=160 n_test=40 inner=0.26785 cfg={'spectral': 'snv_sg1', 'target': 'log', 'n_pcs': 11, 'C': 3.148644371304973}
+RUN_PROGRESS 2/5 fold
+RUN_METRIC fold_rmse=0.04284 step=2
+  fold 2: n_train=82 n_test=40 inner=0.34652 cfg={'spectral': 'raw', 'target': 'log', 'n_pcs': 12, 'C': 0.004436593968602966}
+RUN_PROGRESS 3/5 fold
+RUN_METRIC fold_rmse=0.05572 step=3
+  fold 3: n_train=73 n_test=40 inner=0.25326 cfg={'spectral': 'snv_sg1', 'target': 'log', 'n_pcs': 4, 'C': 0.0010506567543649356}
+RUN_PROGRESS 4/5 fold
+RUN_METRIC fold_rmse=0.16027 step=4
+  fold 4: n_train=98 n_test=40 inner=0.22596 cfg={'spectral': 'sg2_w15_p2_d2', 'target': 'log', 'n_pcs': 9, 'C': 0.001753073620120425}
+RUN_PROGRESS 5/5 fold
+RUN_METRIC fold_rmse=0.73116 step=5
+  fold 5: n_train=93 n_test=40 inner=0.11702 cfg={'spectral': 'snv_sg1', 'target': 'log', 'n_pcs': 7, 'C': 0.022562985929681492}
+RUN_METRIC rmse=0.33637
+{
+ "rmse": 0.3363704261562204,
+ "r2": -0.29533906258655795,
+ "rpd": 0.880839391885536,
+ "bias": -0.15703392607590147,
+ "slope": 0.0004436867084011526,
+ "rmse_within": 0.044523370499566325,
+ "rpd_within": 0.916062358370462,
+ "rmse_block1": 0.02235815767403415,
+ "spearman_block1": 0.2561456228247663,
+ "rmse_block2": 0.04284326058193647,
+ "spearman_block2": 0.2870813409763221,
+ "rmse_block3": 0.05572310215007598,
+ "spearman_block3": -0.11144465290806756,
+ "rmse_block4": 0.1602659719425676,
+ "spearman_block4": 0.3353815848710442,
+ "rmse_block5": 0.7311632101622689,
+ "spearman_block5": 0.3135497850092815,
+ "rmse_fold_1": 0.02235815767403415,
+ "rmse_fold_2": 0.04284326058193647,
+ "rmse_fold_3": 0.05572310215007598,
+ "rmse_fold_4": 0.1602659719425676,
+ "rmse_fold_5": 0.7311632101622689,
+ "interior_rmse": 0.10103760166923892,
+ "interior_r2": 0.0897036330720069,
+ "interior_rpd": 1.0525088047632887,
+ "interior_bias": -0.025032958981847916,
+ "interior_slope": 0.11922682565726253,
+ "interior_rmse_within": 0.057005010587696414,
+ "interior_rpd_within": 0.9165317444032544,
+ "interior_rmse_block2": 0.04284326058193647,
+ "interior_spearman_block2": 0.2870813409763221,
+ "interior_rmse_block3": 0.05572310215007598,
+ "interior_spearman_block3": -0.11144465290806756,
+ "interior_rmse_block4": 0.1602659719425676,
+ "interior_spearman_block4": 0.3353815848710442,
+ "wall_s": 3.666795015335083
+}

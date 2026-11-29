@@ -1,0 +1,28 @@
+{
+  "id": "r20261128-055049-7702",
+  "name": "bench cnn fit cpu threads",
+  "group": "smoke",
+  "agent": "Research Engineer",
+  "command": "~/dmc-agent-labrun/.venv/bin/python -u scripts/bench_cnn.py",
+  "params": {
+    "step": "timing"
+  },
+  "seed": 0,
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-28T05:50:49.646876-06:00",
+  "ended": "2026-11-28T05:51:21.498186-06:00",
+  "wall_s": 31.85,
+  "code": "git:cf20fef1d134+untracked:c6cfc048bce8e58f",
+  "env": "0d561b29072c50333a430e9cedb8a596d05a5ba75de861733f50cb361aeb5fc3",
+  "metrics": {
+    "sec_100ep_cpu_1thr": 9.988214015960693,
+    "sec_100ep_cpu_2thr": 8.793457269668579,
+    "sec_100ep_cpu_4thr": 9.080597162246704
+  },
+  "threads": 8,
+  "device": "mps",
+  "pipeline": [
+    "time 3 fits"
+  ]
+}

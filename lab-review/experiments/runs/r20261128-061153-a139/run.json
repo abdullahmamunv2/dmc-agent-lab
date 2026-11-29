@@ -1,0 +1,29 @@
+{
+  "id": "r20261128-061153-a139",
+  "name": "byte-identical spectra check",
+  "group": "data-quality",
+  "agent": "Research Engineer",
+  "command": "~/dmc-agent-labrun/.venv/bin/python -u scripts/dq_identical.py",
+  "params": {
+    "check": "byte-identical spectra",
+    "step": "data-quality"
+  },
+  "seed": 0,
+  "status": "failed",
+  "exit": 1,
+  "started": "2026-11-28T06:11:53.8438-06:00",
+  "ended": "2026-11-28T06:11:58.975379-06:00",
+  "wall_s": 5.131,
+  "code": "git:cf20fef1d134+untracked:f8161094e9981647",
+  "data": {
+    "~/dmc-agent-labrun/SpectroFood_dataset.csv": "9b4606da713a5229c352bd16e0fb8d1c3e5e0c7ef2984a2bf1fc49d682295204"
+  },
+  "env": "0d561b29072c50333a430e9cedb8a596d05a5ba75de861733f50cb361aeb5fc3",
+  "threads": 1,
+  "device": "mps",
+  "pipeline": [
+    "read csv text",
+    "compare spectra",
+    "report"
+  ]
+}

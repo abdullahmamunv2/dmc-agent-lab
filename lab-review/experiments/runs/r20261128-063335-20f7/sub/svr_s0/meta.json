@@ -1,0 +1,7 @@
+{
+ "kind": "sensitivity",
+ "method": "svr",
+ "seed": 0,
+ "twin_r": 0.9999,
+ "run_id": "r20261128-063335-20f7/sub/svr_s0"
+}

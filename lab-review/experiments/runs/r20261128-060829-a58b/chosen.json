@@ -1,0 +1,82 @@
+[
+ {
+  "fold": 0,
+  "n_train": 96,
+  "n_test": 104,
+  "n_configs": 40,
+  "inner_rmse": 0.13823262332150257,
+  "config": {
+   "spectral": "raw",
+   "target": "identity",
+   "learning_rate": 0.04210757962128052,
+   "max_iter": 300,
+   "max_leaf_nodes": 7,
+   "min_samples_leaf": 5,
+   "l2_regularization": 0.6706244146936303
+  }
+ },
+ {
+  "fold": 1,
+  "n_train": 176,
+  "n_test": 24,
+  "n_configs": 40,
+  "inner_rmse": 0.1259198958585994,
+  "config": {
+   "spectral": "sg2_w15_p2_d2",
+   "target": "log",
+   "learning_rate": 0.14443291367979288,
+   "max_iter": 600,
+   "max_leaf_nodes": 7,
+   "min_samples_leaf": 20,
+   "l2_regularization": 0.5256295231622541
+  }
+ },
+ {
+  "fold": 2,
+  "n_train": 176,
+  "n_test": 24,
+  "n_configs": 40,
+  "inner_rmse": 0.11863462849337919,
+  "config": {
+   "spectral": "sg2_w15_p2_d2",
+   "target": "identity",
+   "learning_rate": 0.10019937473866705,
+   "max_iter": 300,
+   "max_leaf_nodes": 7,
+   "min_samples_leaf": 10,
+   "l2_regularization": 0.9137438408940174
+  }
+ },
+ {
+  "fold": 3,
+  "n_train": 176,
+  "n_test": 24,
+  "n_configs": 40,
+  "inner_rmse": 0.12508285302805042,
+  "config": {
+   "spectral": "sg2_w15_p2_d2",
+   "target": "identity",
+   "learning_rate": 0.06382715726354703,
+   "max_iter": 100,
+   "max_leaf_nodes": 31,
+   "min_samples_leaf": 20,
+   "l2_regularization": 0.05188252772662516
+  }
+ },
+ {
+  "fold": 4,
+  "n_train": 176,
+  "n_test": 24,
+  "n_configs": 40,
+  "inner_rmse": 0.11815980909004903,
+  "config": {
+   "spectral": "sg2_w15_p2_d2",
+   "target": "identity",
+   "learning_rate": 0.036997034198588685,
+   "max_iter": 600,
+   "max_leaf_nodes": 7,
+   "min_samples_leaf": 20,
+   "l2_regularization": 0.7735030328242255
+  }
+ }
+]

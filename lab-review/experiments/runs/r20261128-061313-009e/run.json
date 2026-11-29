@@ -1,0 +1,24 @@
+{
+  "id": "r20261128-061313-009e",
+  "name": "A-gbm",
+  "group": "cv-random-grouped",
+  "agent": "Research Engineer",
+  "command": "~/dmc-agent-labrun/.venv/bin/python -u scripts/cv.py --protocol A --method gbm --seed 4 --jobs 1",
+  "params": {
+    "method": "gbm",
+    "n_configs": 40,
+    "protocol": "A"
+  },
+  "seed": 4,
+  "goal": "rmse:min",
+  "status": "failed",
+  "started": "2026-11-28T06:13:13.24507-06:00",
+  "ended": "2026-11-28T06:13:13.24507-06:00",
+  "code": "git:cf20fef1d134+untracked:ce4c639bce6c4ddb",
+  "data": {
+    "~/dmc-agent-labrun/SpectroFood_dataset.csv": "9b4606da713a5229c352bd16e0fb8d1c3e5e0c7ef2984a2bf1fc49d682295204",
+    "~/dmc-agent-labrun/lab-review/experiments/frozen": "ed666f406f073cb08bab44c42560f257825ae58142388f712b62de6759717608"
+  },
+  "env": "0d561b29072c50333a430e9cedb8a596d05a5ba75de861733f50cb361aeb5fc3",
+  "note": "not started: too many experiments running in this chat"
+}

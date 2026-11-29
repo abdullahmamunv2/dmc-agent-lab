@@ -1,0 +1,6 @@
+RUN_PROGRESS 1/5 fold
+RUN_METRIC fold_rmse_cnn=0.1051 fold_rmse_pls=0.1342 fold_rmse_svr=0.1199 step=1
+  fold 1: PLS LV={'n_components': 10} SVR={'svr__C': 10.0, 'svr__epsilon': 0.03, 'svr__gamma': 0.001} RF={'max_depth': 5, 'max_features': 0.2, 'max_samples': 1.0, 'min_samples_leaf': 3} CNN epochs=40
+RUN_PROGRESS 2/5 fold
+RUN_METRIC fold_rmse_cnn=0.1234 fold_rmse_pls=0.1446 fold_rmse_svr=0.1218 step=2
+  fold 2: PLS LV={'n_components': 10} SVR={'svr__C': 10.0, 'svr__epsilon': 0.03, 'svr__gamma': 0.001} RF={'max_depth': 5, 'max_features': 0.2, 'max_samples': 1.0, 'min_samples_leaf': 3} CNN epochs=40

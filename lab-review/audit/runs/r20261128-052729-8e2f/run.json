@@ -1,0 +1,78 @@
+{
+  "id": "r20261128-052729-8e2f",
+  "name": "Table 4B faithful (KFold rs=42, CNN seed 42)",
+  "group": "faithful",
+  "agent": "Research Engineer",
+  "command": "~/dmc-agent-labrun/.venv/bin/python -u scripts/repro_table4b.py --cnn-seed 42 --cv kfold --tag faithful",
+  "params": {
+    "cnn_epochs": 40,
+    "cnn_patience": 10,
+    "cnn_seed": 42,
+    "cv": "KFold(5,shuffle,rs=42)",
+    "n_dev": 213,
+    "rerun_of": "r20261127-211958-025f",
+    "rf_trees": 50
+  },
+  "seed": 42,
+  "goal": "cnn1d_oof_r2:max",
+  "status": "stopped",
+  "started": "2026-11-28T05:27:29.276592-06:00",
+  "ended": "2026-11-28T05:30:15.419507-06:00",
+  "wall_s": 166.142,
+  "code": "git:cf20fef1d134+untracked:3213b439e1279619",
+  "data": {
+    "~/dmc-agent-labrun/SpectroFood_dataset.csv": "9b4606da713a5229c352bd16e0fb8d1c3e5e0c7ef2984a2bf1fc49d682295204",
+    "~/dmc-agent-labrun/plsr_split_ks70_15_15.csv": "ea983ec1ddbc3dfff99f0f17c3f03d176626d2d3e45b5d666370f8ec9667cdf5"
+  },
+  "env": "0d561b29072c50333a430e9cedb8a596d05a5ba75de861733f50cb361aeb5fc3",
+  "metrics": {
+    "fold_rmse_cnn": 0.1234,
+    "fold_rmse_pls": 0.1446,
+    "fold_rmse_svr": 0.1218
+  },
+  "curves": {
+    "fold_rmse_cnn": [
+      [
+        1,
+        0.1051
+      ],
+      [
+        2,
+        0.1234
+      ]
+    ],
+    "fold_rmse_pls": [
+      [
+        1,
+        0.1342
+      ],
+      [
+        2,
+        0.1446
+      ]
+    ],
+    "fold_rmse_svr": [
+      [
+        1,
+        0.1199
+      ],
+      [
+        2,
+        0.1218
+      ]
+    ]
+  },
+  "threads": 8,
+  "device": "mps",
+  "pipeline": [
+    "load+split",
+    "5 folds x 4 models",
+    "table 4B",
+    "paired tests"
+  ],
+  "progress": {
+    "done": 2,
+    "total": 5,
+    "unit": "fold"
+  }
+}

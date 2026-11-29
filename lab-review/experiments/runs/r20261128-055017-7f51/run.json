@@ -1,0 +1,23 @@
+{
+  "id": "r20261128-055017-7f51",
+  "name": "bench cnn fit cpu vs mps",
+  "group": "smoke",
+  "agent": "Research Engineer",
+  "command": "~/dmc-agent-labrun/.venv/bin/python -u scripts/bench_cnn.py",
+  "params": {
+    "step": "timing"
+  },
+  "seed": 0,
+  "status": "failed",
+  "exit": -1,
+  "started": "2026-11-28T05:50:17.06452-06:00",
+  "ended": "2026-11-28T05:50:39.169206-06:00",
+  "wall_s": 22.104,
+  "code": "git:cf20fef1d134+untracked:80ee28754ddadb92",
+  "env": "0d561b29072c50333a430e9cedb8a596d05a5ba75de861733f50cb361aeb5fc3",
+  "threads": 8,
+  "device": "mps",
+  "pipeline": [
+    "time 3 fits"
+  ]
+}

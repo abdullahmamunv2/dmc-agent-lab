@@ -45,3 +45,7 @@ ENV/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Full-text copies of papers (links are in lab-review/literature)
+lab-review/literature/library/pdf/
+lab-review/literature/library/text/

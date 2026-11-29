@@ -1,0 +1,29 @@
+{
+  "id": "r20261127-212354-b834",
+  "name": "Table 4B code with twin-group folds (leakage sensitivity)",
+  "group": "diagnostic",
+  "agent": "Research Engineer",
+  "command": "~/dmc-agent-labrun/.venv/bin/python -u scripts/repro_table4b.py --cnn-seed 42 --cv groupkfold_twin --tag diagnostic",
+  "params": {
+    "cnn_seed": 42,
+    "cv": "GroupKFold(5) on r\u003e0.9995 spectral twin groups"
+  },
+  "seed": 42,
+  "goal": "cnn1d_oof_r2:max",
+  "status": "running",
+  "started": "2026-11-27T21:23:54.984271-06:00",
+  "code": "git:cf20fef1d134+untracked:3213b439e1279619",
+  "data": {
+    "~/dmc-agent-labrun/SpectroFood_dataset.csv": "9b4606da713a5229c352bd16e0fb8d1c3e5e0c7ef2984a2bf1fc49d682295204",
+    "~/dmc-agent-labrun/plsr_split_ks70_15_15.csv": "ea983ec1ddbc3dfff99f0f17c3f03d176626d2d3e45b5d666370f8ec9667cdf5"
+  },
+  "env": "0d561b29072c50333a430e9cedb8a596d05a5ba75de861733f50cb361aeb5fc3",
+  "threads": 1,
+  "device": "mps",
+  "pipeline": [
+    "load+split",
+    "5 group folds x 4 models",
+    "table",
+    "paired tests"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "r20261128-060653-ae89",
+  "name": "interim summary of finished candidates (not the selection)",
+  "group": "interim",
+  "agent": "Research Engineer",
+  "command": "~/dmc-agent-labrun/.venv/bin/python -u scripts/analysis.py --interim",
+  "params": {
+    "selection_final": false,
+    "step": "interim-analysis"
+  },
+  "seed": 0,
+  "status": "failed",
+  "exit": 1,
+  "started": "2026-11-28T06:06:53.084021-06:00",
+  "ended": "2026-11-28T06:06:59.661371-06:00",
+  "wall_s": 6.577,
+  "code": "git:cf20fef1d134+untracked:35b308bc6b781f17",
+  "data": {
+    "~/dmc-agent-labrun/SpectroFood_dataset.csv": "9b4606da713a5229c352bd16e0fb8d1c3e5e0c7ef2984a2bf1fc49d682295204",
+    "~/dmc-agent-labrun/lab-review/experiments/frozen": "ed666f406f073cb08bab44c42560f257825ae58142388f712b62de6759717608"
+  },
+  "env": "0d561b29072c50333a430e9cedb8a596d05a5ba75de861733f50cb361aeb5fc3",
+  "threads": 1,
+  "device": "mps",
+  "pipeline": [
+    "read ledger",
+    "selection rule",
+    "tests",
+    "tables"
+  ],
+  "progress": {
+    "done": 2,
+    "total": 6,
+    "unit": "step"
+  }
+}

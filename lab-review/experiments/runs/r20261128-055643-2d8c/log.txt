@@ -1,0 +1,59 @@
+RUN_PROGRESS 1/5 fold
+RUN_METRIC fold_rmse=0.27799 step=1
+  fold 0: n_train=96 n_test=104 inner=0.13685 cfg={'spectral': 'raw', 'target': 'identity', 'n_estimators': 500, 'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 20}
+RUN_PROGRESS 2/5 fold
+RUN_METRIC fold_rmse=0.08568 step=2
+  fold 1: n_train=176 n_test=24 inner=0.13692 cfg={'spectral': 'sg2_w15_p2_d2', 'target': 'identity', 'n_estimators': 500, 'max_features': 0.1, 'min_samples_leaf': 1, 'max_depth': 20}
+RUN_PROGRESS 3/5 fold
+RUN_METRIC fold_rmse=0.09857 step=3
+  fold 2: n_train=176 n_test=24 inner=0.13658 cfg={'spectral': 'sg2_w15_p2_d2', 'target': 'identity', 'n_estimators': 500, 'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 10}
+RUN_PROGRESS 4/5 fold
+RUN_METRIC fold_rmse=0.09593 step=4
+  fold 3: n_train=176 n_test=24 inner=0.13789 cfg={'spectral': 'sg2_w15_p2_d2', 'target': 'identity', 'n_estimators': 500, 'max_features': 0.1, 'min_samples_leaf': 1, 'max_depth': None}
+RUN_PROGRESS 5/5 fold
+RUN_METRIC fold_rmse=0.10489 step=5
+  fold 4: n_train=176 n_test=24 inner=0.13368 cfg={'spectral': 'sg2_w15_p2_d2', 'target': 'identity', 'n_estimators': 500, 'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 10}
+RUN_METRIC rmse=0.21132
+{
+ "rmse": 0.21132109175491784,
+ "r2": 0.4887497386588693,
+ "rpd": 1.402076428638499,
+ "bias": -0.05198946646382951,
+ "slope": 0.5523724849136203,
+ "rmse_within": 0.15588571695870812,
+ "rpd_within": 0.2616415703642577,
+ "rmse_block1": 0.04435110840944961,
+ "spearman_block1": -0.12439024390243905,
+ "rmse_block2": 0.11193855370065707,
+ "spearman_block2": 0.2968383538722494,
+ "rmse_block3": 0.12572960947248704,
+ "spearman_block3": 0.4562851782363978,
+ "rmse_block4": 0.19052213047978803,
+ "spearman_block4": -0.1286176651351613,
+ "rmse_block5": 0.39582716124597733,
+ "spearman_block5": -0.27404523331426206,
+ "rmse_fold_0": 0.2779912403470428,
+ "rmse_fold_1": 0.08568147655013521,
+ "rmse_fold_2": 0.09857054151073205,
+ "rmse_fold_3": 0.0959260918080656,
+ "rmse_fold_4": 0.10489449109307551,
+ "oracle_rmse": 0.07758098339614683,
+ "oracle_r2": 0.9310937822597011,
+ "oracle_rpd": 3.8190843767834908,
+ "oracle_bias": 0.02557899607853338,
+ "oracle_slope": 0.9769870054803883,
+ "oracle_rmse_within": 0.050751682441558414,
+ "oracle_rpd_within": 0.803642003974956,
+ "oracle_rmse_block1": 0.007855759737498315,
+ "oracle_spearman_block1": -0.28484220970173535,
+ "oracle_rmse_block2": 0.011657652295546593,
+ "oracle_spearman_block2": -0.24542331916648785,
+ "oracle_rmse_block3": 0.0304174607197219,
+ "oracle_spearman_block3": -0.34582924123760406,
+ "oracle_rmse_block4": 0.16989696710386598,
+ "oracle_spearman_block4": -0.26124086765853055,
+ "oracle_rmse_block5": 0.010306782123483276,
+ "oracle_spearman_block5": -0.4180594785210908,
+ "rmse_blocks123": 0.10050737173601702,
+ "wall_s": 936.966915845871
+}

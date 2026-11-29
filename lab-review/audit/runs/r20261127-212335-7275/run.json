@@ -1,0 +1,20 @@
+{
+  "id": "r20261127-212335-7275",
+  "name": "diagnose: process states of running repro jobs",
+  "group": "prepare",
+  "agent": "Research Engineer",
+  "command": "ps -Ao pid,ppid,%cpu,etime,command | grep -E \"repro_|loky|joblib\" | grep -v grep | cut -c1-220",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-27T21:23:35.027514-06:00",
+  "ended": "2026-11-27T21:23:36.047527-06:00",
+  "wall_s": 1.02,
+  "code": "git:cf20fef1d134+untracked:3213b439e1279619",
+  "env": "0d561b29072c50333a430e9cedb8a596d05a5ba75de861733f50cb361aeb5fc3",
+  "note": "the run wrote no metrics.json, so it measured nothing the ledger can show",
+  "threads": 2,
+  "device": "mps",
+  "pipeline": [
+    "ps"
+  ]
+}

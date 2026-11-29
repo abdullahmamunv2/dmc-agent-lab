@@ -1,0 +1,27 @@
+{
+  "id": "r20261127-212001-706f",
+  "name": "Part I: preprocessing table, holdout-37, nested CV, Y-randomization",
+  "group": "faithful",
+  "agent": "Research Engineer",
+  "command": "~/dmc-agent-labrun/.venv/bin/python scripts/repro_part1.py",
+  "seed": 42,
+  "status": "running",
+  "started": "2026-11-27T21:20:01.202651-06:00",
+  "code": "git:cf20fef1d134+untracked:28529a06a30a6dc6",
+  "data": {
+    "~/dmc-agent-labrun/SpectroFood_dataset.csv": "9b4606da713a5229c352bd16e0fb8d1c3e5e0c7ef2984a2bf1fc49d682295204",
+    "~/dmc-agent-labrun/plsr_split_ks70_15_15.csv": "ea983ec1ddbc3dfff99f0f17c3f03d176626d2d3e45b5d666370f8ec9667cdf5"
+  },
+  "env": "0d561b29072c50333a430e9cedb8a596d05a5ba75de861733f50cb361aeb5fc3",
+  "threads": 2,
+  "device": "mps",
+  "pipeline": [
+    "load+split",
+    "preprocessing table",
+    "PLSR/SVR/RF",
+    "live CNN",
+    "holdout-37",
+    "nested CV",
+    "Y-randomization"
+  ]
+}

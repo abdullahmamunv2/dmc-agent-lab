@@ -1,0 +1,27 @@
+{
+  "_what": "Frozen settings of PROTOCOL.md (28 Nov 2026, before any result). Code reads these; the protocol text refers to them by name.",
+  "data": {"twin_r_threshold": 0.9995, "twin_source": "team's own threshold, notebook L2609", "holdout_per_block": 10, "holdout_seed": 20261128},
+  "thresholds": {
+    "smallest_rmse_difference_dm_points": 0.5,
+    "alpha_familywise": 0.05,
+    "useful_U1_protocolB_interior_rmse_max_dm_points": 3,
+    "useful_U2_fresh_blocks123_protocolA_rmse_max_dm_points": 2,
+    "thresholds_status": "planner's pick; person must confirm before the holdout is opened"
+  },
+  "search": {"n_configs": 40, "sampler": "numpy.random.default_rng(seed*1000 + outer_fold)", "inner_A": "StratifiedGroupKFold(3)", "inner_B": "LeaveOneGroupOut over training blocks"},
+  "preprocessing": {
+    "spectral": ["raw", "snv", "msc", "sg1_w11_p2_d1", "snv_sg1", "sg2_w15_p2_d2"],
+    "target": ["identity", "log"]
+  },
+  "spaces": {
+    "stage_clf": {"n_pcs": {"int": [2, 20]}, "C": {"loguniform": [1e-3, 1e3]}},
+    "ridge": {"alpha": {"loguniform": [1e-4, 1e3]}},
+    "plsr": {"n_components": {"int": [1, 25]}},
+    "krr": {"alpha": {"loguniform": [1e-4, 1e1]}, "gamma": {"loguniform": [1e-5, 1e-1]}},
+    "svr": {"C": {"loguniform": [1e-1, 1e3]}, "epsilon": {"loguniform": [1e-3, 1e-1]}, "gamma": {"loguniform": [1e-5, 1e-1]}},
+    "rf": {"n_estimators": 500, "max_features": ["sqrt", 0.1, 0.33, 1.0], "min_samples_leaf": [1, 2, 5, 10], "max_depth": [null, 10, 20]},
+    "gbm": {"learning_rate": {"loguniform": [0.01, 0.3]}, "max_iter": [100, 300, 600], "max_leaf_nodes": [7, 15, 31], "min_samples_leaf": [5, 10, 20], "l2_regularization": {"uniform": [0, 1]}},
+    "cnn1d": {"lr": {"loguniform": [1e-4, 1e-2]}, "weight_decay": {"loguniform": [1e-6, 1e-2]}, "epochs": [100, 200, 400], "dropout": [0, 0.2, 0.4], "batch": [16, 32], "optimizer": "adam", "loss": "mse", "early_stopping": false}
+  },
+  "tests": {"bootstrap_resamples": 10000, "signflip_resamples": 10000, "permutations": 200, "permutations_if_cnn1d": 100, "corrected_cv_ratio_test_over_train": 0.25}
+}

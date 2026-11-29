@@ -1,0 +1,3 @@
+RUN_PROGRESS 1/5 fold
+RUN_METRIC fold_rmse=0.03385 step=1
+  fold 1: n_train=160 n_test=40 inner=0.27342 cfg={'spectral': 'sg2_w15_p2_d2', 'target': 'log', 'n_estimators': 500, 'max_features': 0.1, 'min_samples_leaf': 5, 'max_depth': 10}

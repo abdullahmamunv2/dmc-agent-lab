@@ -1,0 +1,105 @@
+{
+  "id": "r20261128-055210-c945",
+  "name": "A-mean",
+  "group": "cv-random-grouped",
+  "agent": "Research Engineer",
+  "command": "~/dmc-agent-labrun/.venv/bin/python -u scripts/cv.py --protocol A --method mean --seed 4",
+  "params": {
+    "method": "mean",
+    "n_configs": 0,
+    "protocol": "A"
+  },
+  "seed": 4,
+  "goal": "rmse:min",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-28T05:52:10.368865-06:00",
+  "ended": "2026-11-28T05:52:12.481522-06:00",
+  "wall_s": 2.112,
+  "code": "git:cf20fef1d134+untracked:210327a373835aec",
+  "data": {
+    "~/dmc-agent-labrun/SpectroFood_dataset.csv": "9b4606da713a5229c352bd16e0fb8d1c3e5e0c7ef2984a2bf1fc49d682295204",
+    "~/dmc-agent-labrun/lab-review/experiments/frozen": "ed666f406f073cb08bab44c42560f257825ae58142388f712b62de6759717608"
+  },
+  "env": "0d561b29072c50333a430e9cedb8a596d05a5ba75de861733f50cb361aeb5fc3",
+  "metrics": {
+    "bias": -0.04395678659507572,
+    "oracle_bias": 0.025512940154787778,
+    "oracle_r2": 0.931240188074469,
+    "oracle_rmse": 0.07749852097725375,
+    "oracle_rmse_block1": 0.00783764708927986,
+    "oracle_rmse_block2": 0.01186912256039764,
+    "oracle_rmse_block3": 0.02962278215908939,
+    "oracle_rmse_block4": 0.16983579046468597,
+    "oracle_rmse_block5": 0.01030019613647133,
+    "oracle_rmse_within": 0.0507282339978141,
+    "oracle_rpd": 3.823148079312198,
+    "oracle_rpd_within": 0.8040134766803056,
+    "oracle_slope": 0.9770915475216588,
+    "oracle_spearman_block1": -0.2725909318651015,
+    "oracle_spearman_block2": -0.30418524395878926,
+    "oracle_spearman_block3": -0.23461500966313592,
+    "oracle_spearman_block4": -0.24609822671278297,
+    "oracle_spearman_block5": -0.41758210543685326,
+    "r2": -0.1734586317233624,
+    "rmse": 0.32015476217684435,
+    "rmse_block1": 0.21608942563799396,
+    "rmse_block2": 0.1680038185592667,
+    "rmse_block3": 0.15431924333993768,
+    "rmse_block4": 0.12712981387169442,
+    "rmse_block5": 0.6305545316302493,
+    "rmse_blocks123": 0.1814151333158878,
+    "rmse_fold_0": 0.36080977145134335,
+    "rmse_fold_1": 0.2537796901273519,
+    "rmse_fold_2": 0.2718229342137145,
+    "rmse_fold_3": 0.2754124557901457,
+    "rmse_fold_4": 0.27547367077492485,
+    "rmse_within": 0.05850753891638552,
+    "rpd": 0.9254534263652856,
+    "rpd_within": 0.697109885970816,
+    "slope": -0.05841374259140932,
+    "spearman_block1": -0.12251277836633778,
+    "spearman_block2": 0.3167557066478045,
+    "spearman_block3": -0.08396242677106092,
+    "spearman_block4": 0.24609822671278297,
+    "spearman_block5": -0.39252001851437845,
+    "wall_s": 0.025948286056518555
+  },
+  "curves": {
+    "fold_rmse": [
+      [
+        1,
+        0.36081
+      ],
+      [
+        2,
+        0.25378
+      ],
+      [
+        3,
+        0.27182
+      ],
+      [
+        4,
+        0.27541
+      ],
+      [
+        5,
+        0.27547
+      ]
+    ]
+  },
+  "threads": 8,
+  "device": "mps",
+  "pipeline": [
+    "outer split",
+    "inner search",
+    "refit",
+    "score"
+  ],
+  "progress": {
+    "done": 5,
+    "total": 5,
+    "unit": "fold"
+  }
+}

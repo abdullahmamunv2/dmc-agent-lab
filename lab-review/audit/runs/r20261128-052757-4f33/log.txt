@@ -1,0 +1,236 @@
+SHA256 {'SpectroFood_dataset.csv': '9b4606da713a5229c352bd16e0fb8d1c3e5e0c7ef2984a2bf1fc49d682295204', 'plsr_split_ks70_15_15.csv': 'ea983ec1ddbc3dfff99f0f17c3f03d176626d2d3e45b5d666370f8ec9667cdf5'}
+RUN_PROGRESS 1/7 cell
+prep raw        RMSECV 0.1392 RMSEV 0.1656 LV 10
+prep snv        RMSECV 0.1489 RMSEV 0.1699 LV 10
+prep msc        RMSECV 0.1477 RMSEV 0.1687 LV 10
+prep sg_smooth  RMSECV 0.1415 RMSEV 0.1686 LV 10
+prep sg_deriv1  RMSECV 0.1474 RMSEV 0.1673 LV 10
+prep snv_sg1    RMSECV 0.1424 RMSEV 0.1546 LV 10
+prep msc_sg1    RMSECV 0.1436 RMSEV 0.1570 LV 10
+RUN_PROGRESS 2/7 cell
+PLSR {'n_components': 10} RMSECV 0.1424 RMSEV 0.1546
+SVR {'svr__C': 10.0, 'svr__epsilon': 0.03, 'svr__gamma': 0.001} RMSECV 0.1175 RMSEV 0.1338
+RandomForest {'max_depth': 5, 'max_features': 0.2, 'max_samples': 1.0, 'min_samples_leaf': 3} RMSECV 0.1622 RMSEV 0.2235
+RUN_PROGRESS 3/7 cell
+RUN_METRIC cnn_val_rmse=0.3737 step=1
+RUN_METRIC cnn_val_rmse=0.3468 step=2
+RUN_METRIC cnn_val_rmse=0.3505 step=3
+RUN_METRIC cnn_val_rmse=0.3425 step=4
+RUN_METRIC cnn_val_rmse=0.3479 step=5
+RUN_METRIC cnn_val_rmse=0.3455 step=6
+RUN_METRIC cnn_val_rmse=0.3554 step=7
+RUN_METRIC cnn_val_rmse=0.3478 step=8
+RUN_METRIC cnn_val_rmse=0.3235 step=9
+RUN_METRIC cnn_val_rmse=0.2942 step=10
+RUN_METRIC cnn_val_rmse=0.2637 step=11
+RUN_METRIC cnn_val_rmse=0.2336 step=12
+RUN_METRIC cnn_val_rmse=0.2219 step=13
+RUN_METRIC cnn_val_rmse=0.2245 step=14
+RUN_METRIC cnn_val_rmse=0.2260 step=15
+RUN_METRIC cnn_val_rmse=0.2251 step=16
+RUN_METRIC cnn_val_rmse=0.2181 step=17
+RUN_METRIC cnn_val_rmse=0.2347 step=18
+RUN_METRIC cnn_val_rmse=0.2383 step=19
+RUN_METRIC cnn_val_rmse=0.2410 step=20
+RUN_METRIC cnn_val_rmse=0.2443 step=21
+RUN_METRIC cnn_val_rmse=0.2201 step=22
+RUN_METRIC cnn_val_rmse=0.2468 step=23
+RUN_METRIC cnn_val_rmse=0.2083 step=24
+RUN_METRIC cnn_val_rmse=0.2158 step=25
+RUN_METRIC cnn_val_rmse=0.1999 step=26
+RUN_METRIC cnn_val_rmse=0.1840 step=27
+RUN_METRIC cnn_val_rmse=0.1847 step=28
+RUN_METRIC cnn_val_rmse=0.1860 step=29
+RUN_METRIC cnn_val_rmse=0.2102 step=30
+RUN_METRIC cnn_val_rmse=0.1997 step=31
+RUN_METRIC cnn_val_rmse=0.1959 step=32
+RUN_METRIC cnn_val_rmse=0.2119 step=33
+RUN_METRIC cnn_val_rmse=0.1737 step=34
+RUN_METRIC cnn_val_rmse=0.1712 step=35
+RUN_METRIC cnn_val_rmse=0.2161 step=36
+RUN_METRIC cnn_val_rmse=0.1605 step=37
+RUN_METRIC cnn_val_rmse=0.1895 step=38
+RUN_METRIC cnn_val_rmse=0.1619 step=39
+RUN_METRIC cnn_val_rmse=0.1598 step=40
+RUN_METRIC cnn_val_rmse=0.1943 step=41
+RUN_METRIC cnn_val_rmse=0.1774 step=42
+RUN_METRIC cnn_val_rmse=0.1983 step=43
+RUN_METRIC cnn_val_rmse=0.1606 step=44
+RUN_METRIC cnn_val_rmse=0.1768 step=45
+RUN_METRIC cnn_val_rmse=0.1957 step=46
+RUN_METRIC cnn_val_rmse=0.1622 step=47
+RUN_METRIC cnn_val_rmse=0.1585 step=48
+RUN_METRIC cnn_val_rmse=0.1829 step=49
+RUN_METRIC cnn_val_rmse=0.2344 step=50
+RUN_METRIC cnn_val_rmse=0.1996 step=51
+RUN_METRIC cnn_val_rmse=0.1956 step=52
+RUN_METRIC cnn_val_rmse=0.2078 step=53
+RUN_METRIC cnn_val_rmse=0.1788 step=54
+RUN_METRIC cnn_val_rmse=0.1771 step=55
+RUN_METRIC cnn_val_rmse=0.2118 step=56
+RUN_METRIC cnn_val_rmse=0.1852 step=57
+RUN_METRIC cnn_val_rmse=0.1643 step=58
+RUN_METRIC cnn_val_rmse=0.1856 step=59
+RUN_METRIC cnn_val_rmse=0.1397 step=60
+RUN_METRIC cnn_val_rmse=0.2523 step=61
+RUN_METRIC cnn_val_rmse=0.1715 step=62
+RUN_METRIC cnn_val_rmse=0.1518 step=63
+RUN_METRIC cnn_val_rmse=0.1710 step=64
+RUN_METRIC cnn_val_rmse=0.1599 step=65
+RUN_METRIC cnn_val_rmse=0.1535 step=66
+RUN_METRIC cnn_val_rmse=0.1284 step=67
+RUN_METRIC cnn_val_rmse=0.2260 step=68
+RUN_METRIC cnn_val_rmse=0.1577 step=69
+RUN_METRIC cnn_val_rmse=0.1615 step=70
+RUN_METRIC cnn_val_rmse=0.1838 step=71
+RUN_METRIC cnn_val_rmse=0.1636 step=72
+RUN_METRIC cnn_val_rmse=0.1750 step=73
+RUN_METRIC cnn_val_rmse=0.1763 step=74
+RUN_METRIC cnn_val_rmse=0.1658 step=75
+RUN_METRIC cnn_val_rmse=0.1760 step=76
+RUN_METRIC cnn_val_rmse=0.2087 step=77
+RUN_METRIC cnn_val_rmse=0.1626 step=78
+RUN_METRIC cnn_val_rmse=0.1643 step=79
+RUN_METRIC cnn_val_rmse=0.1520 step=80
+RUN_METRIC cnn_val_rmse=0.1218 step=81
+RUN_METRIC cnn_val_rmse=0.1390 step=82
+RUN_METRIC cnn_val_rmse=0.1364 step=83
+RUN_METRIC cnn_val_rmse=0.1268 step=84
+RUN_METRIC cnn_val_rmse=0.1292 step=85
+RUN_METRIC cnn_val_rmse=0.1280 step=86
+RUN_METRIC cnn_val_rmse=0.1785 step=87
+RUN_METRIC cnn_val_rmse=0.1757 step=88
+RUN_METRIC cnn_val_rmse=0.1531 step=89
+RUN_METRIC cnn_val_rmse=0.1988 step=90
+RUN_METRIC cnn_val_rmse=0.1732 step=91
+RUN_METRIC cnn_val_rmse=0.1519 step=92
+RUN_METRIC cnn_val_rmse=0.1465 step=93
+RUN_METRIC cnn_val_rmse=0.1366 step=94
+RUN_METRIC cnn_val_rmse=0.1683 step=95
+RUN_METRIC cnn_val_rmse=0.1320 step=96
+RUN_PROGRESS 4/7 cell
+PLSR          test R2 0.7754 RMSE 0.1372
+SVR           test R2 0.8241 RMSE 0.1214
+RandomForest  test R2 0.6647 RMSE 0.1676
+CNN1D         test R2 0.8858 RMSE 0.0978
+RUN_PROGRESS 5/7 cell
+nested fold 1: selected snv_sg1+SVR rmse 0.1121
+nested fold 2: selected snv_sg1+SVR rmse 0.1146
+nested fold 3: selected snv_sg1+SVR rmse 0.1199
+nested fold 4: selected snv_sg1+SVR rmse 0.1087
+nested fold 5: selected snv_sg1+SVR rmse 0.1160
+RUN_PROGRESS 6/7 cell
+RUN_PROGRESS 7/7 cell
+dataset_sha_matches_notebook 0
+split_sha_matches_notebook 0
+cal_y_mean 0.26977486610857143
+cal_y_sd0 0.2802708004860719
+val_y_mean 0.3830917722894737
+val_y_sd0 0.34632288186199917
+test_y_mean 0.28152996135135133
+test_y_sd0 0.2895245048041378
+prep_raw_rmsecv 0.13917379572795027
+prep_raw_rmsev 0.1656248082511742
+prep_raw_best_lv 10
+prep_snv_rmsecv 0.1489307573180826
+prep_snv_rmsev 0.1699122502575344
+prep_snv_best_lv 10
+prep_msc_rmsecv 0.1477265757351819
+prep_msc_rmsev 0.1687207371346933
+prep_msc_best_lv 10
+prep_sg_smooth_rmsecv 0.14153502605335505
+prep_sg_smooth_rmsev 0.16864393455998736
+prep_sg_smooth_best_lv 10
+prep_sg_deriv1_rmsecv 0.14742778285362512
+prep_sg_deriv1_rmsev 0.16732763768481584
+prep_sg_deriv1_best_lv 10
+prep_snv_sg1_rmsecv 0.14241110962799378
+prep_snv_sg1_rmsev 0.15462359129567224
+prep_snv_sg1_best_lv 10
+prep_msc_sg1_rmsecv 0.1435553624326518
+prep_msc_sg1_rmsev 0.15700388848690255
+prep_msc_sg1_best_lv 10
+plsr_rmsecv_cal 0.14241110962799378
+plsr_rmsev 0.15462359129567224
+svr_rmsecv_cal 0.1174842135321792
+svr_rmsev 0.13379338768395074
+randomforest_rmsecv_cal 0.16216288183316513
+randomforest_rmsev 0.22350962398086519
+cnn_epochs_run 96
+cnn_best_val_rmse_used_as_rmsecv 0.12184382689981903
+plsr_cal_r2 0.8186
+plsr_cal_rmse 0.1194
+plsr_cal_rpd 2.355
+plsr_cal_mae 0.0982
+plsr_cal_rpiq 1.7596
+plsr_val_r2 0.8007
+plsr_val_rmse 0.1546
+plsr_val_rpd 2.2698
+plsr_val_mae 0.1243
+plsr_val_rpiq 4.87
+plsr_test_r2 0.7754
+plsr_test_rmse 0.1372
+plsr_test_rpd 2.1392
+plsr_test_mae 0.1073
+plsr_test_rpiq 1.887
+svr_cal_r2 0.9595
+svr_cal_rmse 0.0564
+svr_cal_rpd 4.9844
+svr_cal_mae 0.0398
+svr_cal_rpiq 3.7243
+svr_val_r2 0.8508
+svr_val_rmse 0.1338
+svr_val_rpd 2.6232
+svr_val_mae 0.0941
+svr_val_rpiq 5.6282
+svr_test_r2 0.8241
+svr_test_rmse 0.1214
+svr_test_rpd 2.417
+svr_test_mae 0.0799
+svr_test_rpiq 2.1321
+randomforest_cal_r2 0.8995
+randomforest_cal_rmse 0.0889
+randomforest_cal_rpd 3.1634
+randomforest_cal_mae 0.0569
+randomforest_cal_rpiq 2.3636
+randomforest_val_r2 0.5835
+randomforest_val_rmse 0.2235
+randomforest_val_rpd 1.5703
+randomforest_val_mae 0.1409
+randomforest_val_rpiq 3.3691
+randomforest_test_r2 0.6647
+randomforest_test_rmse 0.1676
+randomforest_test_rpd 1.7508
+randomforest_test_mae 0.1118
+randomforest_test_rpiq 1.5445
+cnn1d_cal_r2 0.944
+cnn1d_cal_rmse 0.0663
+cnn1d_cal_rpd 4.2392
+cnn1d_cal_mae 0.0498
+cnn1d_cal_rpiq 3.1674
+cnn1d_val_r2 0.8762
+cnn1d_val_rmse 0.1218
+cnn1d_val_rpd 2.8805
+cnn1d_val_mae 0.076
+cnn1d_val_rpiq 6.1802
+cnn1d_test_r2 0.8858
+cnn1d_test_rmse 0.0978
+cnn1d_test_rpd 2.9998
+cnn1d_test_mae 0.0591
+cnn1d_test_rpiq 2.6463
+nested_fold1_rmse 0.11214329862505133
+nested_fold2_rmse 0.11462446741824693
+nested_fold3_rmse 0.11994976433063995
+nested_fold4_rmse 0.10865279338687527
+nested_fold5_rmse 0.11602526267109572
+nested_pooled_rmse 0.11435978322904296
+nested_pooled_r2 0.8510758716886415
+nested_n_folds_selected_svr 5
+nested_n_folds_selected_cnn 0
+yrand_mean_perm_r2 -0.016283995288817507
+yrand_sd_perm_r2 0.09622439396713121
+yrand_max_perm_r2 0.20077186178820294
+yrand_emp_p_vs_literal_0835 0.009900990099009901
+yrand_unpermuted_same_pipeline_test_r2 0.5408629547207299
+yrand_emp_p_vs_unpermuted 0.009900990099009901
+yrand_min_possible_p_100perms 0.009900990099009901

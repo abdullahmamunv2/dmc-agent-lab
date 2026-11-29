@@ -1,0 +1,54 @@
+RUN_PROGRESS 1/5 fold
+RUN_METRIC fold_rmse=0.03385 step=1
+  fold 1: n_train=160 n_test=40 inner=0.27342 cfg={'spectral': 'sg2_w15_p2_d2', 'target': 'log', 'n_estimators': 500, 'max_features': 0.1, 'min_samples_leaf': 5, 'max_depth': 10}
+RUN_PROGRESS 2/5 fold
+RUN_METRIC fold_rmse=0.16282 step=2
+  fold 2: n_train=82 n_test=40 inner=0.28104 cfg={'spectral': 'sg2_w15_p2_d2', 'target': 'log', 'n_estimators': 500, 'max_features': 1.0, 'min_samples_leaf': 10, 'max_depth': None}
+RUN_PROGRESS 3/5 fold
+RUN_METRIC fold_rmse=0.07973 step=3
+  fold 3: n_train=73 n_test=40 inner=0.25339 cfg={'spectral': 'sg2_w15_p2_d2', 'target': 'log', 'n_estimators': 500, 'max_features': 0.33, 'min_samples_leaf': 10, 'max_depth': 10}
+RUN_PROGRESS 4/5 fold
+RUN_METRIC fold_rmse=0.12461 step=4
+  fold 4: n_train=98 n_test=40 inner=0.22892 cfg={'spectral': 'sg2_w15_p2_d2', 'target': 'log', 'n_estimators': 500, 'max_features': 'sqrt', 'min_samples_leaf': 2, 'max_depth': 10}
+RUN_PROGRESS 5/5 fold
+RUN_METRIC fold_rmse=0.70267 step=5
+  fold 5: n_train=93 n_test=40 inner=0.11598 cfg={'spectral': 'sg2_w15_p2_d2', 'target': 'log', 'n_estimators': 500, 'max_features': 0.1, 'min_samples_leaf': 2, 'max_depth': 20}
+RUN_METRIC rmse=0.32963
+{
+ "rmse": 0.3296308125357584,
+ "r2": -0.243951515494659,
+ "rpd": 0.8988489860655317,
+ "bias": -0.11777467551874586,
+ "slope": -0.008309375646590901,
+ "rmse_within": 0.07329383189649316,
+ "rpd_within": 0.5564749819607406,
+ "rmse_block1": 0.03385465727920941,
+ "spearman_block1": -0.1630393996247655,
+ "rmse_block2": 0.16281528038958698,
+ "spearman_block2": 0.14879444666289113,
+ "rmse_block3": 0.07972834988163154,
+ "spearman_block3": 0.47542213883677314,
+ "rmse_block4": 0.12460730608938066,
+ "spearman_block4": 0.18021483203839886,
+ "rmse_block5": 0.7026690679198768,
+ "spearman_block5": 0.18949986258454105,
+ "rmse_fold_1": 0.03385465727920941,
+ "rmse_fold_2": 0.16281528038958698,
+ "rmse_fold_3": 0.07972834988163154,
+ "rmse_fold_4": 0.12460730608938066,
+ "rmse_fold_5": 0.7026690679198768,
+ "interior_rmse": 0.1270070943347133,
+ "interior_r2": -0.43837694219302903,
+ "interior_rpd": 0.8372994117067561,
+ "interior_bias": 0.027338902350944248,
+ "interior_slope": 0.12599054510780824,
+ "interior_rmse_within": 0.09351390198561865,
+ "interior_rpd_within": 0.558707322486686,
+ "interior_rmse_block2": 0.16281528038958698,
+ "interior_spearman_block2": 0.14879444666289113,
+ "interior_rmse_block3": 0.07972834988163154,
+ "interior_spearman_block3": 0.47542213883677314,
+ "interior_rmse_block4": 0.12460730608938066,
+ "interior_spearman_block4": 0.18021483203839886,
+ "wall_s": 769.765025138855
+}

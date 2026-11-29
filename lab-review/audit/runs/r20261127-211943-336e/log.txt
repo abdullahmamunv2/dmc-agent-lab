@@ -1,0 +1,63 @@
+[
+ {
+  "old": "WORKSPACE_ROOT = os.path.normpath(os.path.dirname(__file__))",
+  "found": 1
+ },
+ {
+  "old": "sp_df = pd.read_csv(split_csv).set_index(\"Mush No\").loc[df[\"Mush No\"]]",
+  "found": 1
+ },
+ {
+  "old": "        results_table.append({\"model\": name, \"split\": \"Prediction/Test",
+  "found": 1
+ },
+ {
+  "old": "def main():",
+  "found": 1
+ }
+]
+--- train_and_evaluate.py
++++ lab-review/audit/repro/train_and_evaluate_patched.py
+@@ -29,7 +29,7 @@
+ import torch.nn as nn
+ import torch.optim as optim
+ 
+-WORKSPACE_ROOT = os.path.normpath(os.path.dirname(__file__))
++WORKSPACE_ROOT = "~/dmc-agent-labrun"  # PATCH P0: copy lives under lab-review/
+ 
+ def compute_metrics(y_true, y_pred):
+     y_true = np.array(y_true, dtype=float)
+@@ -147,6 +147,15 @@
+         
+     return predict_fn
+ 
++def _rec(name, *ms):  # PATCH P2: write printed metrics to $RUN_DIR/metrics.json
++    import json as _j
++    p = os.path.join(os.environ.get("RUN_DIR", "."), "metrics.json")
++    d = _j.load(open(p)) if os.path.exists(p) else {}
++    tag = name.split(" ")[0].lower().replace("-", "")
++    for part, m in zip(["cal", "val", "test"], ms):
++        for k in ["r2", "rmse", "rpd", "mae"]: d[f"{tag}_{part}_{k}"] = m[k]
++    _j.dump(d, open(p, "w"), indent=1)
++
+ def main():
+     parser = argparse.ArgumentParser(description="Train and evaluate models for Dry Matter Content prediction")
+     parser.add_argument("--epochs", type=int, default=60, help="Epochs for 1D-CNN training")
+@@ -177,7 +186,7 @@
+     print(f"Loading Splits : {split_csv}")
+ 
+     df = pd.read_csv(dataset_csv)
+-    sp_df = pd.read_csv(split_csv).set_index("Mush No").loc[df["Mush No"]].reset_index()
++    sp_df = pd.read_csv(split_csv).set_index("Mush No").loc[df["Mush No"].astype(str).str.replace("M", "", regex=False).astype(int)].reset_index()  # PATCH P1
+ 
+     wave_cols = [c for c in df.columns if c not in ["Mush No", "Dry matter"]]
+     X_raw = df[wave_cols].values.astype(np.float64)
+@@ -212,6 +221,7 @@
+         results_table.append({"model": name, "split": "Calibration", "n": len(y_cal), **m_cal})
+         results_table.append({"model": name, "split": "Validation",  "n": len(y_val), **m_val})
+         results_table.append({"model": name, "split": "Prediction/Test", "n": len(y_tst), **m_tst})
++        _rec(name, m_cal, m_val, m_tst)  # PATCH P2
+ 
+         print(f"\n[{name}]")
+         print(f"  Calibration     (N={len(y_cal)}): R2 = {m_cal['r2']:.4f} | RMSE = {m_cal['rmse']:.4f} g/g | RPD = {m_cal['rpd']:.4f} | MAE = {m_cal['mae']:.4f} g/g")
+

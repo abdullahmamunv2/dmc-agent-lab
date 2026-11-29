@@ -1,0 +1,47 @@
+L96: #>>   Calibration Split : 175 samples (70%) | DMC: 0.2666 +/- 0.2897 g/g
+L97: #>>   Validation Split  : 38 samples (15%) | DMC: 0.2711 +/- 0.2666 g/g
+L98: #>>   Holdout Test Split: 37 samples (15%) | DMC: 0.4116 +/- 0.3190 g/g
+L298: #>>   [Tested] raw        -> 10-Fold CV PLSR RMSECV: 0.1433 | Val RMSE: 0.1178 | Optimal LVs: 10
+L301: #>>   [Tested] snv        -> 10-Fold CV PLSR RMSECV: 0.1574 | Val RMSE: 0.1152 | Optimal LVs: 10
+L304: #>>   [Tested] msc        -> 10-Fold CV PLSR RMSECV: 0.1532 | Val RMSE: 0.1210 | Optimal LVs: 10
+L307: #>>   [Tested] sg_smooth  -> 10-Fold CV PLSR RMSECV: 0.1463 | Val RMSE: 0.1280 | Optimal LVs: 10
+L310: #>>   [Tested] sg_deriv1  -> 10-Fold CV PLSR RMSECV: 0.1541 | Val RMSE: 0.1244 | Optimal LVs: 10
+L313: #>>   [Tested] snv_sg1    -> 10-Fold CV PLSR RMSECV: 0.1481 | Val RMSE: 0.1220 | Optimal LVs: 10
+L316: #>>   [Tested] msc_sg1    -> 10-Fold CV PLSR RMSECV: 0.1505 | Val RMSE: 0.1263 | Optimal LVs: 10
+L516: #>>       PLSR -> Best LV: 10 | RMSECV: 0.1481 | RMSEV: 0.1220
+L522: #>>       SVR  -> C: 10.0 | gamma: 0.001 | epsilon: 0.03 | RMSECV: 0.1201 | RMSEV: 0.0975
+L825: #>> CNN1D                         0.0825       0.0825                                                   epochs=78, best_val_rmse=0.0825
+L985: #>> PLSR                        0.8077    0.1270  0.7905    0.1220   0.7861     0.1475    2.1922    0.1246     4.8619
+L986: #>> SVR                         0.9517    0.0637  0.8663    0.0975   0.8096     0.1392    2.3234    0.1041     5.1530
+L987: #>> RandomForest                0.8514    0.1117  0.7108    0.1434   0.7238     0.1677    1.9290    0.1295     4.2782
+L988: #>> CNN1D                       0.9460    0.0673  0.9041    0.0825   0.8491     0.1239    2.6097    0.0871     5.7880
+L1329: #>> Fold 1                              snv_sg1 + SVR               0.1480               0.1335              0.0875       0.8006
+L1330: #>> Fold 2                              snv_sg1 + SVR               0.1089               0.1539              0.1135       0.6599
+L1331: #>> Fold 3                              snv_sg1 + SVR               0.1373               0.1037              0.0805       0.8790
+L1332: #>> Fold 4                            snv_sg1 + CNN1D               0.1210               0.1082              0.0658       0.8335
+L1333: #>> Fold 5                              snv_sg1 + SVR               0.1326               0.1067              0.0739       0.8688
+L1334: #>> Overall Pooled  Autonomous Selection Across Folds               0.1296               0.1229              0.0844       0.8150
+L1426: #>> Manual Baseline Cell 1: PLSR                                                Manual Scripting   0.7861           0.1475    2.1922
+L1427: #>> Manual Baseline Cell 2: SVR (PCA)                                              Manual Tuning   0.7714           0.1525    2.1206
+L1428: #>> Manual Baseline Cell 3: Random Forest                                          Manual Tuning   0.7238           0.1677    1.9290
+L1429: #>> Manual Baseline Cell 4: 1D-CNN (Optuna 40 Trials)           Manual Optuna Tuning (40 Trials)   0.8195           0.1355    2.3863
+L1430: #>> Autonomous Agent Live: CNN1D                       ZERO Intervention (Ollama Agent Selected)   0.8491           0.1239    2.6097
+L1431: #>> Autonomous Agent Frozen Pipeline (Deployed)           ZERO Intervention (Audited Deployment)   0.8554           0.1213    2.6660
+L2609: #>> Replicate Twin Group Integrity                 Twin pairs (r > 0.9995) separated cleanly into group-aware folds  104 twin groups audited; Group-Aware Repeated CV validated                   LEAKAG
+L3380: #>> === PUBLISHED TABLE 4B: 5-FOLD CROSS-VALIDATION SCORECARD ===
+L3381: #>>        Model    Mean R2 +/- SD   Mean RMSE (g/g)      Mean RPD OOF R2 OOF RMSE (g/g) OOF RPD
+L3382: #>>         PLSR 0.6843 +/- 0.1170 0.1492 +/- 0.0130 1.90 +/- 0.36 0.7251         0.1498    1.91
+L3383: #>>          SVR 0.7833 +/- 0.0587 0.1262 +/- 0.0145 2.23 +/- 0.30 0.8025         0.1270    2.26
+L3384: #>> RandomForest 0.6271 +/- 0.0689 0.1682 +/- 0.0279 1.68 +/- 0.18 0.6437         0.1705    1.68
+L3385: #>>        CNN1D 0.8050 +/- 0.0538 0.1193 +/- 0.0147 2.37 +/- 0.38 0.8230         0.1202    2.38
+L3483: #>> 1D-CNN vs PLSR        : Paired t = 3.837 (p = 1.6422e-04) | Wilcoxon W = 6441.0 (p = 3.7620e-08) | Cohen's d = 0.263
+L3484: #>> 1D-CNN vs SVR         : Paired t = 0.949 (p = 3.4347e-01) | Wilcoxon W = 10424.0 (p = 2.8068e-01) | Cohen's d = 0.065
+L3485: #>> 1D-CNN vs RandomForest: Paired t = 4.172 (p = 4.4065e-05) | Wilcoxon W = 9314.0 (p = 2.0812e-02) | Cohen's d = 0.286
+L3486: #>> 
+L3554: #>>   Mean Permuted R2 : -0.2270 +/- 0.1137
+L3555: #>>   Max Permuted R2  : 0.0721
+L3556: #>>   Empirical p-value: 0.0099 (p < 0.01)
+L3786: #>> Protected Asset [dataset_csv]: SHA256=a8627654cec4d2c97b5e4c93625af977489cd52accfcdb2904a6a6540b95c3cd
+L3787: #>> Protected Asset [split_csv]: SHA256=9f019c5712be3bc92153cefcb6542792bac7f4b38996b77850c22c7fc99eb167
+L3846:     ("Pre-Review Holdout Test Set R2 (1D-CNN)", "0.8351", "PASS", "Single-access leak-free holdout"),
+208 numbers recorded
