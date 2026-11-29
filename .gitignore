@@ -1,0 +1,4 @@
+data/cubes
+__pycache__/
+*.pyc
+.venv/
