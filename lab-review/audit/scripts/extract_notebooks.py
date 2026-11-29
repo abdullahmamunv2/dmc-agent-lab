@@ -1,7 +1,7 @@
 """Extract code cells and text outputs (no images) from the team's notebooks, read-only."""
 import json, os, sys, hashlib
 
-ROOT = "~/dmc-agent-labrun"
+ROOT = os.path.expanduser("~/dmc-agent-labrun")
 OUT = os.path.join(ROOT, "lab-review/audit/nb_extract")
 os.makedirs(OUT, exist_ok=True)
 metrics = {}

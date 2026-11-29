@@ -12,7 +12,7 @@ Options (NOT faithful; used only for spread / diagnostic runs, labelled as such)
 import os, sys, json, argparse, time
 import numpy as np, pandas as pd
 
-ROOT = "~/dmc-agent-labrun"
+ROOT = os.path.expanduser("~/dmc-agent-labrun")
 sys.path.insert(0, ROOT)
 import torch
 torch.set_num_threads(int(os.environ.get("RUN_THREADS", "4")))

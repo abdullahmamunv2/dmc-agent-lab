@@ -7,7 +7,7 @@ from scipy.signal import savgol_filter
 from scipy.stats import spearmanr
 from sklearn.model_selection import StratifiedGroupKFold
 
-ROOT = "~/dmc-agent-labrun"
+ROOT = os.path.expanduser("~/dmc-agent-labrun")
 EXP = os.path.join(ROOT, "lab-review/experiments")
 DATA = os.path.join(ROOT, "SpectroFood_dataset.csv")
 FROZEN = os.path.join(EXP, "frozen")

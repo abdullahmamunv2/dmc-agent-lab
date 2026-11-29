@@ -5,7 +5,7 @@ import os, json
 import numpy as np, pandas as pd
 from sklearn.model_selection import KFold
 
-ROOT = "~/dmc-agent-labrun"
+ROOT = os.path.expanduser("~/dmc-agent-labrun")
 RUN_DIR = os.environ.get("RUN_DIR", ".")
 df = pd.read_csv(os.path.join(ROOT, "SpectroFood_dataset.csv"))
 sp = pd.read_csv(os.path.join(ROOT, "plsr_split_ks70_15_15.csv"))

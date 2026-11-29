@@ -2,7 +2,7 @@
 them side by side with re-runs. Metric names: nb_L<line>_<k> = k-th number on that line of
 nb_extract/final_trial_extract.py.txt (extract of final_trial.ipynb outputs). Writes $RUN_DIR/metrics.json."""
 import os, re, json
-ROOT = "~/dmc-agent-labrun/lab-review/audit"
+ROOT = os.path.expanduser("~/dmc-agent-labrun/lab-review/audit")
 lines = open(os.path.join(ROOT, "nb_extract/final_trial_extract.py.txt"), encoding="utf-8").read().split("\n")
 WANT = list(range(96, 99)) + [298, 301, 304, 307, 310, 313, 316, 516, 522, 825] + list(range(985, 989)) + \
        list(range(1329, 1335)) + [1426, 1427, 1428, 1429, 1430, 1431, 2609] + list(range(3380, 3386)) + \

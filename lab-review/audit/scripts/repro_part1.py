@@ -7,7 +7,7 @@ fixed here to the notebook's recorded outputs: 'snv_sg1' and 'CNN1D'), SHAP/spat
 Patches: P1 split-ID lookup; P2 metrics.json/RUN_METRIC; P3 CPU instead of CUDA (no code change)."""
 import os, sys, json, time, hashlib
 import numpy as np, pandas as pd
-ROOT = "~/dmc-agent-labrun"
+ROOT = os.path.expanduser("~/dmc-agent-labrun")
 sys.path.insert(0, ROOT)
 import torch, torch.nn as nn
 torch.set_num_threads(int(os.environ.get("RUN_THREADS", "4")))

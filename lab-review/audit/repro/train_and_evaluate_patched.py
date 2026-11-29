@@ -29,7 +29,7 @@ import torch
 import torch.nn as nn
 import torch.optim as optim
 
-WORKSPACE_ROOT = "~/dmc-agent-labrun"  # PATCH P0: copy lives under lab-review/
+WORKSPACE_ROOT = os.path.expanduser("~/dmc-agent-labrun")  # PATCH P0: copy lives under lab-review/
 
 def compute_metrics(y_true, y_pred):
     y_true = np.array(y_true, dtype=float)

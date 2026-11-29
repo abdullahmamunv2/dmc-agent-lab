@@ -7,7 +7,7 @@ from scipy.sparse.csgraph import connected_components
 from sklearn.model_selection import KFold, GroupKFold
 from sklearn.decomposition import PCA
 
-ROOT = "~/dmc-agent-labrun"
+ROOT = os.path.expanduser("~/dmc-agent-labrun")
 OUT = os.path.join(ROOT, "lab-review/audit/out"); os.makedirs(OUT, exist_ok=True)
 RUN_DIR = os.environ.get("RUN_DIR", OUT)
 M, D = {}, {}

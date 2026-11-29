@@ -8,7 +8,7 @@ import os, json
 import numpy as np, pandas as pd
 from scipy.stats import spearmanr
 from scipy.optimize import linear_sum_assignment
-ROOT = "~/dmc-agent-labrun"
+ROOT = os.path.expanduser("~/dmc-agent-labrun")
 RUN_DIR = os.environ.get("RUN_DIR", ".")
 df = pd.read_csv(os.path.join(ROOT, "SpectroFood_dataset.csv"))
 X = df.drop(columns=["Mush No", "Dry matter"]).values.astype(float); y = df["Dry matter"].values.astype(float)
