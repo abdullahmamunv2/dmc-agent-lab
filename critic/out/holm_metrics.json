@@ -1,0 +1,23 @@
+{
+ "holm10_C8_p_day1": 1.0,
+ "C8_s0_within_r2_vs_B2_day1": -4.707317772564967,
+ "holm10_C8_p_day2": 1.0,
+ "C8_s0_within_r2_vs_B2_day2": -2.1767950023007963,
+ "holm10_C8_p_day3": 0.04975124378109452,
+ "C8_s0_within_r2_vs_B2_day3": 0.2465233150485694,
+ "holm10_C8_p_day4": 0.04975124378109452,
+ "C8_s0_within_r2_vs_B2_day4": 0.3524081753782031,
+ "holm10_C8_p_day5": 1.0,
+ "C8_s0_within_r2_vs_B2_day5": -3.9331153221351736,
+ "holm10_C8perday_p_day1": 1.0,
+ "C8perday_s0_within_r2_vs_B2_day1": -0.3579923421127329,
+ "holm10_C8perday_p_day2": 0.8706467661691543,
+ "C8perday_s0_within_r2_vs_B2_day2": -0.020839138487388276,
+ "holm10_C8perday_p_day3": 0.04975124378109452,
+ "C8perday_s0_within_r2_vs_B2_day3": 0.517753683221587,
+ "holm10_C8perday_p_day4": 0.04975124378109452,
+ "C8perday_s0_within_r2_vs_B2_day4": 0.31921957178619986,
+ "holm10_C8perday_p_day5": 0.1791044776119403,
+ "C8perday_s0_within_r2_vs_B2_day5": 0.1131160359910991,
+ "seconds": 0.0013430118560791016
+}

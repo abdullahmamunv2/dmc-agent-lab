@@ -1,0 +1,111 @@
+Sun Nov 29 08:31:12 CST 2026
+r20261129-080301-baeb stopped None stage1 implementation check (CNN timed on one fit)
+r20261129-080312-5729 done 0 pin environment lock
+r20261129-080752-7e3c done 0 status probe
+r20261129-081008-7f5d done 0 status probe (sleep)
+r20261129-081404-89b6 failed -1 stage1 implementation check (amended C6 on MPS)
+r20261129-081643-6bb2 failed -1 stage1 implementation check (amended C6, MPS fix)
+r20261129-081756-3d5b done 0 status probe
+r20261129-081911-f3e3 done 0 B0-global-mean
+r20261129-081913-b1aa done 0 B1-day-classifier
+r20261129-081916-0ba0 done 0 B3-plsr-plain
+r20261129-081918-6f7e done 0 B4-size-only
+r20261129-081920-73a6 done 0 C1-plsr-prep
+r20261129-081923-be03 running None C2a-svr-linear
+r20261129-081925-9762 done 0 C2b-svr-rbf
+r20261129-081927-f696 done 0 C3a-gpr
+r20261129-081930-1ac0 done 0 C3b-local-plsr
+r20261129-081932-9671 done 0 C4a-vip-plsr
+r20261129-081934-7336 done 0 C4b-ipls
+r20261129-081937-ac84 done 0 C5-hgb
+r20261129-081939-b42a done 0 C1-plsr-prep-F1
+r20261129-081942-614d running None C2a-svr-linear-F1
+r20261129-081944-4688 done 0 C4c-cars-plsr seeds 0-2
+r20261129-081947-8dff failed -1 C6-cnn1d-pixaug seeds 0-2
+r20261129-081949-f283 done 0 C7-plsr-F1s
+r20261129-081952-cbd5 done 0 C7-plsr-F3
+r20261129-081954-cfa5 running None C7-svr-F1s
+r20261129-081956-af69 done 0 C7-svr-F3
+r20261129-082004-d6dd done 0 within B0-global-mean
+r20261129-082006-114f done 0 within B1-day-classifier
+r20261129-082008-9bc9 done 0 within B2-within-day-mean
+r20261129-082010-d189 done 0 within B3-plsr-plain
+r20261129-082014-cad6 done 0 within B4-size-only
+r20261129-082019-ff4f done 0 within C1-plsr-prep
+r20261129-082021-a49a running None within C2a-svr-linear
+r20261129-082024-df70 done 0 within C2b-svr-rbf
+r20261129-082026-4de0 done 0 within C3a-gpr
+r20261129-082029-8c9d done 0 within C3b-local-plsr
+r20261129-082031-735e done 0 within C4a-vip-plsr
+r20261129-082033-7bbe done 0 within C4b-ipls
+r20261129-082035-3513 failed None within C6-cnn1d-pixaug
+r20261129-082035-5b3c failed None within C5-hgb
+r20261129-082035-b6d5 failed None within C4c-cars-plsr
+r20261129-082037-9cf0 failed None within C8-day-plus-residual
+r20261129-082039-d0e1 failed None within C1-plsr-prep-F1
+r20261129-082041-91ce running None within C2a-svr-linear-F1
+r20261129-082044-bca3 failed None within C7-plsr-F1s
+r20261129-082046-2fe7 done 0 within C7-plsr-F3
+r20261129-082048-ab4d failed None within C7-svr-F1s
+r20261129-082050-f013 failed None within C7-svr-F3
+r20261129-082105-6454 done 0 C8-day-plus-residual
+r20261129-082108-2a8a done 0 within C4c-cars-plsr
+r20261129-082110-37af failed None within C5-hgb
+r20261129-082111-6515 failed None within C6-cnn1d-pixaug
+r20261129-082114-4012 failed None within C8-day-plus-residual
+r20261129-082116-693f failed None within C1-plsr-prep-F1
+r20261129-082118-8b83 done 0 within C7-plsr-F1s
+r20261129-082120-53b5 failed None within C7-svr-F1s
+r20261129-082122-6071 failed None within C7-svr-F3
+r20261129-082244-83db failed 127 within batch: C5, C6, C8, C1-F1, C7-svr-F1s, C7-sv
+r20261129-082257-04c9 running None within batch: C5, C6, C8, C1-F1, C7-svr-F1s, C7-sv
+r20261129-082527-2eeb done 0 status probe
+r20261129-082553-3c32 running None stage1 implementation check (without C6)
+r20261129-082729-83b4 running None clean-copy-rerun-compare
+r20261129-082745-74e2 running None analysis-selection-bootstrap-holm
+r20261129-083048-b4dd running None within batch: C5, C6, C8, C1-F1, C7-svr-F1s, C7-sv
+r20261129-083048-f487 running None clean-copy-rerun-compare
+r20261129-083111-ea87 running None status probe
+
+      70
+check
+fits
+02:33:15 /System/Library/PrivateFrameworks/PhotoAnalysis.framework/Versions/A/Support/photoanalysisd
+   11:50 .venv/bin/python -I src/fit.py --name C2a-svr-linear --method C2a --protocol lodo --features F0 --seed 0
+   11:31 .venv/bin/python -I src/fit.py --name C2a-svr-linear-F1 --method C2a --protocol lodo --features F1 --seed 0
+   11:18 .venv/bin/python -I src/fit.py --name C7-svr-F1s --method C7-SVR --protocol lodo --features F1s --seed 0
+   10:51 .venv/bin/python -I src/fit.py --name C2a-svr-linear --method C2a --protocol within --features F0 --seed 0,1,2
+   10:31 .venv/bin/python -I src/fit.py --name C2a-svr-linear-F1 --method C2a --protocol within --features F1 --seed 0,1,2
+   08:16 xargs -P 6 -L 1 sh -c RUN_DIR="/Users/abdullahalmamun/dmc-lab-study/runs/r20261129-082257-04c9/$0" .venv/bin/python -I src/fit.py --name "$0"
+   08:16 sh -c RUN_DIR="/Users/abdullahalmamun/dmc-lab-study/runs/r20261129-082257-04c9/$0" .venv/bin/python -I src/fit.py --name "$0" --method "$1" -
+   08:16 .venv/bin/python -I src/fit.py --name C5-hgb --method C5 --protocol within --features F0 --seed 0,1,2
+   08:16 sh -c RUN_DIR="/Users/abdullahalmamun/dmc-lab-study/runs/r20261129-082257-04c9/$0" .venv/bin/python -I src/fit.py --name "$0" --method "$1" -
+   08:16 sh -c RUN_DIR="/Users/abdullahalmamun/dmc-lab-study/runs/r20261129-082257-04c9/$0" .venv/bin/python -I src/fit.py --name "$0" --method "$1" -
+   08:16 .venv/bin/python -I src/fit.py --name C7-svr-F1s --method C7-SVR --protocol within --features F1s --seed 0,1,2
+   08:16 .venv/bin/python -I src/fit.py --name C7-svr-F3 --method C7-SVR --protocol within --features F3 --seed 0,1,2
+   05:20 .venv/bin/python -I src/check.py
+   03:44 bash src/clean_rerun.sh
+   03:42 bash ./run_all.sh fetch audit splits features fits analysis index
+   01:20 xargs -P 6 -L 1 sh -c "$0" -I src/fit.py --name "$1" --method "$2" --protocol "$3" --features "$4" --seed "$5" \\012         > "outputs/logs/
+   01:20 sh -c "$0" -I src/fit.py --name "$1" --method "$2" --protocol "$3" --features "$4" --seed "$5" \\012         > "outputs/logs/$1__$3__s$5.log"
+   01:20 .venv/bin/python -I src/fit.py --name C2a-svr-linear --method C2a --protocol lodo --features F0 --seed 0
+   01:18 sh -c "$0" -I src/fit.py --name "$1" --method "$2" --protocol "$3" --features "$4" --seed "$5" \\012         > "outputs/logs/$1__$3__s$5.log"
+   01:18 .venv/bin/python -I src/fit.py --name C3a-gpr --method C3a --protocol lodo --features F0 --seed 0
+   01:10 sh -c "$0" -I src/fit.py --name "$1" --method "$2" --protocol "$3" --features "$4" --seed "$5" \\012         > "outputs/logs/$1__$3__s$5.log"
+   01:10 .venv/bin/python -I src/fit.py --name C5-hgb --method C5 --protocol lodo --features F0 --seed 0
+   01:04 sh -c "$0" -I src/fit.py --name "$1" --method "$2" --protocol "$3" --features "$4" --seed "$5" \\012         > "outputs/logs/$1__$3__s$5.log"
+   01:04 .venv/bin/python -I src/fit.py --name C2a-svr-linear-F1 --method C2a --protocol lodo --features F1 --seed 0
+   00:34 sh -c "$0" -I src/fit.py --name "$1" --method "$2" --protocol "$3" --features "$4" --seed "$5" \\012         > "outputs/logs/$1__$3__s$5.log"
+   00:34 .venv/bin/python -I src/fit.py --name C7-svr-F1s --method C7-SVR --protocol lodo --features F1s --seed 0
+   00:30 sh -c "$0" -I src/fit.py --name "$1" --method "$2" --protocol "$3" --features "$4" --seed "$5" \\012         > "outputs/logs/$1__$3__s$5.log"
+   00:30 .venv/bin/python -I src/fit.py --name C7-svr-F3 --method C7-SVR --protocol lodo --features F3 --seed 0
+   00:25 /bin/sh -c set -e; rm -rf _clean_rerun; mkdir _clean_rerun; rsync -a --exclude data --exclude outputs --exclude runs --exclude .venv --exclud
+   00:25 /bin/sh -c set -e; R=$RUN_DIR; printf '%s\n' "C5-hgb C5 F0" "C6-cnn1d-pixaug C6 F1+pixels" "C8-day-plus-residual C8 F0+day" "C1-plsr-prep-F1 
+   00:25 xargs -P 6 -L 1 sh -c RUN_DIR=/Users/abdullahalmamun/dmc-lab-study/runs/r20261129-083048-b4dd/$0 .venv/bin/python -I src/fit.py --name $0 --m
+   00:25 sh -c RUN_DIR=/Users/abdullahalmamun/dmc-lab-study/runs/r20261129-083048-b4dd/$0 .venv/bin/python -I src/fit.py --name $0 --method $1 --proto
+   00:25 .venv/bin/python -I src/fit.py --name C5-hgb --method C5 --protocol within --features F0 --seed 0,1,2
+   00:25 sh -c RUN_DIR=/Users/abdullahalmamun/dmc-lab-study/runs/r20261129-083048-b4dd/$0 .venv/bin/python -I src/fit.py --name $0 --method $1 --proto
+   00:25 sh -c RUN_DIR=/Users/abdullahalmamun/dmc-lab-study/runs/r20261129-083048-b4dd/$0 .venv/bin/python -I src/fit.py --name $0 --method $1 --proto
+   00:25 .venv/bin/python -I src/fit.py --name C7-svr-F1s --method C7-SVR --protocol within --features F1s --seed 0,1,2
+   00:25 .venv/bin/python -I src/fit.py --name C7-svr-F3 --method C7-SVR --protocol within --features F3 --seed 0,1,2
+   00:22 bash ./run_all.sh fetch audit splits features fits analysis index

@@ -1,0 +1,9 @@
+done C7-svr-F1s__lodo__s0 (339 s)
+RUN_PROGRESS 1/4 condition
+done C2a-svr-linear-F1__lodo__s0 (342 s)
+RUN_PROGRESS 2/4 condition
+done C2a-svr-linear__lodo__s0 (345 s)
+RUN_PROGRESS 3/4 condition
+done C7-svr-F3__lodo__s0 (1740 s)
+RUN_PROGRESS 4/4 condition
+4/4 conditions ok in 1740 s

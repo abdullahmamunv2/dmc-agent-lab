@@ -1,0 +1,147 @@
+RUN_PROGRESS 66/      85 fit
+RUN_PROGRESS 66/      85 fit
+RUN_PROGRESS 67/      85 fit
+RUN_PROGRESS 68/      85 fit
+RUN_PROGRESS 69/      85 fit
+RUN_PROGRESS 69/      85 fit
+RUN_PROGRESS 69/      85 fit
+RUN_PROGRESS 70/      85 fit
+RUN_PROGRESS 70/      85 fit
+RUN_PROGRESS 70/      85 fit
+RUN_PROGRESS 70/      85 fit
+RUN_PROGRESS 70/      85 fit
+RUN_PROGRESS 70/      85 fit
+RUN_PROGRESS 70/      85 fit
+RUN_PROGRESS 70/      85 fit
+RUN_PROGRESS 70/      85 fit
+RUN_PROGRESS 70/      85 fit
+RUN_PROGRESS 70/      85 fit
+RUN_PROGRESS 70/      85 fit
+RUN_PROGRESS 70/      85 fit
+RUN_PROGRESS 70/      85 fit
+RUN_PROGRESS 66/      85 fit
+RUN_PROGRESS 66/      85 fit
+RUN_PROGRESS 66/      85 fit
+RUN_PROGRESS 66/      85 fit
+RUN_PROGRESS 66/      85 fit
+RUN_PROGRESS 66/      85 fit
+RUN_PROGRESS 66/      85 fit
+RUN_PROGRESS 66/      85 fit
+RUN_PROGRESS 66/      85 fit
+RUN_PROGRESS 66/      85 fit
+RUN_PROGRESS 66/      85 fit
+RUN_PROGRESS 66/      85 fit
+RUN_PROGRESS 66/      85 fit
+RUN_PROGRESS 66/      85 fit
+RUN_PROGRESS 66/      85 fit
+RUN_PROGRESS 66/      85 fit
+RUN_PROGRESS 66/      85 fit
+RUN_PROGRESS 66/      85 fit
+RUN_PROGRESS 66/      85 fit
+RUN_PROGRESS 71/      85 fit
+RUN_PROGRESS 74/      85 fit
+RUN_PROGRESS 74/      85 fit
+RUN_PROGRESS 74/      85 fit
+RUN_PROGRESS 74/      85 fit
+RUN_PROGRESS 77/      85 fit
+RUN_PROGRESS 77/      85 fit
+RUN_PROGRESS 77/      85 fit
+RUN_PROGRESS 77/      85 fit
+RUN_PROGRESS 77/      85 fit
+RUN_PROGRESS 77/      85 fit
+RUN_PROGRESS 77/      85 fit
+RUN_PROGRESS 77/      85 fit
+RUN_PROGRESS 77/      85 fit
+RUN_PROGRESS 80/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 81/      85 fit
+RUN_PROGRESS 82/      85 fit
+RUN_PROGRESS 82/      85 fit
+RUN_PROGRESS 82/      85 fit
+RUN_PROGRESS 82/      85 fit
+RUN_PROGRESS 82/      85 fit
+RUN_PROGRESS 82/      85 fit
+RUN_PROGRESS 82/      85 fit
+RUN_PROGRESS 82/      85 fit
+RUN_PROGRESS 82/      85 fit
+RUN_PROGRESS 82/      85 fit
+RUN_PROGRESS 82/      85 fit
+RUN_PROGRESS 82/      85 fit
+RUN_PROGRESS 82/      85 fit
+RUN_PROGRESS 82/      85 fit
+RUN_PROGRESS 82/      85 fit
+RUN_PROGRESS 82/      85 fit
+RUN_PROGRESS 83/      85 fit
+RUN_PROGRESS 83/      85 fit
+RUN_PROGRESS 85/      85 fit
+RUN_PROGRESS 1/8 stage
+RUN_PROGRESS 2/8 stage
+RUN_PROGRESS 3/8 stage
+RUN_PROGRESS 4/8 stage
+RUN_PROGRESS 5/8 stage
+RUN_PROGRESS 6/8 stage
+RUN_PROGRESS 7/8 stage
+{
+ "H1": {
+  "delta": 0.030806081604851765,
+  "ci_low": 0.012044161747634096,
+  "ci_high": 0.049983165301802655,
+  "p_one_sided": 0.9997000299970003,
+  "days_won": 1,
+  "p_holm": 1.0,
+  "supported": false
+ },
+ "H2": {
+  "delta": 0.7400844525942493,
+  "ci_low": 0.5637819964581342,
+  "ci_high": 0.9233532704224048,
+  "p_one_sided": 1.0,
+  "days_won": 2,
+  "mean_log_ratio_mean_of_repeats": 0.7295486171697507,
+  "p_holm": 1.0,
+  "supported": false,
+  "partially_supported": false
+ },
+ "bars": {
+  "bar1_days_met": 0,
+  "bar2_days_met": 0,
+  "pooled_rpd": 0.8451558852839719,
+  "bar3_met": false,
+  "necessary_met": false,
+  "replacement": false,
+  "screening": false,
+  "sel_needed_lodo": 0.17508562716207768
+ },
+ "H3": false
+}
+RUN_PROGRESS 8/8 stage
+710 numbers indexed in /Users/abdullahalmamun/dmc-lab-study/outputs/number_index.csv

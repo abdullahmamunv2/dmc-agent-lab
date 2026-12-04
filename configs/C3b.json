@@ -1,0 +1,202 @@
+[
+ {
+  "dist": "euclidean",
+  "k": 120,
+  "prep": {
+   "band_lo": 450,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 15
+  }
+ },
+ {
+  "dist": "euclidean",
+  "k": 80,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "snv",
+   "window": 21
+  }
+ },
+ {
+  "dist": "euclidean",
+  "k": 40,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 2,
+   "scatter": "raw",
+   "window": 15
+  }
+ },
+ {
+  "dist": "euclidean",
+  "k": 80,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "msc",
+   "window": 21
+  }
+ },
+ {
+  "dist": "euclidean",
+  "k": 120,
+  "prep": {
+   "band_lo": 450,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 11
+  }
+ },
+ {
+  "dist": "mahalanobis",
+  "k": 120,
+  "prep": {
+   "band_lo": 450,
+   "deriv": 0,
+   "scatter": "msc",
+   "window": 0
+  }
+ },
+ {
+  "dist": "mahalanobis",
+  "k": 40,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 2,
+   "scatter": "raw",
+   "window": 11
+  }
+ },
+ {
+  "dist": "mahalanobis",
+  "k": 120,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "snv",
+   "window": 15
+  }
+ },
+ {
+  "dist": "mahalanobis",
+  "k": 40,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 0,
+   "scatter": "msc",
+   "window": 0
+  }
+ },
+ {
+  "dist": "mahalanobis",
+  "k": 80,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "msc",
+   "window": 21
+  }
+ },
+ {
+  "dist": "euclidean",
+  "k": 80,
+  "prep": {
+   "band_lo": 450,
+   "deriv": 0,
+   "scatter": "snv",
+   "window": 0
+  }
+ },
+ {
+  "dist": "mahalanobis",
+  "k": 80,
+  "prep": {
+   "band_lo": 450,
+   "deriv": 2,
+   "scatter": "raw",
+   "window": 15
+  }
+ },
+ {
+  "dist": "euclidean",
+  "k": 80,
+  "prep": {
+   "band_lo": 450,
+   "deriv": 2,
+   "scatter": "raw",
+   "window": 21
+  }
+ },
+ {
+  "dist": "mahalanobis",
+  "k": 40,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 2,
+   "scatter": "raw",
+   "window": 15
+  }
+ },
+ {
+  "dist": "mahalanobis",
+  "k": 120,
+  "prep": {
+   "band_lo": 450,
+   "deriv": 1,
+   "scatter": "snv",
+   "window": 11
+  }
+ },
+ {
+  "dist": "mahalanobis",
+  "k": 20,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "msc",
+   "window": 21
+  }
+ },
+ {
+  "dist": "mahalanobis",
+  "k": 80,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 15
+  }
+ },
+ {
+  "dist": "euclidean",
+  "k": 120,
+  "prep": {
+   "band_lo": 450,
+   "deriv": 2,
+   "scatter": "raw",
+   "window": 11
+  }
+ },
+ {
+  "dist": "mahalanobis",
+  "k": 120,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "snv",
+   "window": 21
+  }
+ },
+ {
+  "dist": "euclidean",
+  "k": 20,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 2,
+   "scatter": "raw",
+   "window": 21
+  }
+ }
+]

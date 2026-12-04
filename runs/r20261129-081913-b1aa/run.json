@@ -1,0 +1,90 @@
+{
+  "id": "r20261129-081913-b1aa",
+  "name": "B1-day-classifier",
+  "group": "lodo-baselines",
+  "agent": "Research Engineer",
+  "command": ".venv/bin/python -I src/fit.py --name B1-day-classifier --method B1 --protocol lodo --features F0 --seed 0",
+  "params": {
+    "features": "F0",
+    "method": "B1",
+    "protocol": "lodo"
+  },
+  "seed": 0,
+  "goal": "rmse:min",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T08:19:13.849801-06:00",
+  "ended": "2026-11-29T08:19:21.749445-06:00",
+  "wall_s": 7.899,
+  "code": "git:2e0b91453b91+untracked:5c2a691e09dd3b29",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "metrics": {
+    "mean_inner_fit_seconds": 0.014745004773139954,
+    "rmse": 0.34348066261739557,
+    "rmse_block1": 0.024151803849909986,
+    "rmse_block2": 0.18016548158616752,
+    "rmse_block3": 0.24427906981964512,
+    "rmse_block4": 0.34534402033267475,
+    "rmse_block5": 0.6147496736433128,
+    "seconds": 6.563268184661865
+  },
+  "curves": {
+    "inner_rmse": [
+      [
+        0,
+        0.355746
+      ],
+      [
+        1,
+        0.353452
+      ],
+      [
+        2,
+        0.361957
+      ],
+      [
+        3,
+        0.419755
+      ],
+      [
+        4,
+        0.108781
+      ]
+    ],
+    "outer_rmse": [
+      [
+        0,
+        0.0241518
+      ],
+      [
+        1,
+        0.180165
+      ],
+      [
+        2,
+        0.244279
+      ],
+      [
+        3,
+        0.345344
+      ],
+      [
+        4,
+        0.61475
+      ]
+    ]
+  },
+  "threads": 4,
+  "device": "mps",
+  "pipeline": [
+    "outer fold",
+    "inner tuning",
+    "refit",
+    "score"
+  ],
+  "progress": {
+    "done": 100,
+    "total": 100,
+    "unit": "config"
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "id": "r20261129-082026-4de0",
+  "name": "within C3a-gpr",
+  "group": "within-all",
+  "agent": "Research Engineer",
+  "command": ".venv/bin/python -I src/fit.py --name C3a-gpr --method C3a --protocol within --features F0 --seed 0,1,2",
+  "params": {
+    "features": "F0",
+    "method": "C3a",
+    "protocol": "within",
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "seed": 0,
+  "goal": "within_log_mse_ratio:min",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T08:20:26.762944-06:00",
+  "ended": "2026-11-29T08:29:05.864769-06:00",
+  "wall_s": 519.101,
+  "code": "git:2e0b91453b91+untracked:21181d44364aacdb",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "metrics": {
+    "mean_inner_fit_seconds_seed0": 0.534351949095726,
+    "mean_inner_fit_seconds_seed1": 0.4062805563211441,
+    "mean_inner_fit_seconds_seed2": 0.3078079944849014,
+    "rmse": 0.10643826452530092,
+    "rmse_block1_seed0": 0.03881503918320217,
+    "rmse_block1_seed1": 0.03350510593665021,
+    "rmse_block1_seed2": 0.051085453921901454,
+    "rmse_block2_seed0": 0.12718029448802887,
+    "rmse_block2_seed1": 0.11656027490608029,
+    "rmse_block2_seed2": 0.11297446218900986,
+    "rmse_block3_seed0": 0.0744697828192698,
+    "rmse_block3_seed1": 0.06744621946985295,
+    "rmse_block3_seed2": 0.06534572700810463,
+    "rmse_block4_seed0": 0.10999711558950498,
+    "rmse_block4_seed1": 0.10999335981106721,
+    "rmse_block4_seed2": 0.1105307194913855,
+    "rmse_block5_seed0": 0.13691045218882988,
+    "rmse_block5_seed1": 0.15313166135568343,
+    "rmse_block5_seed2": 0.17126776598615506,
+    "rmse_sd_over_seeds": 0.0036454048163383356,
+    "rmse_seed0": 0.1039913654901841,
+    "rmse_seed1": 0.1046954891510244,
+    "rmse_seed2": 0.11062793893469423,
+    "seconds_seed0": 219.02220106124878,
+    "seconds_seed1": 167.89804005622864,
+    "seconds_seed2": 126.65618109703064,
+    "within_log_mse_ratio": 3.1729065323718806,
+    "within_log_mse_ratio_sd_over_seeds": 0.09263054172992712,
+    "within_log_mse_ratio_seed0": 3.1687224799199267,
+    "within_log_mse_ratio_seed1": 3.082438915448215,
+    "within_log_mse_ratio_seed2": 3.2675582017475007,
+    "within_r2_block1_seed0": -20.473455146410636,
+    "within_r2_block1_seed1": -14.377300862156494,
+    "within_r2_block1_seed2": -36.40340746722965,
+    "within_r2_block2_seed0": -111.0503559236473,
+    "within_r2_block2_seed1": -95.51962688541468,
+    "within_r2_block2_seed2": -93.10102441950279,
+    "within_r2_block3_seed0": -5.365115318688616,
+    "within_r2_block3_seed1": -4.238496805168822,
+    "within_r2_block3_seed2": -3.4785629977754438,
+    "within_r2_block4_seed0": -0.7136161528452556,
+    "within_r2_block4_seed1": -0.774250595035276,
+    "within_r2_block4_seed2": -0.7284753761128442,
+    "within_r2_block5_seed0": -288.57325319815357,
+    "within_r2_block5_seed1": -356.8604222394774,
+    "within_r2_block5_seed2": -456.1987951669606,
+    "within_r2_mean": -99.19041057030529,
+    "within_r2_mean_sd_over_seeds": 16.90067379549859,
+    "within_r2_mean_seed0": -85.23515914794908,
+    "within_r2_mean_seed1": -94.35401947745052,
+    "within_r2_mean_seed2": -117.98205308551628
+  },
+  "curves": {
+    "inner_rmse": [
+      [
+        0,
+        0.107057
+      ],
+      [
+        1,
+        0.104688
+      ],
+      [
+        2,
+        0.120725
+      ],
+      [
+        3,
+        0.113385
+      ],
+      [
+        4,
+        0.113356
+      ],
+      [
+        0,
+        0.106559
+      ],
+      [
+        1,
+        0.121974
+      ],
+      [
+        2,
+        0.106457
+      ],
+      [
+        3,
+        0.1027
+      ],
+      [
+        4,
+        0.110321
+      ],
+      [
+        0,
+        0.10581
+      ],
+      [
+        1,
+        0.112579
+      ],
+      [
+        2,
+        0.116434
+      ],
+      [
+        3,
+        0.114104
+      ],
+      [
+        4,
+        0.123483
+      ]
+    ],
+    "outer_rmse": [
+      [
+        0,
+        0.103792
+      ],
+      [
+        1,
+        0.115266
+      ],
+      [
+        2,
+        0.0900904
+      ],
+      [
+        3,
+        0.102995
+      ],
+      [
+        4,
+        0.106243
+      ],
+      [
+        0,
+        0.0821719
+      ],
+      [
+        1,
+        0.0854903
+      ],
+      [
+        2,
+        0.139803
+      ],
+      [
+        3,
+        0.100252
+      ],
+      [
+        4,
+        0.105592
+      ],
+      [
+        0,
+        0.145894
+      ],
+      [
+        1,
+        0.0814323
+      ],
+      [
+        2,
+        0.0716428
+      ],
+      [
+        3,
+        0.0946777
+      ],
+      [
+        4,
+        0.138492
+      ]
+    ],
+    "rmse": [
+      [
+        0,
+        0.103991
+      ],
+      [
+        1,
+        0.104695
+      ],
+      [
+        2,
+        0.110628
+      ]
+    ],
+    "within_log_mse_ratio": [
+      [
+        0,
+        3.16872
+      ],
+      [
+        1,
+        3.08244
+      ],
+      [
+        2,
+        3.26756
+      ]
+    ]
+  },
+  "threads": 1,
+  "device": "mps",
+  "progress": {
+    "done": 100,
+    "total": 100,
+    "unit": "config"
+  }
+}

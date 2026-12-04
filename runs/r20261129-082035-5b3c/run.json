@@ -1,0 +1,25 @@
+{
+  "id": "r20261129-082035-5b3c",
+  "name": "within C5-hgb",
+  "group": "within-all",
+  "agent": "Research Engineer",
+  "command": ".venv/bin/python -I src/fit.py --name C5-hgb --method C5 --protocol within --features F0 --seed 0,1,2",
+  "params": {
+    "features": "F0",
+    "method": "C5",
+    "protocol": "within",
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "seed": 0,
+  "goal": "within_log_mse_ratio:min",
+  "status": "failed",
+  "started": "2026-11-29T08:20:35.55146-06:00",
+  "ended": "2026-11-29T08:20:35.55146-06:00",
+  "code": "git:2e0b91453b91+untracked:6b9a391ad6c50ed7",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "note": "not started: too many experiments running in this chat"
+}

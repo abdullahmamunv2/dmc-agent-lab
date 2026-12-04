@@ -1,0 +1,23 @@
+47267 04:36:42   0:00.00   0.0 S    /bin/sh -c rm -f outputs/fits/C2a-svr-linear*__within__* outputs/fits/C7-svr-*__within__* outputs/fits/C5-hgb__within__* ; .venv/bin/p
+47269 04:36:42   0:00.40   0.0 S    .venv/bin/python -I src/run_conditions.py --protocol within --jobs 8 --only C5-hgb,C8-day-plus-residual,C1-plsr-prep-F1,C2a-svr-linear
+47386 04:35:56   0:00.01   0.0 S    bash src/clean_rerun.sh
+47402 04:35:54   0:00.01   0.0 S    bash ./run_all.sh fetch audit splits features fits analysis index
+47539 04:33:18   0:00.52   0.0 S    .venv/bin/python -I src/run_conditions.py --wave 1 --jobs 6
+47813 04:28:37   9:07.13  76.2 R    /Users/abdullahalmamun/dmc-lab-study/.venv/bin/python -I /Users/abdullahalmamun/dmc-lab-study/src/fit.py --name C7-svr-F3 --method C7-
+47818 04:28:35   9:05.64  75.3 R    /Users/abdullahalmamun/dmc-lab-study/.venv/bin/python -I /Users/abdullahalmamun/dmc-lab-study/src/fit.py --name C7-svr-F3 --method C7-
+52240 02:02:07   1:54.28  76.0 R    /Users/abdullahalmamun/dmc-lab-study/_clean_rerun/.venv/bin/python -I /Users/abdullahalmamun/dmc-lab-study/_clean_rerun/src/fit.py --n
+52272 02:01:41   1:35.47  77.2 R    /Users/abdullahalmamun/dmc-lab-study/_clean_rerun/.venv/bin/python -I /Users/abdullahalmamun/dmc-lab-study/_clean_rerun/src/fit.py --n
+52310 02:01:16   1:17.37  76.5 R    /Users/abdullahalmamun/dmc-lab-study/_clean_rerun/.venv/bin/python -I /Users/abdullahalmamun/dmc-lab-study/_clean_rerun/src/fit.py --n
+52311 02:01:16   1:16.92  76.8 R    /Users/abdullahalmamun/dmc-lab-study/_clean_rerun/.venv/bin/python -I /Users/abdullahalmamun/dmc-lab-study/_clean_rerun/src/fit.py --n
+52314 02:01:11   1:13.61  77.3 R    /Users/abdullahalmamun/dmc-lab-study/_clean_rerun/.venv/bin/python -I /Users/abdullahalmamun/dmc-lab-study/_clean_rerun/src/fit.py --n
+52350 01:01:06   1:00.85  78.0 R    /Users/abdullahalmamun/dmc-lab-study/_clean_rerun/.venv/bin/python -I /Users/abdullahalmamun/dmc-lab-study/_clean_rerun/src/fit.py --n
+RUN_PROGRESS 95/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:1295: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+-rw-r--r--  1 abdullahalmamun  staff  44396 Nov 29 13:18 outputs/logs/C7-svr-F3__within__s1.log
+13:18  up 18:17, 1 user, load averages: 80.69 57.56 42.81
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                              190480.
+Pages active:                            333369.
+Pages inactive:                          253388.
+Pages speculative:                        79293.

@@ -1,0 +1,29 @@
+{
+  "id": "r20261129-075400-7c71",
+  "name": "stage0 splits and configs",
+  "group": "stage0",
+  "agent": "Research Engineer",
+  "command": "set -e; mkdir -p checksums \u0026\u0026 cp audit/checksums.csv checksums/inputs.csv \u0026\u0026 cp audit/zenodo/record_8362947.json checksums/zenodo_record_8362947.json \u0026\u0026 cp audit/zenodo/record_10302438.json checksums/zenodo_record_10302438.json \u0026\u0026 .venv/bin/python -I src/splits.py \u0026\u0026 head -3 splits/lodo_inner.csv splits/within_outer_seed0.csv \u0026\u0026 cat splits/SHA256SUMS | head -5 \u0026\u0026 .venv/bin/python -I -c \"import json;print(json.load(open('configs/C1.json'))[:3]);print(json.load(open('configs/B1.json'))[0])\"",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T07:54:00.256205-06:00",
+  "ended": "2026-11-29T07:54:03.112343-06:00",
+  "wall_s": 2.856,
+  "code": "git:2e0b91453b91+untracked:d55cad1641f9d2c5",
+  "data": {
+    "/Users/abdullahalmamun/dmc-lab-study/audit/mushroom_groups.csv": "9706a04b6f5d2b0bc132d30e06e2c8e5e2a3fb473ef0bfde0e0d13a8ff261bd7"
+  },
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "metrics": {
+    "n_config_files": 18,
+    "n_split_files": 8
+  },
+  "threads": 8,
+  "device": "mps",
+  "pipeline": [
+    "copy checksums",
+    "splits",
+    "configs",
+    "hash"
+  ]
+}

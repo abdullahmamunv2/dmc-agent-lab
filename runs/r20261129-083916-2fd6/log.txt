@@ -1,0 +1,23 @@
+Sun Nov 29 08:40:01 CST 2026
+C2a-svr-linear lodo 0
+C2a-svr-linear-F1 lodo 0
+C7-svr-F1s lodo 0
+C7-svr-F3 lodo 0
+C2a-svr-linear within 0
+C2a-svr-linear within 1
+C2a-svr-linear within 2
+C5-hgb within 0
+C5-hgb within 1
+C5-hgb within 2
+C2a-svr-linear-F1 within 0
+C1-plsr-prep-F1__within__s2.json
+C1-plsr-prep-F1__within__s1.json
+C1-plsr-prep-F1__within__s0.json
+C8-day-plus-residual__within__s2.json
+C8-day-plus-residual__within__s1.json
+C8-day-plus-residual__within__s0.json
+C3a-gpr__within__s2.json
+C5-hgb__lodo__s0.json
+C3a-gpr__within__s1.json
+C4b-ipls__within__s2.json
+cat: runs/r20261129-083803-a973/log.txt: No such file or directory

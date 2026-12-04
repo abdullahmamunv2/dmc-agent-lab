@@ -1,0 +1,90 @@
+{
+  "id": "r20261129-081932-9671",
+  "name": "C4a-vip-plsr",
+  "group": "lodo-candidates",
+  "agent": "Research Engineer",
+  "command": ".venv/bin/python -I src/fit.py --name C4a-vip-plsr --method C4a --protocol lodo --features F0 --seed 0",
+  "params": {
+    "features": "F0",
+    "method": "C4a",
+    "protocol": "lodo"
+  },
+  "seed": 0,
+  "goal": "rmse:min",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T08:19:32.558416-06:00",
+  "ended": "2026-11-29T08:19:34.664319-06:00",
+  "wall_s": 2.105,
+  "code": "git:2e0b91453b91+untracked:b788a8aa938a23f8",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "metrics": {
+    "mean_inner_fit_seconds": 0.002285727858543396,
+    "rmse": 0.5367269526987934,
+    "rmse_block1": 0.9341540827856182,
+    "rmse_block2": 0.3189214635368538,
+    "rmse_block3": 0.2734487335058807,
+    "rmse_block4": 0.14992040998577708,
+    "rmse_block5": 0.6072676669236247,
+    "seconds": 1.09568190574646
+  },
+  "curves": {
+    "inner_rmse": [
+      [
+        0,
+        0.326161
+      ],
+      [
+        1,
+        0.31866
+      ],
+      [
+        2,
+        0.359018
+      ],
+      [
+        3,
+        0.421023
+      ],
+      [
+        4,
+        0.112783
+      ]
+    ],
+    "outer_rmse": [
+      [
+        0,
+        0.934154
+      ],
+      [
+        1,
+        0.318921
+      ],
+      [
+        2,
+        0.273449
+      ],
+      [
+        3,
+        0.14992
+      ],
+      [
+        4,
+        0.607268
+      ]
+    ]
+  },
+  "threads": 1,
+  "device": "mps",
+  "pipeline": [
+    "outer fold",
+    "inner tuning",
+    "refit",
+    "score"
+  ],
+  "progress": {
+    "done": 100,
+    "total": 100,
+    "unit": "config"
+  }
+}

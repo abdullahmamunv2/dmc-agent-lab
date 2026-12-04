@@ -1,0 +1,90 @@
+{
+  "id": "r20261129-081916-0ba0",
+  "name": "B3-plsr-plain",
+  "group": "lodo-baselines",
+  "agent": "Research Engineer",
+  "command": ".venv/bin/python -I src/fit.py --name B3-plsr-plain --method B3 --protocol lodo --features F0 --seed 0",
+  "params": {
+    "features": "F0",
+    "method": "B3",
+    "protocol": "lodo"
+  },
+  "seed": 0,
+  "goal": "rmse:min",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T08:19:16.308908-06:00",
+  "ended": "2026-11-29T08:19:18.429071-06:00",
+  "wall_s": 2.12,
+  "code": "git:2e0b91453b91+untracked:5c2a691e09dd3b29",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "metrics": {
+    "mean_inner_fit_seconds": 0.0022772431373596193,
+    "rmse": 0.40499435731056654,
+    "rmse_block1": 0.4404866440702513,
+    "rmse_block2": 0.21435779511620517,
+    "rmse_block3": 0.27562943870891665,
+    "rmse_block4": 0.31625670974325953,
+    "rmse_block5": 0.6357157426043626,
+    "seconds": 0.19547104835510254
+  },
+  "curves": {
+    "inner_rmse": [
+      [
+        0,
+        0.337506
+      ],
+      [
+        1,
+        0.338394
+      ],
+      [
+        2,
+        0.341533
+      ],
+      [
+        3,
+        0.42345
+      ],
+      [
+        4,
+        0.122279
+      ]
+    ],
+    "outer_rmse": [
+      [
+        0,
+        0.440487
+      ],
+      [
+        1,
+        0.214358
+      ],
+      [
+        2,
+        0.275629
+      ],
+      [
+        3,
+        0.316257
+      ],
+      [
+        4,
+        0.635716
+      ]
+    ]
+  },
+  "threads": 2,
+  "device": "mps",
+  "pipeline": [
+    "outer fold",
+    "inner tuning",
+    "refit",
+    "score"
+  ],
+  "progress": {
+    "done": 5,
+    "total": 5,
+    "unit": "config"
+  }
+}

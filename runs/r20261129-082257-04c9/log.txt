@@ -1,0 +1,3 @@
+C6-cnn1d-pixaug: line 1: 45511 Abort trap: 6           RUN_DIR="/Users/abdullahalmamun/dmc-lab-study/runs/r20261129-082257-04c9/$0" .venv/bin/python -I src/fit.py --name "$0" --method "$1" --protocol within --features "$2" --seed 0,1,2 > "/Users/abdullahalmamun/dmc-lab-study/runs/r20261129-082257-04c9/$0.log" 2>&1
+done C1-plsr-prep-F1
+done C8-day-plus-residual

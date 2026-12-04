@@ -1,0 +1,90 @@
+{
+  "id": "r20261129-081939-b42a",
+  "name": "C1-plsr-prep-F1",
+  "group": "lodo-candidates",
+  "agent": "Research Engineer",
+  "command": ".venv/bin/python -I src/fit.py --name C1-plsr-prep-F1 --method C1 --protocol lodo --features F1 --seed 0",
+  "params": {
+    "features": "F1",
+    "method": "C1",
+    "protocol": "lodo"
+  },
+  "seed": 0,
+  "goal": "rmse:min",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T08:19:39.722863-06:00",
+  "ended": "2026-11-29T08:19:44.101621-06:00",
+  "wall_s": 4.378,
+  "code": "git:2e0b91453b91+untracked:458d9f603f3a0593",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "metrics": {
+    "mean_inner_fit_seconds": 0.004524772167205811,
+    "rmse": 0.35650041377732705,
+    "rmse_block1": 0.24248840646653566,
+    "rmse_block2": 0.32078717213946223,
+    "rmse_block3": 0.302409078866496,
+    "rmse_block4": 0.2773197557852449,
+    "rmse_block5": 0.552630247188338,
+    "seconds": 2.202073097229004
+  },
+  "curves": {
+    "inner_rmse": [
+      [
+        0,
+        0.329296
+      ],
+      [
+        1,
+        0.349693
+      ],
+      [
+        2,
+        0.319058
+      ],
+      [
+        3,
+        0.397864
+      ],
+      [
+        4,
+        0.104748
+      ]
+    ],
+    "outer_rmse": [
+      [
+        0,
+        0.242488
+      ],
+      [
+        1,
+        0.320787
+      ],
+      [
+        2,
+        0.302409
+      ],
+      [
+        3,
+        0.27732
+      ],
+      [
+        4,
+        0.55263
+      ]
+    ]
+  },
+  "threads": 1,
+  "device": "mps",
+  "pipeline": [
+    "outer fold",
+    "inner tuning",
+    "refit",
+    "score"
+  ],
+  "progress": {
+    "done": 100,
+    "total": 100,
+    "unit": "config"
+  }
+}

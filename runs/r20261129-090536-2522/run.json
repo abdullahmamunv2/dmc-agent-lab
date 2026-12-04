@@ -1,0 +1,17 @@
+{
+  "id": "r20261129-090536-2522",
+  "name": "clock",
+  "group": "scratch",
+  "agent": "Research Engineer",
+  "command": "date",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T09:05:36.251246-06:00",
+  "ended": "2026-11-29T09:05:36.712605-06:00",
+  "wall_s": 0.461,
+  "code": "git:2e0b91453b91+untracked:bbbff87a54f1cb2d",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "note": "the run wrote no metrics.json, so it measured nothing the ledger can show",
+  "threads": 1,
+  "device": "mps"
+}

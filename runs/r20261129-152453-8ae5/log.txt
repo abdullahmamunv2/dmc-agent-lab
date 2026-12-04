@@ -1,0 +1,59 @@
+RUN_PROGRESS 1/8 stage
+RUN_PROGRESS 2/8 stage
+RUN_PROGRESS 3/8 stage
+RUN_PROGRESS 4/8 stage
+RUN_PROGRESS 5/8 stage
+RUN_PROGRESS 6/8 stage
+RUN_PROGRESS 7/8 stage
+{
+ "H1": {
+  "delta": 0.030806081604851765,
+  "ci_low": 0.012044161747634096,
+  "ci_high": 0.049983165301802655,
+  "p_one_sided": 0.9997000299970003,
+  "days_won": 1,
+  "p_holm": 1.0,
+  "supported": false
+ },
+ "H2": {
+  "delta": 0.7400844525942493,
+  "ci_low": 0.5637819964581342,
+  "ci_high": 0.9233532704224048,
+  "p_one_sided": 1.0,
+  "days_won": 2,
+  "mean_log_ratio_mean_of_repeats": 0.7295486171697507,
+  "p_holm": 1.0,
+  "supported": false,
+  "partially_supported": false
+ },
+ "bars": {
+  "bar1_days_met": 0,
+  "bar2_days_met": 0,
+  "pooled_rpd": 0.8451558852839719,
+  "bar3_met": false,
+  "necessary_met": false,
+  "replacement": false,
+  "screening": false,
+  "sel_needed_lodo": 0.17508562716207768
+ },
+ "H3": false
+}
+RUN_PROGRESS 8/8 stage
+RUN_PROGRESS 1/3 step
+RUN_PROGRESS 2/3 step
+rerun_analysis_json_identical 1.0
+rerun_analysis_json_ndiff 0
+rerun_analysis_json_maxdiff 0.0
+rerun_tables_n 11
+rerun_tables_identical 11
+rerun_tables_maxdiff 0.0
+clean_fits_n 85
+clean_fits_identical 85
+clean_fits_missing 0
+clean_fits_maxdiff 0.0
+clean_fits_extra 0
+clean_tables_identical 11
+clean_tables_maxdiff 0.0
+clean_analysis_identical 1.0
+clean_analysis_maxdiff 0.0
+RUN_PROGRESS 3/3 step

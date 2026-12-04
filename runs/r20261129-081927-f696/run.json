@@ -1,0 +1,90 @@
+{
+  "id": "r20261129-081927-f696",
+  "name": "C3a-gpr",
+  "group": "lodo-candidates",
+  "agent": "Research Engineer",
+  "command": ".venv/bin/python -I src/fit.py --name C3a-gpr --method C3a --protocol lodo --features F0 --seed 0",
+  "params": {
+    "features": "F0",
+    "method": "C3a",
+    "protocol": "lodo"
+  },
+  "seed": 0,
+  "goal": "rmse:min",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T08:19:27.832405-06:00",
+  "ended": "2026-11-29T08:22:40.683497-06:00",
+  "wall_s": 192.868,
+  "code": "git:2e0b91453b91+untracked:5c3c8b2e5f96a400",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "metrics": {
+    "mean_inner_fit_seconds": 0.4620984870195389,
+    "rmse": 0.3428197033981079,
+    "rmse_block1": 0.2065689708390499,
+    "rmse_block2": 0.18100634302155297,
+    "rmse_block3": 0.3044802606909641,
+    "rmse_block4": 0.25861346858261236,
+    "rmse_block5": 0.5938043061308378,
+    "seconds": 191.6220030784607
+  },
+  "curves": {
+    "inner_rmse": [
+      [
+        0,
+        0.327452
+      ],
+      [
+        1,
+        0.334822
+      ],
+      [
+        2,
+        0.339548
+      ],
+      [
+        3,
+        0.402797
+      ],
+      [
+        4,
+        0.116372
+      ]
+    ],
+    "outer_rmse": [
+      [
+        0,
+        0.206569
+      ],
+      [
+        1,
+        0.181006
+      ],
+      [
+        2,
+        0.30448
+      ],
+      [
+        3,
+        0.258613
+      ],
+      [
+        4,
+        0.593804
+      ]
+    ]
+  },
+  "threads": 2,
+  "device": "mps",
+  "pipeline": [
+    "outer fold",
+    "inner tuning",
+    "refit",
+    "score"
+  ],
+  "progress": {
+    "done": 100,
+    "total": 100,
+    "unit": "config"
+  }
+}

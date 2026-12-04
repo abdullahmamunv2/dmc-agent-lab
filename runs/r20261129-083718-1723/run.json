@@ -1,0 +1,22 @@
+{
+  "id": "r20261129-083718-1723",
+  "name": "status probe",
+  "group": "scratch",
+  "agent": "Research Engineer",
+  "command": "date; ls outputs/fits | wc -l; ps -o etime,command -ax | grep -E 'fit.py' | grep -v grep | cut -c1-120; grep -h RUN_PROGRESS runs/r20261129-081923-be03/*.txt 2\u003e/dev/null | tail -1; tail -3 outputs/logs/C7-svr-F1s__within__s0.log",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T08:37:18.264669-06:00",
+  "ended": "2026-11-29T08:37:18.552615-06:00",
+  "wall_s": 0.287,
+  "code": "git:2e0b91453b91+untracked:867a8950b0210f07",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "note": "the run wrote no metrics.json, so it measured nothing the ledger can show",
+  "threads": 1,
+  "device": "mps",
+  "progress": {
+    "done": 15,
+    "total": 100,
+    "unit": "config"
+  }
+}

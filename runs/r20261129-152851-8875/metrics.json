@@ -1,0 +1,15 @@
+{
+ "obs_C7plsrF3_rmse": 0.25456979130774954,
+ "obs_B1_rmse": 0.34348066261739557,
+ "n_within_day_perms": 100.0,
+ "within_perm_C7_rmse_mean": 0.2772676565127646,
+ "within_perm_C7_rmse_p05": 0.26281642527014654,
+ "within_perm_C7_rmse_p95": 0.29563453886861657,
+ "within_perm_p_value": 0.009900990099009901,
+ "within_perm_share_still_beating_B1": 1.0,
+ "n_dayblock_perms": 119.0,
+ "dayblock_perm_p_value_delta": 0.025,
+ "dayblock_perm_share_C7_beats_B1": 0.2773109243697479,
+ "dayblock_perm_delta_median": 0.03795508719987167,
+ "seconds": 481.7563419342041
+}

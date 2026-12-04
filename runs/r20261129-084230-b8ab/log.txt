@@ -1,0 +1,288 @@
+Using CPython 3.13.14
+Creating virtual environment at: .venv
+Activate with: source .venv/bin/activate
+Resolved 33 packages in 14ms
+Installed 33 packages in 365ms
+ + cloudpickle==3.1.3
+ + contourpy==1.4.0
+ + cycler==0.12.1
+ + filelock==4.3.2
+ + fonttools==4.69.1
+ + fsspec==2026.9.0
+ + h5py==3.16.0
+ + imageio==2.38.2
+ + jinja2==3.1.6
+ + joblib==1.6.0
+ + kiwisolver==1.5.1
+ + lazy-loader==0.6
+ + markupsafe==3.0.4
+ + matplotlib==3.11.2
+ + mpmath==1.3.0
+ + narwhals==2.29.0
+ + networkx==3.7
+ + numpy==2.5.5
+ + packaging==26.4
+ + pandas==3.1.1
+ + pillow==13.0.0
+ + pyparsing==3.3.3
+ + python-dateutil==4.0.0
+ + scikit-image==0.26.0
+ + scikit-learn==1.9.1
+ + scipy==1.18.1
+ + setuptools==84.2.1
+ + sympy==1.14.0
+ + threadpoolctl==3.8.0
+ + tifffile==2026.11.26
+ + torch==2.15.0
+ + typing-extensions==4.16.0
+ + tzdata==2026.6
+Python 3.13.14
+== fetch  08:42:33
+SpectroFood_dataset.csv: bytes 2974737 md5 15327c7fb3d5fe10231735a286629715 (zenodo 15327c7fb3d5fe10231735a286629715, zenodo api) sha256 7e2f2eb0b44a1e1cfcd580ca2bc13473d22cba0529b175904d43983e31fb707d -> OK
+Mushroom_1.mat: bytes 2197137520 md5 2aa6480f051b34f8adc35d46d2e574a1 (zenodo 2aa6480f051b34f8adc35d46d2e574a1, zenodo api) sha256 94d69c50ffa1dd7b8de0430c72dc95f66578e95703e44307b1fd1dac42073d13 -> OK
+Mushroom_2.mat: bytes 2218250704 md5 8c5db150def4c072639eac4d7c5403fa (zenodo 8c5db150def4c072639eac4d7c5403fa, zenodo api) sha256 cb3a48edc291d0e7967af27f8dc931dd8138b1e91402241e8cf3cfdc6f7a6acc -> OK
+Mushroom_3.mat: bytes 2306873200 md5 5fa29279aeb555a1594c7e1ad073bf19 (zenodo 5fa29279aeb555a1594c7e1ad073bf19, zenodo api) sha256 ff543a6433bfec5cdfee6917e5c6f0860cca43ea1f2910d25f0f6dd697f18935 -> OK
+Mushroom_4.mat: bytes 2073934576 md5 a336e2a56f19449c4e328aaabdd4a720 (zenodo a336e2a56f19449c4e328aaabdd4a720, zenodo api) sha256 9b014195ff0c547dc3a35149609f89718807cf0f1eaef3dcb21c3e641f0ee086 -> OK
+Mushroom_5.mat: bytes 1458065104 md5 dbdbdda6f9f6d1fa14c75f2ddb89513d (zenodo dbdbdda6f9f6d1fa14c75f2ddb89513d, zenodo api) sha256 0a076b8173d7a9c1f3f1be1915a3eda80ed2be7894fbdf3cb52fd87d361dd7a7 -> OK
+== fetch done in 40 s
+== audit  08:43:13
+== audit done in 54 s
+== splits  08:44:07
+B0 1 configurations
+B2 1 configurations
+B4 1 configurations
+B1 20 configurations
+B3 1 configurations
+C1 20 configurations
+C2a 20 configurations
+C2b 20 configurations
+C3a 20 configurations
+C3b 20 configurations
+C4a 20 configurations
+C4b 20 configurations
+C4c 20 configurations
+C5 20 configurations
+C6 20 configurations
+C8 20 configurations
+C7-PLSR 20 configurations
+C7-SVR 20 configurations
+{
+ "lodo_inner.csv": 1000,
+ "lodo_outer.csv": 250,
+ "within_inner_seed0.csv": 1000,
+ "within_inner_seed1.csv": 1000,
+ "within_inner_seed2.csv": 1000,
+ "within_outer_seed0.csv": 250,
+ "within_outer_seed1.csv": 250,
+ "within_outer_seed2.csv": 250
+}
+== splits done in 3 s
+== features  08:44:10
+/Users/abdullahalmamun/dmc-lab-study/_clean_rerun/.venv/lib/python3.13/site-packages/skimage/feature/texture.py:385: UserWarning: Applying `local_binary_pattern` to floating-point images may give unexpected results when small numerical differences between adjacent pixels are present. It is recommended to use this function with images of integer dtype.
+  warnings.warn(
+RUN_PROGRESS 1/5 cube file
+Mushroom_1.mat done at 12.6s
+RUN_PROGRESS 2/5 cube file
+Mushroom_2.mat done at 23.7s
+RUN_PROGRESS 3/5 cube file
+Mushroom_3.mat done at 36.3s
+RUN_PROGRESS 4/5 cube file
+Mushroom_4.mat done at 47.7s
+RUN_PROGRESS 5/5 cube file
+Mushroom_5.mat done at 55.5s
+== features done in 58 s
+== fits  08:45:08
+done B0-global-mean__lodo__s0 (2 s)
+RUN_PROGRESS 1/84 condition
+done B3-plsr-plain__lodo__s0 (3 s)
+RUN_PROGRESS 2/84 condition
+done B4-size-only__lodo__s0 (3 s)
+RUN_PROGRESS 3/84 condition
+done C1-plsr-prep__lodo__s0 (5 s)
+RUN_PROGRESS 4/84 condition
+done C4a-vip-plsr__lodo__s0 (5 s)
+RUN_PROGRESS 5/84 condition
+done B1-day-classifier__lodo__s0 (12 s)
+RUN_PROGRESS 6/84 condition
+done C2b-svr-rbf__lodo__s0 (12 s)
+RUN_PROGRESS 7/84 condition
+done C1-plsr-prep-F1__lodo__s0 (5 s)
+RUN_PROGRESS 8/84 condition
+done C3b-local-plsr__lodo__s0 (42 s)
+RUN_PROGRESS 9/84 condition
+done C7-plsr-F1s__lodo__s0 (5 s)
+RUN_PROGRESS 10/84 condition
+done C4b-ipls__lodo__s0 (46 s)
+RUN_PROGRESS 11/84 condition
+done C7-plsr-F3__lodo__s0 (11 s)
+RUN_PROGRESS 12/84 condition
+done C3a-gpr__lodo__s0 (178 s)
+RUN_PROGRESS 13/84 condition
+done C4c-cars-plsr__lodo__s0 (31 s)
+RUN_PROGRESS 14/84 condition
+done C4c-cars-plsr__lodo__s1 (31 s)
+RUN_PROGRESS 15/84 condition
+done C4c-cars-plsr__lodo__s2 (31 s)
+RUN_PROGRESS 16/84 condition
+done B0-global-mean__within__s0 (2 s)
+RUN_PROGRESS 17/84 condition
+done B0-global-mean__within__s1 (2 s)
+RUN_PROGRESS 18/84 condition
+done B0-global-mean__within__s2 (2 s)
+RUN_PROGRESS 19/84 condition
+done B1-day-classifier__within__s0 (11 s)
+RUN_PROGRESS 20/84 condition
+done B1-day-classifier__within__s1 (11 s)
+RUN_PROGRESS 21/84 condition
+done B1-day-classifier__within__s2 (11 s)
+RUN_PROGRESS 22/84 condition
+done B2-within-day-mean__within__s0 (2 s)
+RUN_PROGRESS 23/84 condition
+done B2-within-day-mean__within__s1 (2 s)
+RUN_PROGRESS 24/84 condition
+done B2-within-day-mean__within__s2 (2 s)
+RUN_PROGRESS 25/84 condition
+done B3-plsr-plain__within__s0 (2 s)
+RUN_PROGRESS 26/84 condition
+done B3-plsr-plain__within__s1 (2 s)
+RUN_PROGRESS 27/84 condition
+done B3-plsr-plain__within__s2 (2 s)
+RUN_PROGRESS 28/84 condition
+done B4-size-only__within__s0 (2 s)
+RUN_PROGRESS 29/84 condition
+done B4-size-only__within__s1 (3 s)
+RUN_PROGRESS 30/84 condition
+done B4-size-only__within__s2 (2 s)
+RUN_PROGRESS 31/84 condition
+done C1-plsr-prep__within__s0 (4 s)
+RUN_PROGRESS 32/84 condition
+done C1-plsr-prep__within__s1 (4 s)
+RUN_PROGRESS 33/84 condition
+done C1-plsr-prep__within__s2 (4 s)
+RUN_PROGRESS 34/84 condition
+done C2a-svr-linear__lodo__s0 (367 s)
+RUN_PROGRESS 35/84 condition
+done C2a-svr-linear-F1__lodo__s0 (358 s)
+RUN_PROGRESS 36/84 condition
+done C7-svr-F1s__lodo__s0 (347 s)
+RUN_PROGRESS 37/84 condition
+done C2b-svr-rbf__within__s0 (10 s)
+RUN_PROGRESS 38/84 condition
+done C2b-svr-rbf__within__s1 (11 s)
+RUN_PROGRESS 39/84 condition
+done C2b-svr-rbf__within__s2 (11 s)
+RUN_PROGRESS 40/84 condition
+done C5-hgb__lodo__s0 (509 s)
+RUN_PROGRESS 41/84 condition
+done C3a-gpr__within__s0 (314 s)
+RUN_PROGRESS 42/84 condition
+done C3a-gpr__within__s1 (320 s)
+RUN_PROGRESS 43/84 condition
+done C3b-local-plsr__within__s0 (58 s)
+RUN_PROGRESS 44/84 condition
+done C2a-svr-linear__within__s0 (572 s)
+RUN_PROGRESS 45/84 condition
+done C2a-svr-linear__within__s1 (573 s)
+RUN_PROGRESS 46/84 condition
+done C3b-local-plsr__within__s1 (43 s)
+RUN_PROGRESS 47/84 condition
+done C4a-vip-plsr__within__s0 (6 s)
+RUN_PROGRESS 48/84 condition
+done C4a-vip-plsr__within__s1 (10 s)
+RUN_PROGRESS 49/84 condition
+done C4a-vip-plsr__within__s2 (14 s)
+RUN_PROGRESS 50/84 condition
+done C2a-svr-linear__within__s2 (601 s)
+RUN_PROGRESS 51/84 condition
+done C3b-local-plsr__within__s2 (64 s)
+RUN_PROGRESS 52/84 condition
+done C3a-gpr__within__s2 (273 s)
+RUN_PROGRESS 53/84 condition
+done C4c-cars-plsr__within__s0 (77 s)
+RUN_PROGRESS 54/84 condition
+done C4b-ipls__within__s0 (111 s)
+RUN_PROGRESS 55/84 condition
+done C4b-ipls__within__s1 (107 s)
+RUN_PROGRESS 56/84 condition
+done C4b-ipls__within__s2 (103 s)
+RUN_PROGRESS 57/84 condition
+done C4c-cars-plsr__within__s1 (96 s)
+RUN_PROGRESS 58/84 condition
+done C8-day-plus-residual__within__s0 (7 s)
+RUN_PROGRESS 59/84 condition
+done C8-day-plus-residual__within__s1 (9 s)
+RUN_PROGRESS 60/84 condition
+done C8-day-plus-residual__within__s2 (8 s)
+RUN_PROGRESS 61/84 condition
+done C1-plsr-prep-F1__within__s0 (5 s)
+RUN_PROGRESS 62/84 condition
+done C1-plsr-prep-F1__within__s1 (9 s)
+RUN_PROGRESS 63/84 condition
+done C4c-cars-plsr__within__s2 (103 s)
+RUN_PROGRESS 64/84 condition
+done C1-plsr-prep-F1__within__s2 (13 s)
+RUN_PROGRESS 65/84 condition
+done C2a-svr-linear-F1__within__s1 (7895 s)
+RUN_PROGRESS 66/84 condition
+done C2a-svr-linear-F1__within__s0 (7905 s)
+RUN_PROGRESS 67/84 condition
+done C7-plsr-F1s__within__s0 (3 s)
+RUN_PROGRESS 68/84 condition
+done C7-plsr-F1s__within__s1 (3 s)
+RUN_PROGRESS 69/84 condition
+done C7-plsr-F1s__within__s2 (3 s)
+RUN_PROGRESS 70/84 condition
+done C7-plsr-F3__within__s0 (5 s)
+RUN_PROGRESS 71/84 condition
+done C7-plsr-F3__within__s1 (5 s)
+RUN_PROGRESS 72/84 condition
+done C7-plsr-F3__within__s2 (5 s)
+RUN_PROGRESS 73/84 condition
+done C5-hgb__within__s1 (8053 s)
+RUN_PROGRESS 74/84 condition
+done C5-hgb__within__s0 (8056 s)
+RUN_PROGRESS 75/84 condition
+done C5-hgb__within__s2 (8043 s)
+RUN_PROGRESS 76/84 condition
+done C7-svr-F3__lodo__s0 (12669 s)
+RUN_PROGRESS 77/84 condition
+done C2a-svr-linear-F1__within__s2 (11000 s)
+RUN_PROGRESS 78/84 condition
+done C7-svr-F1s__within__s0 (13958 s)
+RUN_PROGRESS 79/84 condition
+done C7-svr-F1s__within__s1 (13951 s)
+RUN_PROGRESS 80/84 condition
+done C7-svr-F1s__within__s2 (13955 s)
+RUN_PROGRESS 81/84 condition
+done C7-svr-F3__within__s0 (14496 s)
+RUN_PROGRESS 82/84 condition
+done C7-svr-F3__within__s1 (10895 s)
+RUN_PROGRESS 83/84 condition
+done C7-svr-F3__within__s2 (3662 s)
+RUN_PROGRESS 84/84 condition
+84/84 conditions ok in 23734 s
+done C8-day-plus-residual__lodo__s0 (8 s)
+RUN_PROGRESS 1/1 condition
+1/1 conditions ok in 8 s
+== fits done in 23742 s
+== analysis  15:20:50
+== analysis done in 8 s
+== index  15:20:58
+710 numbers indexed in /Users/abdullahalmamun/dmc-lab-study/_clean_rerun/outputs/number_index.csv
+== index done in 0 s
+# Reproducibility check: original vs clean-copy rerun
+
+Original: `/Users/abdullahalmamun/dmc-lab-study`  
+Clean copy: `/Users/abdullahalmamun/dmc-lab-study/_clean_rerun`
+
+| what | files compared | identical |
+|---|---|---|
+| inputs | 1 | 1 |
+| splits+configs | 28 | 28 |
+| group file and masks | 4 | 4 |
+| fits | 85 | 85 |
+| tables | 11 | 11 |
+| analysis | 1 | 1 |
+
+**Result: all identical (exact equality, no tolerance used).** Largest absolute numeric difference: 1.36e+04. Run times (`seconds` fields) are excluded from the comparison.
+

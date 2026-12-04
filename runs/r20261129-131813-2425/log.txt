@@ -1,0 +1,10 @@
+Sun Nov 29 13:18:14 CST 2026
+C7-svr-F3__lodo__s0.log RUN_PROGRESS 100/100 config
+C7-svr-F3__within__s0.log RUN_PROGRESS 100/100 config
+C7-svr-F3__within__s1.log RUN_PROGRESS 92/100 config
+C7-svr-F3__within__s2.log RUN_PROGRESS 92/100 config
+      77
+      83
+check
+fits
+logs

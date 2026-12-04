@@ -1,0 +1,53 @@
+{
+  "id": "r20261129-152851-8875",
+  "name": "critic: permutation test C7-PLSR-F3 LODO (within-day + day-block)",
+  "group": "critic-permutation",
+  "agent": "Scientific Critic",
+  "command": ".venv/bin/python -I critic/critic.py perm_lodo --n 100",
+  "params": {
+    "model": "C7-PLSR F3",
+    "n_dayblock_perms": 119,
+    "n_within_perms": 100,
+    "protocol": "lodo"
+  },
+  "seed": 0,
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T15:28:51.145253-06:00",
+  "ended": "2026-11-29T15:36:53.863721-06:00",
+  "wall_s": 482.717,
+  "code": "git:2e0b91453b91+untracked:802460c0a2f921e7",
+  "data": {
+    "/Users/abdullahalmamun/dmc-lab-study/features": "5fd41a5468d6203c6b4e97ede1944d6abc7acf34f2662d2b23eb9e915706dd94",
+    "/Users/abdullahalmamun/dmc-lab-study/outputs/fits": "40a0487d44953a2757ae36bb0721172a5d23c5a5217b3e19305fc7fb901addb9"
+  },
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "metrics": {
+    "dayblock_perm_delta_median": 0.03795508719987167,
+    "dayblock_perm_p_value_delta": 0.025,
+    "dayblock_perm_share_C7_beats_B1": 0.2773109243697479,
+    "n_dayblock_perms": 119,
+    "n_within_day_perms": 100,
+    "obs_B1_rmse": 0.34348066261739557,
+    "obs_C7plsrF3_rmse": 0.25456979130774954,
+    "seconds": 481.7563419342041,
+    "within_perm_C7_rmse_mean": 0.2772676565127646,
+    "within_perm_C7_rmse_p05": 0.26281642527014654,
+    "within_perm_C7_rmse_p95": 0.29563453886861657,
+    "within_perm_p_value": 0.009900990099009901,
+    "within_perm_share_still_beating_B1": 1
+  },
+  "threads": 4,
+  "device": "mps",
+  "pipeline": [
+    "observed",
+    "100 within-day shuffles",
+    "119 day-block permutations",
+    "p-values"
+  ],
+  "progress": {
+    "done": 219,
+    "total": 219,
+    "unit": "permutation"
+  }
+}

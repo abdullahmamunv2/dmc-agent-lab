@@ -1,0 +1,182 @@
+[
+ {
+  "prep": {
+   "band_lo": 400,
+   "deriv": 0,
+   "scatter": "raw",
+   "window": 0
+  },
+  "vip_threshold": 1.2
+ },
+ {
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 15
+  },
+  "vip_threshold": 1.0
+ },
+ {
+  "prep": {
+   "band_lo": 450,
+   "deriv": 0,
+   "scatter": "msc",
+   "window": 0
+  },
+  "vip_threshold": 1.2
+ },
+ {
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "msc",
+   "window": 15
+  },
+  "vip_threshold": 1.2
+ },
+ {
+  "prep": {
+   "band_lo": 450,
+   "deriv": 2,
+   "scatter": "raw",
+   "window": 15
+  },
+  "vip_threshold": 0.8
+ },
+ {
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "snv",
+   "window": 15
+  },
+  "vip_threshold": 0.8
+ },
+ {
+  "prep": {
+   "band_lo": 450,
+   "deriv": 0,
+   "scatter": "raw",
+   "window": 0
+  },
+  "vip_threshold": 0.8
+ },
+ {
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "msc",
+   "window": 21
+  },
+  "vip_threshold": 1.0
+ },
+ {
+  "prep": {
+   "band_lo": 450,
+   "deriv": 1,
+   "scatter": "snv",
+   "window": 21
+  },
+  "vip_threshold": 0.8
+ },
+ {
+  "prep": {
+   "band_lo": 450,
+   "deriv": 1,
+   "scatter": "msc",
+   "window": 21
+  },
+  "vip_threshold": 1.2
+ },
+ {
+  "prep": {
+   "band_lo": 400,
+   "deriv": 0,
+   "scatter": "msc",
+   "window": 0
+  },
+  "vip_threshold": 1.0
+ },
+ {
+  "prep": {
+   "band_lo": 400,
+   "deriv": 2,
+   "scatter": "raw",
+   "window": 21
+  },
+  "vip_threshold": 1.2
+ },
+ {
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "snv",
+   "window": 21
+  },
+  "vip_threshold": 0.8
+ },
+ {
+  "prep": {
+   "band_lo": 450,
+   "deriv": 2,
+   "scatter": "raw",
+   "window": 11
+  },
+  "vip_threshold": 0.8
+ },
+ {
+  "prep": {
+   "band_lo": 400,
+   "deriv": 0,
+   "scatter": "msc",
+   "window": 0
+  },
+  "vip_threshold": 1.2
+ },
+ {
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 21
+  },
+  "vip_threshold": 1.0
+ },
+ {
+  "prep": {
+   "band_lo": 400,
+   "deriv": 2,
+   "scatter": "raw",
+   "window": 21
+  },
+  "vip_threshold": 0.8
+ },
+ {
+  "prep": {
+   "band_lo": 450,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 11
+  },
+  "vip_threshold": 1.2
+ },
+ {
+  "prep": {
+   "band_lo": 450,
+   "deriv": 1,
+   "scatter": "snv",
+   "window": 15
+  },
+  "vip_threshold": 1.2
+ },
+ {
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "msc",
+   "window": 21
+  },
+  "vip_threshold": 0.8
+ }
+]

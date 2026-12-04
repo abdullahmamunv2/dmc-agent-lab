@@ -1,0 +1,94 @@
+Using CPython 3.13.14
+Creating virtual environment at: .venv
+Activate with: source .venv/bin/activate
+Resolved 33 packages in 187ms
+Installed 33 packages in 830ms
+ + cloudpickle==3.1.3
+ + contourpy==1.4.0
+ + cycler==0.12.1
+ + filelock==4.3.2
+ + fonttools==4.69.1
+ + fsspec==2026.9.0
+ + h5py==3.16.0
+ + imageio==2.38.2
+ + jinja2==3.1.6
+ + joblib==1.6.0
+ + kiwisolver==1.5.1
+ + lazy-loader==0.6
+ + markupsafe==3.0.4
+ + matplotlib==3.11.2
+ + mpmath==1.3.0
+ + narwhals==2.29.0
+ + networkx==3.7
+ + numpy==2.5.5
+ + packaging==26.4
+ + pandas==3.1.1
+ + pillow==13.0.0
+ + pyparsing==3.3.3
+ + python-dateutil==4.0.0
+ + scikit-image==0.26.0
+ + scikit-learn==1.9.1
+ + scipy==1.18.1
+ + setuptools==84.2.1
+ + sympy==1.14.0
+ + threadpoolctl==3.8.0
+ + tifffile==2026.11.26
+ + torch==2.15.0
+ + typing-extensions==4.16.0
+ + tzdata==2026.6
+Python 3.13.14
+== fetch  08:27:31
+SpectroFood_dataset.csv: bytes 2974737 md5 15327c7fb3d5fe10231735a286629715 (zenodo 15327c7fb3d5fe10231735a286629715, zenodo api) sha256 7e2f2eb0b44a1e1cfcd580ca2bc13473d22cba0529b175904d43983e31fb707d -> OK
+Mushroom_1.mat: bytes 2197137520 md5 2aa6480f051b34f8adc35d46d2e574a1 (zenodo 2aa6480f051b34f8adc35d46d2e574a1, zenodo api) sha256 94d69c50ffa1dd7b8de0430c72dc95f66578e95703e44307b1fd1dac42073d13 -> OK
+Mushroom_2.mat: bytes 2218250704 md5 8c5db150def4c072639eac4d7c5403fa (zenodo 8c5db150def4c072639eac4d7c5403fa, zenodo api) sha256 cb3a48edc291d0e7967af27f8dc931dd8138b1e91402241e8cf3cfdc6f7a6acc -> OK
+Mushroom_3.mat: bytes 2306873200 md5 5fa29279aeb555a1594c7e1ad073bf19 (zenodo 5fa29279aeb555a1594c7e1ad073bf19, zenodo api) sha256 ff543a6433bfec5cdfee6917e5c6f0860cca43ea1f2910d25f0f6dd697f18935 -> OK
+Mushroom_4.mat: bytes 2073934576 md5 a336e2a56f19449c4e328aaabdd4a720 (zenodo a336e2a56f19449c4e328aaabdd4a720, zenodo api) sha256 9b014195ff0c547dc3a35149609f89718807cf0f1eaef3dcb21c3e641f0ee086 -> OK
+Mushroom_5.mat: bytes 1458065104 md5 dbdbdda6f9f6d1fa14c75f2ddb89513d (zenodo dbdbdda6f9f6d1fa14c75f2ddb89513d, zenodo api) sha256 0a076b8173d7a9c1f3f1be1915a3eda80ed2be7894fbdf3cb52fd87d361dd7a7 -> OK
+== fetch done in 42 s
+== audit  08:28:13
+== audit done in 51 s
+== splits  08:29:04
+B0 1 configurations
+B2 1 configurations
+B4 1 configurations
+B1 20 configurations
+B3 1 configurations
+C1 20 configurations
+C2a 20 configurations
+C2b 20 configurations
+C3a 20 configurations
+C3b 20 configurations
+C4a 20 configurations
+C4b 20 configurations
+C4c 20 configurations
+C5 20 configurations
+C6 20 configurations
+C8 20 configurations
+C7-PLSR 20 configurations
+C7-SVR 20 configurations
+{
+ "lodo_inner.csv": 1000,
+ "lodo_outer.csv": 250,
+ "within_inner_seed0.csv": 1000,
+ "within_inner_seed1.csv": 1000,
+ "within_inner_seed2.csv": 1000,
+ "within_outer_seed0.csv": 250,
+ "within_outer_seed1.csv": 250,
+ "within_outer_seed2.csv": 250
+}
+== splits done in 2 s
+== features  08:29:06
+/Users/abdullahalmamun/dmc-lab-study/_clean_rerun/.venv/lib/python3.13/site-packages/skimage/feature/texture.py:385: UserWarning: Applying `local_binary_pattern` to floating-point images may give unexpected results when small numerical differences between adjacent pixels are present. It is recommended to use this function with images of integer dtype.
+  warnings.warn(
+RUN_PROGRESS 1/5 cube file
+Mushroom_1.mat done at 10.4s
+RUN_PROGRESS 2/5 cube file
+Mushroom_2.mat done at 19.6s
+RUN_PROGRESS 3/5 cube file
+Mushroom_3.mat done at 29.3s
+RUN_PROGRESS 4/5 cube file
+Mushroom_4.mat done at 38.5s
+RUN_PROGRESS 5/5 cube file
+Mushroom_5.mat done at 45.0s
+== features done in 47 s
+== fits  08:29:53

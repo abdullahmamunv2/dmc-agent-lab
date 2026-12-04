@@ -1,0 +1,80 @@
+Sun Nov 29 08:25:27 CST 2026
+      64
+B0-global-mean__lodo__s0.json
+B0-global-mean__within__s0.json
+B0-global-mean__within__s1.json
+B0-global-mean__within__s2.json
+B1-day-classifier__lodo__s0.json
+B1-day-classifier__within__s0.json
+B1-day-classifier__within__s1.json
+B1-day-classifier__within__s2.json
+B2-within-day-mean__within__s0.json
+B2-within-day-mean__within__s1.json
+B2-within-day-mean__within__s2.json
+B3-plsr-plain__lodo__s0.json
+B3-plsr-plain__within__s0.json
+B3-plsr-plain__within__s1.json
+B3-plsr-plain__within__s2.json
+B4-size-only__lodo__s0.json
+B4-size-only__within__s0.json
+B4-size-only__within__s1.json
+B4-size-only__within__s2.json
+C1-plsr-prep-F1__lodo__s0.json
+C1-plsr-prep-F1__within__s0.json
+C1-plsr-prep-F1__within__s1.json
+C1-plsr-prep-F1__within__s2.json
+C1-plsr-prep__lodo__s0.json
+C1-plsr-prep__within__s0.json
+C1-plsr-prep__within__s1.json
+C1-plsr-prep__within__s2.json
+C2b-svr-rbf__lodo__s0.json
+C2b-svr-rbf__within__s0.json
+C2b-svr-rbf__within__s1.json
+C2b-svr-rbf__within__s2.json
+C3a-gpr__lodo__s0.json
+C3a-gpr__within__s0.json
+C3b-local-plsr__lodo__s0.json
+C3b-local-plsr__within__s0.json
+C3b-local-plsr__within__s1.json
+C3b-local-plsr__within__s2.json
+C4a-vip-plsr__lodo__s0.json
+C4a-vip-plsr__within__s0.json
+C4a-vip-plsr__within__s1.json
+C4a-vip-plsr__within__s2.json
+C4b-ipls__lodo__s0.json
+C4b-ipls__within__s0.json
+C4b-ipls__within__s1.json
+C4b-ipls__within__s2.json
+C4c-cars-plsr__lodo__s0.json
+C4c-cars-plsr__lodo__s1.json
+C4c-cars-plsr__lodo__s2.json
+C4c-cars-plsr__within__s0.json
+C4c-cars-plsr__within__s1.json
+C4c-cars-plsr__within__s2.json
+C7-plsr-F1s__lodo__s0.json
+C7-plsr-F1s__within__s0.json
+C7-plsr-F1s__within__s1.json
+C7-plsr-F1s__within__s2.json
+C7-plsr-F3__lodo__s0.json
+C7-plsr-F3__within__s0.json
+C7-plsr-F3__within__s1.json
+C7-plsr-F3__within__s2.json
+C7-svr-F3__lodo__s0.json
+C8-day-plus-residual__lodo__s0.json
+C8-day-plus-residual__within__s0.json
+C8-day-plus-residual__within__s1.json
+C8-day-plus-residual__within__s2.json
+   06:04 .venv/bin/python -I src/fit.py --name C2a-svr-linear --method C2a --protocol lodo 
+   05:50 .venv/bin/python -I src/fit.py --name C5-hgb --method C5 --protocol lodo 
+   05:45 .venv/bin/python -I src/fit.py --name C2a-svr-linear-F1 --method C2a --protocol lodo 
+   05:32 .venv/bin/python -I src/fit.py --name C7-svr-F1s --method C7-SVR --protocol lodo 
+   05:05 .venv/bin/python -I src/fit.py --name C2a-svr-linear --method C2a --protocol within 
+   05:00 .venv/bin/python -I src/fit.py --name C3a-gpr --method C3a --protocol within 
+   04:45 .venv/bin/python -I src/fit.py --name C2a-svr-linear-F1 --method C2a --protocol within 
+   02:30 xargs -P 6 -L 1 sh -c RUN_DIR="/Users/abdullahalmamun/dmc-lab-study/runs/r20261129-082257-04c9/$0" .venv/bin/python -I src/fit.py --name "$0" --method "$1" --protocol within 
+   02:30 sh -c RUN_DIR="/Users/abdullahalmamun/dmc-lab-study/runs/r20261129-082257-04c9/$0" .venv/bin/python -I src/fit.py --name "$0" --method "$1" --protocol within 
+   02:30 .venv/bin/python -I src/fit.py --name C5-hgb --method C5 --protocol within 
+   02:30 sh -c RUN_DIR="/Users/abdullahalmamun/dmc-lab-study/runs/r20261129-082257-04c9/$0" .venv/bin/python -I src/fit.py --name "$0" --method "$1" --protocol within 
+   02:30 sh -c RUN_DIR="/Users/abdullahalmamun/dmc-lab-study/runs/r20261129-082257-04c9/$0" .venv/bin/python -I src/fit.py --name "$0" --method "$1" --protocol within 
+   02:30 .venv/bin/python -I src/fit.py --name C7-svr-F1s --method C7-SVR --protocol within 
+   02:30 .venv/bin/python -I src/fit.py --name C7-svr-F3 --method C7-SVR --protocol within 

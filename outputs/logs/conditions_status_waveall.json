@@ -1,0 +1,86 @@
+{
+ "C8-day-plus-residual__within__s0": {
+  "ok": true,
+  "seconds": 3.5672011375427246
+ },
+ "C8-day-plus-residual__within__s1": {
+  "ok": true,
+  "seconds": 3.5457959175109863
+ },
+ "C8-day-plus-residual__within__s2": {
+  "ok": true,
+  "seconds": 3.534421920776367
+ },
+ "C1-plsr-prep-F1__within__s0": {
+  "ok": true,
+  "seconds": 3.5315699577331543
+ },
+ "C1-plsr-prep-F1__within__s1": {
+  "ok": true,
+  "seconds": 3.0423519611358643
+ },
+ "C1-plsr-prep-F1__within__s2": {
+  "ok": true,
+  "seconds": 3.544066905975342
+ },
+ "C2a-svr-linear__within__s1": {
+  "ok": true,
+  "seconds": 357.8451159000397
+ },
+ "C2a-svr-linear__within__s2": {
+  "ok": true,
+  "seconds": 362.40731596946716
+ },
+ "C2a-svr-linear__within__s0": {
+  "ok": true,
+  "seconds": 363.4242880344391
+ },
+ "C2a-svr-linear-F1__within__s1": {
+  "ok": true,
+  "seconds": 362.34100580215454
+ },
+ "C2a-svr-linear-F1__within__s0": {
+  "ok": true,
+  "seconds": 368.9152982234955
+ },
+ "C5-hgb__within__s1": {
+  "ok": true,
+  "seconds": 485.09673404693604
+ },
+ "C5-hgb__within__s2": {
+  "ok": true,
+  "seconds": 487.1085059642792
+ },
+ "C5-hgb__within__s0": {
+  "ok": true,
+  "seconds": 489.64331007003784
+ },
+ "C7-svr-F1s__within__s1": {
+  "ok": true,
+  "seconds": 402.0410408973694
+ },
+ "C7-svr-F1s__within__s0": {
+  "ok": true,
+  "seconds": 407.59379410743713
+ },
+ "C2a-svr-linear-F1__within__s2": {
+  "ok": true,
+  "seconds": 415.1711120605469
+ },
+ "C7-svr-F1s__within__s2": {
+  "ok": true,
+  "seconds": 425.1770758628845
+ },
+ "C7-svr-F3__within__s0": {
+  "ok": true,
+  "seconds": 12612.762050151825
+ },
+ "C7-svr-F3__within__s1": {
+  "ok": true,
+  "seconds": 16143.454163312912
+ },
+ "C7-svr-F3__within__s2": {
+  "ok": true,
+  "seconds": 16144.481387853622
+ }
+}

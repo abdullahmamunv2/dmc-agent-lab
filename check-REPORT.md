@@ -1,0 +1,104 @@
+# Check of REPORT.md: NOT PASSED
+
+- Numbers: 230 checked, 212 measured (match a run), 0 reported (match verified evidence of a cited paper)
+- Citations: 7, to 5 papers
+- Figures: 4
+- Pre-registered conditions × seeds: 33 of 93 ran
+- Checks run: numbers, citations, figures, coverage, checklist
+
+## Must fix
+
+- [numbers] -74e2 matches no run's metrics: "**Main result.** **Nothing beats the day-mean baseline.** On an unseen day the pre-registered procedure has pooled RMSE 0.3743 against the day classifier's 0…"
+- [numbers] 0.839 matches no run's metrics and no verified evidence of anderson2021achieving: "On that independent season, local and nonlinear models beat global PLS: "All of these models gave a better result than use of a global PLS model", with RMSEP…"
+- [numbers] 1.014 matches no run's metrics and no verified evidence of anderson2021achieving: "On that independent season, local and nonlinear models beat global PLS: "All of these models gave a better result than use of a global PLS model", with RMSEP…"
+- [numbers] 10.1016 matches no run's metrics: "(2025, *Smart Agricultural Technology*, doi 10.1016/j.atech.2024.100747), who used a random calibration/validation split across days."
+- [numbers] 2024.100747 matches no run's metrics: "(2025, *Smart Agricultural Technology*, doi 10.1016/j.atech.2024.100747), who used a random calibration/validation split across days."
+- [numbers] -74e2 matches no run's metrics: "When day 11 is held out, 100% of its mushrooms lie above the training maximum of 0.6306 (analysis run r20261129-082745-74e2)."
+- [numbers] 3.13 matches no run's metrics: "- Python 3.13.14 (`.python-version`); numpy 2.5.5, scipy 1.18.1, scikit-learn 1.9.1, pandas 3.1.1, matplotlib 3.11.2; full hashed lock in `requirements.lock`."
+- [numbers] 3.11 matches no run's metrics: "- Python 3.13.14 (`.python-version`); numpy 2.5.5, scipy 1.18.1, scikit-learn 1.9.1, pandas 3.1.1, matplotlib 3.11.2; full hashed lock in `requirements.lock`."
+- [numbers] -74e2 matches no run's metrics: "All confirmatory numbers come from the analysis run **r20261129-082745-74e2** unless another run is named."
+- [numbers] -74e2 matches no run's metrics: "| H1 unseen day beats B1 | **not supported** (Δ +0.0308, 1 of 5 days) | r20261129-082745-74e2 |"
+- [numbers] -74e2 matches no run's metrics: "| H2 within each day beats the day mean | **not supported** (log ratio +0.7401, 2 of 5 days) | r20261129-082745-74e2 |"
+- [numbers] -74e2 matches no run's metrics: "| H3 cube features beat F1 and F1s on both protocols | **not supported**: F3 wins under leave-one-day-out (PLSR F3 vs F1 Δ −0.1019; all four leave-one-day…"
+- [numbers] -74e2 matches no run's metrics: "| H4 MSC linear SVR beats SNV PLSR | **not supported** (Δ −0.0095, 95% CI −0.0231 to 0.0054, Holm p 0.3021) | r20261129-082745-74e2 |"
+- [numbers] -74e2 matches no run's metrics: "| H5 GPR / local PLSR beats PLSR on an unseen day | **not supported** (worse, Δ +0.0421, Holm p 1) | r20261129-082745-74e2 |"
+- [numbers] -74e2 matches no run's metrics: "| H6 CARS improves PLSR | **not supported** (worse, Δ +0.0323, Holm p 1) | r20261129-082745-74e2 |"
+- [numbers] -74e2 matches no run's metrics: "| Any replacement bar | **not met** | r20261129-082745-74e2 |"
+- [numbers] -74e2 matches no run's metrics: "Drawn by the analysis run r20261129-082745-74e2 from the saved predictions."
+- [numbers] -74e2 matches no run's metrics: "- **Cube mean spectrum instead of the CSV spectrum** (r20261129-082745-74e2): C1 leave-one-day-out 0.3213 (F0) vs 0.3565 (F1); C2a 0.3360 vs 0.3167."
+- [citations] [@anderson2021achieving] is cited but the project has no library: search and add it with the papers tool
+- [citations] [@hu2025diffusion] is cited but the project has no library: search and add it with the papers tool
+- [citations] [@kamruzzaman2021effect] is cited but the project has no library: search and add it with the papers tool
+- [citations] [@key] is cited but the project has no library: search and add it with the papers tool
+- [citations] [@walsh2020visiblenir] is cited but the project has no library: search and add it with the papers tool
+- [figures] figure outputs/figures/pred_vs_obs.png is not inside runs/: make it with a recorded run
+- [figures] figure outputs/figures/per_day_rmse.png is not inside runs/: make it with a recorded run
+- [figures] figure outputs/figures/within_day_residuals.png is not inside runs/: make it with a recorded run
+- [figures] figure outputs/figures/leaderboard_lodo.png is not inside runs/: make it with a recorded run
+- [coverage] pre-registered but no finished run: group lodo-candidates, C2a-svr-linear, features=F0, method=C2a, protocol=lodo, seed 0 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group lodo-candidates, C2a-svr-linear-F1, features=F1, method=C2a, protocol=lodo, seed 0 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group lodo-stochastic, C4c-cars-plsr, features=F0, method=C4c, protocol=lodo, seed 1 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group lodo-stochastic, C4c-cars-plsr, features=F0, method=C4c, protocol=lodo, seed 2 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group lodo-stochastic, C6-cnn1d-pixaug, features=F1+pixels, method=C6, protocol=lodo, seed 0 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group lodo-stochastic, C6-cnn1d-pixaug, features=F1+pixels, method=C6, protocol=lodo, seed 1 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group lodo-stochastic, C6-cnn1d-pixaug, features=F1+pixels, method=C6, protocol=lodo, seed 2 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group lodo-cube, C7-svr-F1s, features=F1s, method=C7-SVR, protocol=lodo, seed 0 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, B0-global-mean, features=none, method=B0, protocol=within, seed 1 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, B0-global-mean, features=none, method=B0, protocol=within, seed 2 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, B1-day-classifier, features=F0, method=B1, protocol=within, seed 1 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, B1-day-classifier, features=F0, method=B1, protocol=within, seed 2 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, B2-within-day-mean, features=day, method=B2, protocol=within, seed 1 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, B2-within-day-mean, features=day, method=B2, protocol=within, seed 2 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, B3-plsr-plain, features=F0, method=B3, protocol=within, seed 1 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, B3-plsr-plain, features=F0, method=B3, protocol=within, seed 2 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, B4-size-only, features=size, method=B4, protocol=within, seed 1 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, B4-size-only, features=size, method=B4, protocol=within, seed 2 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C1-plsr-prep, features=F0, method=C1, protocol=within, seed 1 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C1-plsr-prep, features=F0, method=C1, protocol=within, seed 2 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C2a-svr-linear, features=F0, method=C2a, protocol=within, seed 0 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C2a-svr-linear, features=F0, method=C2a, protocol=within, seed 1 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C2a-svr-linear, features=F0, method=C2a, protocol=within, seed 2 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C2b-svr-rbf, features=F0, method=C2b, protocol=within, seed 1 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C2b-svr-rbf, features=F0, method=C2b, protocol=within, seed 2 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C3a-gpr, features=F0, method=C3a, protocol=within, seed 1 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C3a-gpr, features=F0, method=C3a, protocol=within, seed 2 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C3b-local-plsr, features=F0, method=C3b, protocol=within, seed 1 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C3b-local-plsr, features=F0, method=C3b, protocol=within, seed 2 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C4a-vip-plsr, features=F0, method=C4a, protocol=within, seed 1 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C4a-vip-plsr, features=F0, method=C4a, protocol=within, seed 2 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C4b-ipls, features=F0, method=C4b, protocol=within, seed 1 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C4b-ipls, features=F0, method=C4b, protocol=within, seed 2 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C4c-cars-plsr, features=F0, method=C4c, protocol=within, seed 1 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C4c-cars-plsr, features=F0, method=C4c, protocol=within, seed 2 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C5-hgb, features=F0, method=C5, protocol=within, seed 0 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C5-hgb, features=F0, method=C5, protocol=within, seed 1 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C5-hgb, features=F0, method=C5, protocol=within, seed 2 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C6-cnn1d-pixaug, features=F1+pixels, method=C6, protocol=within, seed 0 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C6-cnn1d-pixaug, features=F1+pixels, method=C6, protocol=within, seed 1 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C6-cnn1d-pixaug, features=F1+pixels, method=C6, protocol=within, seed 2 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C8-day-plus-residual, features=F0+day, method=C8, protocol=within, seed 0 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C8-day-plus-residual, features=F0+day, method=C8, protocol=within, seed 1 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C8-day-plus-residual, features=F0+day, method=C8, protocol=within, seed 2 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C1-plsr-prep-F1, features=F1, method=C1, protocol=within, seed 0 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C1-plsr-prep-F1, features=F1, method=C1, protocol=within, seed 1 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C1-plsr-prep-F1, features=F1, method=C1, protocol=within, seed 2 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C2a-svr-linear-F1, features=F1, method=C2a, protocol=within, seed 0 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C2a-svr-linear-F1, features=F1, method=C2a, protocol=within, seed 1 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C2a-svr-linear-F1, features=F1, method=C2a, protocol=within, seed 2 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C7-plsr-F1s, features=F1s, method=C7-PLSR, protocol=within, seed 1 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C7-plsr-F1s, features=F1s, method=C7-PLSR, protocol=within, seed 2 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C7-plsr-F3, features=F3, method=C7-PLSR, protocol=within, seed 1 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C7-plsr-F3, features=F3, method=C7-PLSR, protocol=within, seed 2 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C7-svr-F1s, features=F1s, method=C7-SVR, protocol=within, seed 0 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C7-svr-F1s, features=F1s, method=C7-SVR, protocol=within, seed 1 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C7-svr-F1s, features=F1s, method=C7-SVR, protocol=within, seed 2 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C7-svr-F3, features=F3, method=C7-SVR, protocol=within, seed 0 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C7-svr-F3, features=F3, method=C7-SVR, protocol=within, seed 1 (run it, or report the gap as a limitation and a deviation from the plan)
+- [coverage] pre-registered but no finished run: group within-all, C7-svr-F3, features=F3, method=C7-SVR, protocol=within, seed 2 (run it, or report the gap as a limitation and a deviation from the plan)
+
+## Look at
+
+- [citations] a statement about prior work with no citation (cite it or mark it as our reading): "Published accuracies for these data look high, but the audit found why they would: 98% of the dry-matter variance lies between the five storage days (between…"
+- [citations] a statement about prior work with no citation (cite it or mark it as our reading): "- A data audit that found the day structure, 13 copied spectra and a recoverable per-mushroom cube map."
+- [citations] a statement about prior work with no citation (cite it or mark it as our reading): "- An exact clean-copy reproduction and an independent adversarial review, whose verdicts are reported as given."
+- [citations] a statement about prior work with no citation (cite it or mark it as our reading): "- No source for the repeatability of oven-dried mushroom dry matter was found (literature round 3), so the conventional "SEP ≤ 2 × reference error" bar ca…"

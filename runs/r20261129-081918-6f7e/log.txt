@@ -1,0 +1,21 @@
+RUN_PROGRESS 1/5 config
+RUN_METRIC inner_rmse=0.377275 outer_rmse=0.154715 step=0
+RUN_PROGRESS 2/5 config
+RUN_METRIC inner_rmse=0.302181 outer_rmse=0.213789 step=1
+RUN_PROGRESS 3/5 config
+RUN_METRIC inner_rmse=0.368294 outer_rmse=0.111843 step=2
+RUN_PROGRESS 4/5 config
+RUN_METRIC inner_rmse=0.38136 outer_rmse=0.154535 step=3
+RUN_PROGRESS 5/5 config
+RUN_METRIC inner_rmse=0.126953 outer_rmse=0.640001 step=4
+seed 0: {
+ "rmse": 0.3211336068760157,
+ "seconds": 0.5637991428375244,
+ "mean_inner_fit_seconds": 0.021747708320617676,
+ "rmse_block1": 0.1547154448028095,
+ "rmse_block2": 0.21378899312321265,
+ "rmse_block3": 0.1118428817312434,
+ "rmse_block4": 0.1545351368856873,
+ "rmse_block5": 0.6400011141854378
+}
+RUN_METRIC rmse=0.321134 step=0

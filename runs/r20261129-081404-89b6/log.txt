@@ -1,0 +1,285 @@
+RUN_PROGRESS 1/1 config
+RUN_METRIC inner_rmse=0.407463 outer_rmse=0.271984 step=0
+B0-global-mean lodo: 0.000 s/fit, projected 0.0 min
+RUN_PROGRESS 1/1 config
+RUN_METRIC inner_rmse=0.295063 outer_rmse=0.29657 step=0
+B0-global-mean within: 0.000 s/fit, projected 0.0 min
+RUN_PROGRESS 1/24 check
+RUN_PROGRESS 1/2 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.367271 outer_rmse=0.0240915 step=0
+B1-day-classifier lodo: 0.041 s/fit, projected 0.3 min
+RUN_PROGRESS 1/2 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.116768 outer_rmse=0.0520317 step=0
+B1-day-classifier within: 0.005 s/fit, projected 0.1 min
+RUN_PROGRESS 2/24 check
+RUN_PROGRESS 1/1 config
+RUN_METRIC inner_rmse=0.0393034 outer_rmse=0.0432967 step=0
+B2-within-day-mean within: 0.000 s/fit, projected 0.0 min
+RUN_PROGRESS 3/24 check
+RUN_PROGRESS 1/1 config
+RUN_METRIC inner_rmse=0.337506 outer_rmse=0.440487 step=0
+B3-plsr-plain lodo: 0.001 s/fit, projected 0.0 min
+RUN_PROGRESS 1/1 config
+RUN_METRIC inner_rmse=0.119689 outer_rmse=0.0985969 step=0
+B3-plsr-plain within: 0.001 s/fit, projected 0.0 min
+RUN_PROGRESS 4/24 check
+RUN_PROGRESS 1/1 config
+RUN_METRIC inner_rmse=0.377275 outer_rmse=0.154715 step=0
+B4-size-only lodo: 0.001 s/fit, projected 0.0 min
+RUN_PROGRESS 1/1 config
+RUN_METRIC inner_rmse=0.189941 outer_rmse=0.181176 step=0
+B4-size-only within: 0.000 s/fit, projected 0.0 min
+RUN_PROGRESS 5/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.321938 outer_rmse=0.258814 step=0
+C1-plsr-prep lodo: 0.001 s/fit, projected 0.0 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.131568 outer_rmse=0.139443 step=0
+C1-plsr-prep within: 0.001 s/fit, projected 0.0 min
+RUN_PROGRESS 6/24 check
+RUN_PROGRESS 1/2 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.435596 outer_rmse=0.265296 step=0
+C2a-svr-linear lodo: 2.357 s/fit, projected 16.3 min
+RUN_PROGRESS 1/2 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.15523 outer_rmse=0.0665905 step=0
+C2a-svr-linear within: 2.541 s/fit, projected 52.7 min
+RUN_PROGRESS 7/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.366058 outer_rmse=0.135481 step=0
+C2b-svr-rbf lodo: 0.003 s/fit, projected 0.0 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.140922 outer_rmse=0.102759 step=0
+C2b-svr-rbf within: 0.003 s/fit, projected 0.1 min
+RUN_PROGRESS 8/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.385253 outer_rmse=0.140793 step=0
+C3a-gpr lodo: 0.076 s/fit, projected 0.5 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.196772 outer_rmse=0.185378 step=0
+C3a-gpr within: 0.086 s/fit, projected 1.7 min
+RUN_PROGRESS 9/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.343075 outer_rmse=0.388384 step=0
+C3b-local-plsr lodo: 0.028 s/fit, projected 0.2 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.13487 outer_rmse=0.124334 step=0
+C3b-local-plsr within: 0.028 s/fit, projected 0.6 min
+RUN_PROGRESS 10/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.371191 outer_rmse=0.247428 step=0
+C4a-vip-plsr lodo: 0.001 s/fit, projected 0.0 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.172706 outer_rmse=0.136798 step=0
+C4a-vip-plsr within: 0.001 s/fit, projected 0.0 min
+RUN_PROGRESS 11/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.416269 outer_rmse=0.262461 step=0
+C4b-ipls lodo: 0.027 s/fit, projected 0.2 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.184723 outer_rmse=0.176794 step=0
+C4b-ipls within: 0.045 s/fit, projected 0.9 min
+RUN_PROGRESS 12/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.321971 outer_rmse=0.504245 step=0
+C4c-cars-plsr lodo: 0.021 s/fit, projected 0.4 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.141424 outer_rmse=0.138506 step=0
+C4c-cars-plsr within: 0.035 s/fit, projected 0.7 min
+RUN_PROGRESS 13/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.381017 outer_rmse=0.120306 step=0
+C5-hgb lodo: 0.136 s/fit, projected 0.9 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.173186 outer_rmse=0.172902 step=0
+C5-hgb within: 0.132 s/fit, projected 2.7 min
+RUN_PROGRESS 14/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.342604 outer_rmse=0.0824363 step=0
+C8-day-plus-residual lodo: 0.006 s/fit, projected 0.0 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.0373263 outer_rmse=0.0307549 step=0
+C8-day-plus-residual within: 0.002 s/fit, projected 0.0 min
+RUN_PROGRESS 15/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.342019 outer_rmse=0.227171 step=0
+C1-plsr-prep-F1 lodo: 0.002 s/fit, projected 0.0 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.137995 outer_rmse=0.136132 step=0
+C1-plsr-prep-F1 within: 0.002 s/fit, projected 0.0 min
+RUN_PROGRESS 16/24 check
+RUN_PROGRESS 1/2 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.376171 outer_rmse=0.243343 step=0
+C2a-svr-linear-F1 lodo: 2.209 s/fit, projected 15.3 min
+RUN_PROGRESS 1/2 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.122267 outer_rmse=0.0818249 step=0
+C2a-svr-linear-F1 within: 2.641 s/fit, projected 54.8 min
+RUN_PROGRESS 17/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.312416 outer_rmse=0.171544 step=0
+C7-plsr-F1s lodo: 0.001 s/fit, projected 0.0 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.123137 outer_rmse=0.115497 step=0
+C7-plsr-F1s within: 0.002 s/fit, projected 0.0 min
+RUN_PROGRESS 18/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.275447 outer_rmse=0.108922 step=0
+C7-plsr-F3 lodo: 0.004 s/fit, projected 0.0 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.126265 outer_rmse=0.161499 step=0
+C7-plsr-F3 within: 0.004 s/fit, projected 0.1 min
+RUN_PROGRESS 19/24 check
+RUN_PROGRESS 1/2 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.365049 outer_rmse=0.246619 step=0
+C7-svr-F1s lodo: 2.235 s/fit, projected 15.1 min
+RUN_PROGRESS 1/2 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.123866 outer_rmse=0.0787855 step=0
+C7-svr-F1s within: 2.688 s/fit, projected 54.4 min
+RUN_PROGRESS 20/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.316654 outer_rmse=0.128325 step=0
+C7-svr-F3 lodo: 0.053 s/fit, projected 0.4 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.132612 outer_rmse=0.123649 step=0
+C7-svr-F3 within: 0.061 s/fit, projected 1.2 min
+RUN_PROGRESS 21/24 check
+*** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[MPSNDArray arrayViewWithShape:strides:]: unrecognized selector sent to instance 0x1345175f0'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000181c9f2ec __exceptionPreprocess + 176
+	1   libobjc.A.dylib                     0x0000000181786788 objc_exception_throw + 60
+	2   CoreFoundation                      0x0000000181d5156c -[NSObject(NSObject) __retain_OA] + 0
+	3   CoreFoundation                      0x0000000181c08f3c ___forwarding___ + 1580
+	4   CoreFoundation                      0x0000000181c08850 _CF_forwarding_prep_0 + 96
+	5   libtorch_cpu.dylib                  0x000000031dc8b6bc _ZN2at6native3mps20getStridedMPSNDArrayERKNS_10TensorBaseEP10MPSNDArray + 924
+	6   libtorch_cpu.dylib                  0x000000031dc8b278 _ZN2at6native3mps13getMPSNDArrayERKNS_10TensorBaseEP7NSArrayIP8NSNumberES9_ + 392
+	7   libtorch_cpu.dylib                  0x000000031dd27794 ___ZN2at6nativeL19_mps_linear_nographERKNS_6TensorES3_S3_RS1__block_invoke + 212
+	8   libtorch_cpu.dylib                  0x000000031dc86884 ___ZN2at3mps26dispatch_sync_with_rethrowEPU28objcproto17OS_dispatch_queue8NSObjectU13block_pointerFvvE_block_invoke + 32
+	9   libdispatch.dylib                   0x000000018199a3e8 _dispatch_client_callout + 20
+	10  libdispatch.dylib                   0x00000001819a98d8 _dispatch_lane_barrier_sync_invoke_and_complete + 56
+	11  libtorch_cpu.dylib                  0x000000031dc85a50 _ZN2at3mps26dispatch_sync_with_rethrowEPU28objcproto17OS_dispatch_queue8NSObjectU13block_pointerFvvE + 124
+	12  libtorch_cpu.dylib                  0x000000031dd27590 _ZN2at6nativeL19_mps_linear_nographERKNS_6TensorES3_S3_RS1_ + 568
+	13  libtorch_cpu.dylib                  0x000000031dd26ab8 _ZN2at6native11_mps_linearERKNS_6TensorES3_RKNSt3__18optionalIS1_EE + 6904
+	14  libtorch_cpu.dylib                  0x000000031c625024 _ZN3c104impl28wrap_kernel_functor_unboxed_INS0_6detail24WrapFunctionIntoFunctor_INS_26CompileTimeFunctionPointerIFN2at6TensorENS_14DispatchKeySetERKS6_S9_RKNSt3__18optionalIS6_EEEXadL_ZN5torch8au	15  libtorch_cpu.dylib                  0x0000000319d64c5c _ZN2at4_ops6linear4callERKNS_6TensorES4_RKNSt3__18optionalIS2_EE + 340
+	16  libtorch_python.dylib               0x000000010fb33ef8 _ZN5torch8autogradL18THPVariable_linearEP7_objectS2_S2_ + 1452
+	17  python3.13                          0x000000010251e750 cfunction_call + 76
+	18  python3.13                          0x00000001022b74c0 _PyEval_EvalFrameDefault + 39636
+	19  python3.13                          0x000000010255e128 method_vectorcall.llvm.14227655720999699516 + 444
+	20  python3.13                          0x00000001022bae94 _PyEval_EvalFrameDefault + 54440
+	21  python3.13                          0x000000010255e128 method_vectorcall.llvm.14227655720999699516 + 444
+	22  python3.13                          0x00000001022bae94 _PyEval_EvalFrameDefault + 54440
+	23  python3.13                          0x000000010230ff4c _PyObject_Call_Prepend + 152
+	24  python3.13                          0x000000010230fa30 slot_tp_call + 216
+	25  python3.13                          0x00000001022c0270 _PyEval_EvalFrameDefault + 75908
+	26  python3.13                          0x000000010255e128 method_vectorcall.llvm.14227655720999699516 + 444
+	27  python3.13                          0x00000001022bae94 _PyEval_EvalFrameDefault + 54440
+	28  python3.13                          0x000000010255e128 method_vectorcall.llvm.14227655720999699516 + 444
+	29  python3.13                          0x00000001022bae94 _PyEval_EvalFrameDefault + 54440
+	30  python3.13                          0x000000010230ff4c _PyObject_Call_Prepend + 152
+	31  python3.13                          0x000000010230fa30 slot_tp_call + 216
+	32  python3.13                          0x00000001022b74c0 _PyEval_EvalFrameDefault + 39636
+	33  python3.13                          0x00000001023b4e84 PyEval_EvalCode + 132
+	34  python3.13                          0x00000001023c1c64 run_eval_code_obj + 132
+	35  python3.13                          0x00000001023c0da4 run_mod.llvm.17918253900635834704 + 148
+	36  python3.13                          0x000000010233594c pyrun_file + 164
+	37  python3.13                          0x0000000102333744 _PyRun_SimpleFileObject + 256
+	38  python3.13                          0x00000001023334bc _PyRun_AnyFileObject + 80
+	39  python3.13                          0x00000001023333b0 pymain_run_file_obj + 164
+	40  python3.13                          0x00000001023331f0 pymain_run_file + 76
+	41  python3.13                          0x0000000102477188 Py_RunMain + 972
+	42  python3.13                          0x000000010243021c pymain_main.llvm.15045981589627109223 + 468
+	43  python3.13                          0x000000010243003c main + 36
+	44  dyld                                0x00000001817c20e0 start + 2360
+)
+libc++abi: terminating due to uncaught exception of type NSException

@@ -1,0 +1,59 @@
+Python 3.13.14
+/Users/abdullahalmamun/dmc-lab-study/.venv/bin/python: No module named pip
+Package         Version
+--------------- -------
+cloudpickle     3.1.3
+contourpy       1.4.0
+cycler          0.12.1
+fonttools       4.69.1
+h5py            3.16.0
+joblib          1.6.0
+kiwisolver      1.5.1
+matplotlib      3.11.2
+narwhals        2.29.0
+numpy           2.5.5
+packaging       26.4
+pandas          3.1.1
+pillow          13.0.0
+pyparsing       3.3.3
+python-dateutil 4.0.0
+scikit-learn    1.9.1
+scipy           1.18.1
+threadpoolctl   3.8.0
+tzdata          2026.6
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import torch;print('torch',torch.__version__)
+    ^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'torch'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import skimage;print('skimage',skimage.__version__)
+    ^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'skimage'
+data:
+total 5832
+drwxr-xr-x   6 abdullahalmamun  staff      192 Nov 29 07:15 .
+drwxr-xr-x  11 abdullahalmamun  staff      352 Nov 29 07:44 ..
+-rw-r--r--   1 abdullahalmamun  staff      826 Nov 29 07:15 MANIFEST.json
+-rw-r--r--   1 abdullahalmamun  staff      474 Nov 29 07:12 SOURCES.md
+-rw-r--r--   1 abdullahalmamun  staff  2974737 Nov 29 07:12 SpectroFood_dataset.csv
+lrwxr-xr-x   1 abdullahalmamun  staff       50 Nov 29 07:12 cubes -> /Users/abdullahalmamun/localoy/DCM/zenodo_10302438
+
+data/cubes/:
+total 20027872
+drwxr-xr-x@  7 abdullahalmamun  staff         224 Nov 14 01:41 .
+drwxr-xr-x@ 65 abdullahalmamun  staff        2080 Nov 18 08:33 ..
+-rw-r--r--@  1 abdullahalmamun  staff  2197137520 Nov 14 05:05 Mushroom_1.mat
+-rw-r--r--@  1 abdullahalmamun  staff  2218250704 Nov 14 05:15 Mushroom_2.mat
+-rw-r--r--@  1 abdullahalmamun  staff  2306873200 Nov 14 05:22 Mushroom_3.mat
+-rw-r--r--@  1 abdullahalmamun  staff  2073934576 Nov 14 04:40 Mushroom_4.mat
+-rw-r--r--@  1 abdullahalmamun  staff  1458065104 Nov 14 04:22 Mushroom_5.mat
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s5   460Gi   428Gi   4.9Gi    99%    4.1M   51M    7%   /System/Volumes/Data
+data/cubes
+__pycache__/
+*.pyc
+.venv/
+2e0b914 Data sources for the Lab study
+Apple M3

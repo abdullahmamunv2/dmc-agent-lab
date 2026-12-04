@@ -1,0 +1,1417 @@
+RUN_PROGRESS 1/100 config
+RUN_PROGRESS 2/100 config
+RUN_PROGRESS 3/100 config
+RUN_PROGRESS 4/100 config
+RUN_PROGRESS 5/100 config
+RUN_PROGRESS 6/100 config
+RUN_PROGRESS 7/100 config
+RUN_PROGRESS 8/100 config
+RUN_PROGRESS 9/100 config
+RUN_PROGRESS 10/100 config
+RUN_PROGRESS 11/100 config
+RUN_PROGRESS 12/100 config
+RUN_PROGRESS 13/100 config
+RUN_PROGRESS 14/100 config
+RUN_PROGRESS 15/100 config
+RUN_PROGRESS 16/100 config
+RUN_PROGRESS 17/100 config
+RUN_PROGRESS 18/100 config
+RUN_PROGRESS 19/100 config
+RUN_PROGRESS 20/100 config
+RUN_METRIC inner_rmse=0.0361732 outer_rmse=0.0274587 step=0
+RUN_PROGRESS 21/100 config
+RUN_PROGRESS 22/100 config
+RUN_PROGRESS 23/100 config
+RUN_PROGRESS 24/100 config
+RUN_PROGRESS 25/100 config
+RUN_PROGRESS 26/100 config
+RUN_PROGRESS 27/100 config
+RUN_PROGRESS 28/100 config
+RUN_PROGRESS 29/100 config
+RUN_PROGRESS 30/100 config
+RUN_PROGRESS 31/100 config
+RUN_PROGRESS 32/100 config
+RUN_PROGRESS 33/100 config
+RUN_PROGRESS 34/100 config
+RUN_PROGRESS 35/100 config
+RUN_PROGRESS 36/100 config
+RUN_PROGRESS 37/100 config
+RUN_PROGRESS 38/100 config
+RUN_PROGRESS 39/100 config
+RUN_PROGRESS 40/100 config
+RUN_METRIC inner_rmse=0.0381625 outer_rmse=0.0325038 step=1
+RUN_PROGRESS 41/100 config
+RUN_PROGRESS 42/100 config
+RUN_PROGRESS 43/100 config
+RUN_PROGRESS 44/100 config
+RUN_PROGRESS 45/100 config
+RUN_PROGRESS 46/100 config
+RUN_PROGRESS 47/100 config
+RUN_PROGRESS 48/100 config
+RUN_PROGRESS 49/100 config
+RUN_PROGRESS 50/100 config
+RUN_PROGRESS 51/100 config
+RUN_PROGRESS 52/100 config
+RUN_PROGRESS 53/100 config
+RUN_PROGRESS 54/100 config
+RUN_PROGRESS 55/100 config
+RUN_PROGRESS 56/100 config
+RUN_PROGRESS 57/100 config
+RUN_PROGRESS 58/100 config
+RUN_PROGRESS 59/100 config
+RUN_PROGRESS 60/100 config
+RUN_METRIC inner_rmse=0.0374179 outer_rmse=0.0384172 step=2
+RUN_PROGRESS 61/100 config
+RUN_PROGRESS 62/100 config
+RUN_PROGRESS 63/100 config
+RUN_PROGRESS 64/100 config
+RUN_PROGRESS 65/100 config
+RUN_PROGRESS 66/100 config
+RUN_PROGRESS 67/100 config
+RUN_PROGRESS 68/100 config
+RUN_PROGRESS 69/100 config
+RUN_PROGRESS 70/100 config
+RUN_PROGRESS 71/100 config
+RUN_PROGRESS 72/100 config
+RUN_PROGRESS 73/100 config
+RUN_PROGRESS 74/100 config
+RUN_PROGRESS 75/100 config
+RUN_PROGRESS 76/100 config
+RUN_PROGRESS 77/100 config
+RUN_PROGRESS 78/100 config
+RUN_PROGRESS 79/100 config
+RUN_PROGRESS 80/100 config
+RUN_METRIC inner_rmse=0.0355005 outer_rmse=0.0325768 step=3
+RUN_PROGRESS 81/100 config
+RUN_PROGRESS 82/100 config
+RUN_PROGRESS 83/100 config
+RUN_PROGRESS 84/100 config
+RUN_PROGRESS 85/100 config
+RUN_PROGRESS 86/100 config
+RUN_PROGRESS 87/100 config
+RUN_PROGRESS 88/100 config
+RUN_PROGRESS 89/100 config
+RUN_PROGRESS 90/100 config
+RUN_PROGRESS 91/100 config
+RUN_PROGRESS 92/100 config
+RUN_PROGRESS 93/100 config
+RUN_PROGRESS 94/100 config
+RUN_PROGRESS 95/100 config
+RUN_PROGRESS 96/100 config
+RUN_PROGRESS 97/100 config
+RUN_PROGRESS 98/100 config
+RUN_PROGRESS 99/100 config
+RUN_PROGRESS 100/100 config
+RUN_METRIC inner_rmse=0.0279788 outer_rmse=0.0508574 step=4
+trace_C8-day-plus-residual_within_s1_maxdiff = 0
+RUN_PROGRESS 1/8 refit
+RUN_PROGRESS 1/100 config
+RUN_PROGRESS 2/100 config
+RUN_PROGRESS 3/100 config
+RUN_PROGRESS 4/100 config
+RUN_PROGRESS 5/100 config
+RUN_PROGRESS 6/100 config
+RUN_PROGRESS 7/100 config
+RUN_PROGRESS 8/100 config
+RUN_PROGRESS 9/100 config
+RUN_PROGRESS 10/100 config
+RUN_PROGRESS 11/100 config
+RUN_PROGRESS 12/100 config
+RUN_PROGRESS 13/100 config
+RUN_PROGRESS 14/100 config
+RUN_PROGRESS 15/100 config
+RUN_PROGRESS 16/100 config
+RUN_PROGRESS 17/100 config
+RUN_PROGRESS 18/100 config
+RUN_PROGRESS 19/100 config
+RUN_PROGRESS 20/100 config
+RUN_METRIC inner_rmse=0.0339278 outer_rmse=0.034837 step=0
+RUN_PROGRESS 21/100 config
+RUN_PROGRESS 22/100 config
+RUN_PROGRESS 23/100 config
+RUN_PROGRESS 24/100 config
+RUN_PROGRESS 25/100 config
+RUN_PROGRESS 26/100 config
+RUN_PROGRESS 27/100 config
+RUN_PROGRESS 28/100 config
+RUN_PROGRESS 29/100 config
+RUN_PROGRESS 30/100 config
+RUN_PROGRESS 31/100 config
+RUN_PROGRESS 32/100 config
+RUN_PROGRESS 33/100 config
+RUN_PROGRESS 34/100 config
+RUN_PROGRESS 35/100 config
+RUN_PROGRESS 36/100 config
+RUN_PROGRESS 37/100 config
+RUN_PROGRESS 38/100 config
+RUN_PROGRESS 39/100 config
+RUN_PROGRESS 40/100 config
+RUN_METRIC inner_rmse=0.0361017 outer_rmse=0.0300739 step=1
+RUN_PROGRESS 41/100 config
+RUN_PROGRESS 42/100 config
+RUN_PROGRESS 43/100 config
+RUN_PROGRESS 44/100 config
+RUN_PROGRESS 45/100 config
+RUN_PROGRESS 46/100 config
+RUN_PROGRESS 47/100 config
+RUN_PROGRESS 48/100 config
+RUN_PROGRESS 49/100 config
+RUN_PROGRESS 50/100 config
+RUN_PROGRESS 51/100 config
+RUN_PROGRESS 52/100 config
+RUN_PROGRESS 53/100 config
+RUN_PROGRESS 54/100 config
+RUN_PROGRESS 55/100 config
+RUN_PROGRESS 56/100 config
+RUN_PROGRESS 57/100 config
+RUN_PROGRESS 58/100 config
+RUN_PROGRESS 59/100 config
+RUN_PROGRESS 60/100 config
+RUN_METRIC inner_rmse=0.0397927 outer_rmse=0.0243248 step=2
+RUN_PROGRESS 61/100 config
+RUN_PROGRESS 62/100 config
+RUN_PROGRESS 63/100 config
+RUN_PROGRESS 64/100 config
+RUN_PROGRESS 65/100 config
+RUN_PROGRESS 66/100 config
+RUN_PROGRESS 67/100 config
+RUN_PROGRESS 68/100 config
+RUN_PROGRESS 69/100 config
+RUN_PROGRESS 70/100 config
+RUN_PROGRESS 71/100 config
+RUN_PROGRESS 72/100 config
+RUN_PROGRESS 73/100 config
+RUN_PROGRESS 74/100 config
+RUN_PROGRESS 75/100 config
+RUN_PROGRESS 76/100 config
+RUN_PROGRESS 77/100 config
+RUN_PROGRESS 78/100 config
+RUN_PROGRESS 79/100 config
+RUN_PROGRESS 80/100 config
+RUN_METRIC inner_rmse=0.0370517 outer_rmse=0.0315143 step=3
+RUN_PROGRESS 81/100 config
+RUN_PROGRESS 82/100 config
+RUN_PROGRESS 83/100 config
+RUN_PROGRESS 84/100 config
+RUN_PROGRESS 85/100 config
+RUN_PROGRESS 86/100 config
+RUN_PROGRESS 87/100 config
+RUN_PROGRESS 88/100 config
+RUN_PROGRESS 89/100 config
+RUN_PROGRESS 90/100 config
+RUN_PROGRESS 91/100 config
+RUN_PROGRESS 92/100 config
+RUN_PROGRESS 93/100 config
+RUN_PROGRESS 94/100 config
+RUN_PROGRESS 95/100 config
+RUN_PROGRESS 96/100 config
+RUN_PROGRESS 97/100 config
+RUN_PROGRESS 98/100 config
+RUN_PROGRESS 99/100 config
+RUN_PROGRESS 100/100 config
+RUN_METRIC inner_rmse=0.0308097 outer_rmse=0.0520308 step=4
+trace_C8-day-plus-residual_within_s2_maxdiff = 0
+RUN_PROGRESS 2/8 refit
+RUN_PROGRESS 1/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 2/100 config
+RUN_PROGRESS 3/100 config
+RUN_PROGRESS 4/100 config
+RUN_PROGRESS 5/100 config
+RUN_PROGRESS 6/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 7/100 config
+RUN_PROGRESS 8/100 config
+RUN_PROGRESS 9/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 10/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 11/100 config
+RUN_PROGRESS 12/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 13/100 config
+RUN_PROGRESS 14/100 config
+RUN_PROGRESS 15/100 config
+RUN_PROGRESS 16/100 config
+RUN_PROGRESS 17/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 18/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 19/100 config
+RUN_PROGRESS 20/100 config
+RUN_METRIC inner_rmse=0.089504 outer_rmse=0.114174 step=0
+RUN_PROGRESS 21/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 22/100 config
+RUN_PROGRESS 23/100 config
+RUN_PROGRESS 24/100 config
+RUN_PROGRESS 25/100 config
+RUN_PROGRESS 26/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 27/100 config
+RUN_PROGRESS 28/100 config
+RUN_PROGRESS 29/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 30/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 31/100 config
+RUN_PROGRESS 32/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 33/100 config
+RUN_PROGRESS 34/100 config
+RUN_PROGRESS 35/100 config
+RUN_PROGRESS 36/100 config
+RUN_PROGRESS 37/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 38/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 39/100 config
+RUN_PROGRESS 40/100 config
+RUN_METRIC inner_rmse=0.095216 outer_rmse=0.0596807 step=1
+RUN_PROGRESS 41/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 42/100 config
+RUN_PROGRESS 43/100 config
+RUN_PROGRESS 44/100 config
+RUN_PROGRESS 45/100 config
+RUN_PROGRESS 46/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 47/100 config
+RUN_PROGRESS 48/100 config
+RUN_PROGRESS 49/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 50/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 51/100 config
+RUN_PROGRESS 52/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 53/100 config
+RUN_PROGRESS 54/100 config
+RUN_PROGRESS 55/100 config
+RUN_PROGRESS 56/100 config
+RUN_PROGRESS 57/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 58/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 59/100 config
+RUN_PROGRESS 60/100 config
+RUN_METRIC inner_rmse=0.0992238 outer_rmse=0.103865 step=2
+RUN_PROGRESS 61/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 62/100 config
+RUN_PROGRESS 63/100 config
+RUN_PROGRESS 64/100 config
+RUN_PROGRESS 65/100 config
+RUN_PROGRESS 66/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 67/100 config
+RUN_PROGRESS 68/100 config
+RUN_PROGRESS 69/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 70/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 71/100 config
+RUN_PROGRESS 72/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 73/100 config
+RUN_PROGRESS 74/100 config
+RUN_PROGRESS 75/100 config
+RUN_PROGRESS 76/100 config
+RUN_PROGRESS 77/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 78/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 79/100 config
+RUN_PROGRESS 80/100 config
+RUN_METRIC inner_rmse=0.070871 outer_rmse=0.113158 step=3
+RUN_PROGRESS 81/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 82/100 config
+RUN_PROGRESS 83/100 config
+RUN_PROGRESS 84/100 config
+RUN_PROGRESS 85/100 config
+RUN_PROGRESS 86/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 87/100 config
+RUN_PROGRESS 88/100 config
+RUN_PROGRESS 89/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 90/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 91/100 config
+RUN_PROGRESS 92/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 93/100 config
+RUN_PROGRESS 94/100 config
+RUN_PROGRESS 95/100 config
+RUN_PROGRESS 96/100 config
+RUN_PROGRESS 97/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 98/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 99/100 config
+RUN_PROGRESS 100/100 config
+RUN_METRIC inner_rmse=0.105963 outer_rmse=0.0454783 step=4
+trace_B1-day-classifier_within_s1_maxdiff = 0
+RUN_PROGRESS 3/8 refit
+RUN_PROGRESS 1/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 2/100 config
+RUN_PROGRESS 3/100 config
+RUN_PROGRESS 4/100 config
+RUN_PROGRESS 5/100 config
+RUN_PROGRESS 6/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 7/100 config
+RUN_PROGRESS 8/100 config
+RUN_PROGRESS 9/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 10/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 11/100 config
+RUN_PROGRESS 12/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 13/100 config
+RUN_PROGRESS 14/100 config
+RUN_PROGRESS 15/100 config
+RUN_PROGRESS 16/100 config
+RUN_PROGRESS 17/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 18/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 19/100 config
+RUN_PROGRESS 20/100 config
+RUN_METRIC inner_rmse=0.0942895 outer_rmse=0.136488 step=0
+RUN_PROGRESS 21/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 22/100 config
+RUN_PROGRESS 23/100 config
+RUN_PROGRESS 24/100 config
+RUN_PROGRESS 25/100 config
+RUN_PROGRESS 26/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 27/100 config
+RUN_PROGRESS 28/100 config
+RUN_PROGRESS 29/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 30/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 31/100 config
+RUN_PROGRESS 32/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 33/100 config
+RUN_PROGRESS 34/100 config
+RUN_PROGRESS 35/100 config
+RUN_PROGRESS 36/100 config
+RUN_PROGRESS 37/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 38/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 39/100 config
+RUN_PROGRESS 40/100 config
+RUN_METRIC inner_rmse=0.109579 outer_rmse=0.0801924 step=1
+RUN_PROGRESS 41/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 42/100 config
+RUN_PROGRESS 43/100 config
+RUN_PROGRESS 44/100 config
+RUN_PROGRESS 45/100 config
+RUN_PROGRESS 46/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 47/100 config
+RUN_PROGRESS 48/100 config
+RUN_PROGRESS 49/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 50/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 51/100 config
+RUN_PROGRESS 52/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 53/100 config
+RUN_PROGRESS 54/100 config
+RUN_PROGRESS 55/100 config
+RUN_PROGRESS 56/100 config
+RUN_PROGRESS 57/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 58/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 59/100 config
+RUN_PROGRESS 60/100 config
+RUN_METRIC inner_rmse=0.110752 outer_rmse=0.069881 step=2
+RUN_PROGRESS 61/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 62/100 config
+RUN_PROGRESS 63/100 config
+RUN_PROGRESS 64/100 config
+RUN_PROGRESS 65/100 config
+RUN_PROGRESS 66/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 67/100 config
+RUN_PROGRESS 68/100 config
+RUN_PROGRESS 69/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 70/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 71/100 config
+RUN_PROGRESS 72/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 73/100 config
+RUN_PROGRESS 74/100 config
+RUN_PROGRESS 75/100 config
+RUN_PROGRESS 76/100 config
+RUN_PROGRESS 77/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 78/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 79/100 config
+RUN_PROGRESS 80/100 config
+RUN_METRIC inner_rmse=0.0967612 outer_rmse=0.122768 step=3
+RUN_PROGRESS 81/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 82/100 config
+RUN_PROGRESS 83/100 config
+RUN_PROGRESS 84/100 config
+RUN_PROGRESS 85/100 config
+RUN_PROGRESS 86/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 87/100 config
+RUN_PROGRESS 88/100 config
+RUN_PROGRESS 89/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 90/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 91/100 config
+RUN_PROGRESS 92/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 93/100 config
+RUN_PROGRESS 94/100 config
+RUN_PROGRESS 95/100 config
+RUN_PROGRESS 96/100 config
+RUN_PROGRESS 97/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 98/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 99/100 config
+RUN_PROGRESS 100/100 config
+RUN_METRIC inner_rmse=0.122532 outer_rmse=0.0820895 step=4
+trace_B1-day-classifier_within_s2_maxdiff = 0
+RUN_PROGRESS 4/8 refit
+RUN_PROGRESS 1/100 config
+RUN_PROGRESS 2/100 config
+RUN_PROGRESS 3/100 config
+RUN_PROGRESS 4/100 config
+RUN_PROGRESS 5/100 config
+RUN_PROGRESS 6/100 config
+RUN_PROGRESS 7/100 config
+RUN_PROGRESS 8/100 config
+RUN_PROGRESS 9/100 config
+RUN_PROGRESS 10/100 config
+RUN_PROGRESS 11/100 config
+RUN_PROGRESS 12/100 config
+RUN_PROGRESS 13/100 config
+RUN_PROGRESS 14/100 config
+RUN_PROGRESS 15/100 config
+RUN_PROGRESS 16/100 config
+RUN_PROGRESS 17/100 config
+RUN_PROGRESS 18/100 config
+RUN_PROGRESS 19/100 config
+RUN_PROGRESS 20/100 config
+RUN_METRIC inner_rmse=0.120595 outer_rmse=0.112777 step=0
+RUN_PROGRESS 21/100 config
+RUN_PROGRESS 22/100 config
+RUN_PROGRESS 23/100 config
+RUN_PROGRESS 24/100 config
+RUN_PROGRESS 25/100 config
+RUN_PROGRESS 26/100 config
+RUN_PROGRESS 27/100 config
+RUN_PROGRESS 28/100 config
+RUN_PROGRESS 29/100 config
+RUN_PROGRESS 30/100 config
+RUN_PROGRESS 31/100 config
+RUN_PROGRESS 32/100 config
+RUN_PROGRESS 33/100 config
+RUN_PROGRESS 34/100 config
+RUN_PROGRESS 35/100 config
+RUN_PROGRESS 36/100 config
+RUN_PROGRESS 37/100 config
+RUN_PROGRESS 38/100 config
+RUN_PROGRESS 39/100 config
+RUN_PROGRESS 40/100 config
+RUN_METRIC inner_rmse=0.116133 outer_rmse=0.104256 step=1
+RUN_PROGRESS 41/100 config
+RUN_PROGRESS 42/100 config
+RUN_PROGRESS 43/100 config
+RUN_PROGRESS 44/100 config
+RUN_PROGRESS 45/100 config
+RUN_PROGRESS 46/100 config
+RUN_PROGRESS 47/100 config
+RUN_PROGRESS 48/100 config
+RUN_PROGRESS 49/100 config
+RUN_PROGRESS 50/100 config
+RUN_PROGRESS 51/100 config
+RUN_PROGRESS 52/100 config
+RUN_PROGRESS 53/100 config
+RUN_PROGRESS 54/100 config
+RUN_PROGRESS 55/100 config
+RUN_PROGRESS 56/100 config
+RUN_PROGRESS 57/100 config
+RUN_PROGRESS 58/100 config
+RUN_PROGRESS 59/100 config
+RUN_PROGRESS 60/100 config
+RUN_METRIC inner_rmse=0.129618 outer_rmse=0.11771 step=2
+RUN_PROGRESS 61/100 config
+RUN_PROGRESS 62/100 config
+RUN_PROGRESS 63/100 config
+RUN_PROGRESS 64/100 config
+RUN_PROGRESS 65/100 config
+RUN_PROGRESS 66/100 config
+RUN_PROGRESS 67/100 config
+RUN_PROGRESS 68/100 config
+RUN_PROGRESS 69/100 config
+RUN_PROGRESS 70/100 config
+RUN_PROGRESS 71/100 config
+RUN_PROGRESS 72/100 config
+RUN_PROGRESS 73/100 config
+RUN_PROGRESS 74/100 config
+RUN_PROGRESS 75/100 config
+RUN_PROGRESS 76/100 config
+RUN_PROGRESS 77/100 config
+RUN_PROGRESS 78/100 config
+RUN_PROGRESS 79/100 config
+RUN_PROGRESS 80/100 config
+RUN_METRIC inner_rmse=0.117445 outer_rmse=0.110744 step=3
+RUN_PROGRESS 81/100 config
+RUN_PROGRESS 82/100 config
+RUN_PROGRESS 83/100 config
+RUN_PROGRESS 84/100 config
+RUN_PROGRESS 85/100 config
+RUN_PROGRESS 86/100 config
+RUN_PROGRESS 87/100 config
+RUN_PROGRESS 88/100 config
+RUN_PROGRESS 89/100 config
+RUN_PROGRESS 90/100 config
+RUN_PROGRESS 91/100 config
+RUN_PROGRESS 92/100 config
+RUN_PROGRESS 93/100 config
+RUN_PROGRESS 94/100 config
+RUN_PROGRESS 95/100 config
+RUN_PROGRESS 96/100 config
+RUN_PROGRESS 97/100 config
+RUN_PROGRESS 98/100 config
+RUN_PROGRESS 99/100 config
+RUN_PROGRESS 100/100 config
+RUN_METRIC inner_rmse=0.114754 outer_rmse=0.107664 step=4
+trace_C1-plsr-prep_within_s2_maxdiff = 0
+RUN_PROGRESS 5/8 refit
+RUN_PROGRESS 1/100 config
+RUN_PROGRESS 2/100 config
+RUN_PROGRESS 3/100 config
+RUN_PROGRESS 4/100 config
+RUN_PROGRESS 5/100 config
+RUN_PROGRESS 6/100 config
+RUN_PROGRESS 7/100 config
+RUN_PROGRESS 8/100 config
+RUN_PROGRESS 9/100 config
+RUN_PROGRESS 10/100 config
+RUN_PROGRESS 11/100 config
+RUN_PROGRESS 12/100 config
+RUN_PROGRESS 13/100 config
+RUN_PROGRESS 14/100 config
+RUN_PROGRESS 15/100 config
+RUN_PROGRESS 16/100 config
+RUN_PROGRESS 17/100 config
+RUN_PROGRESS 18/100 config
+RUN_PROGRESS 19/100 config
+RUN_PROGRESS 20/100 config
+RUN_METRIC inner_rmse=0.139189 outer_rmse=0.130334 step=0
+RUN_PROGRESS 21/100 config
+RUN_PROGRESS 22/100 config
+RUN_PROGRESS 23/100 config
+RUN_PROGRESS 24/100 config
+RUN_PROGRESS 25/100 config
+RUN_PROGRESS 26/100 config
+RUN_PROGRESS 27/100 config
+RUN_PROGRESS 28/100 config
+RUN_PROGRESS 29/100 config
+RUN_PROGRESS 30/100 config
+RUN_PROGRESS 31/100 config
+RUN_PROGRESS 32/100 config
+RUN_PROGRESS 33/100 config
+RUN_PROGRESS 34/100 config
+RUN_PROGRESS 35/100 config
+RUN_PROGRESS 36/100 config
+RUN_PROGRESS 37/100 config
+RUN_PROGRESS 38/100 config
+RUN_PROGRESS 39/100 config
+RUN_PROGRESS 40/100 config
+RUN_METRIC inner_rmse=0.121873 outer_rmse=0.166641 step=1
+RUN_PROGRESS 41/100 config
+RUN_PROGRESS 42/100 config
+RUN_PROGRESS 43/100 config
+RUN_PROGRESS 44/100 config
+RUN_PROGRESS 45/100 config
+RUN_PROGRESS 46/100 config
+RUN_PROGRESS 47/100 config
+RUN_PROGRESS 48/100 config
+RUN_PROGRESS 49/100 config
+RUN_PROGRESS 50/100 config
+RUN_PROGRESS 51/100 config
+RUN_PROGRESS 52/100 config
+RUN_PROGRESS 53/100 config
+RUN_PROGRESS 54/100 config
+RUN_PROGRESS 55/100 config
+RUN_PROGRESS 56/100 config
+RUN_PROGRESS 57/100 config
+RUN_PROGRESS 58/100 config
+RUN_PROGRESS 59/100 config
+RUN_PROGRESS 60/100 config
+RUN_METRIC inner_rmse=0.134792 outer_rmse=0.12401 step=2
+RUN_PROGRESS 61/100 config
+RUN_PROGRESS 62/100 config
+RUN_PROGRESS 63/100 config
+RUN_PROGRESS 64/100 config
+RUN_PROGRESS 65/100 config
+RUN_PROGRESS 66/100 config
+RUN_PROGRESS 67/100 config
+RUN_PROGRESS 68/100 config
+RUN_PROGRESS 69/100 config
+RUN_PROGRESS 70/100 config
+RUN_PROGRESS 71/100 config
+RUN_PROGRESS 72/100 config
+RUN_PROGRESS 73/100 config
+RUN_PROGRESS 74/100 config
+RUN_PROGRESS 75/100 config
+RUN_PROGRESS 76/100 config
+RUN_PROGRESS 77/100 config
+RUN_PROGRESS 78/100 config
+RUN_PROGRESS 79/100 config
+RUN_PROGRESS 80/100 config
+RUN_METRIC inner_rmse=0.132707 outer_rmse=0.125797 step=3
+RUN_PROGRESS 81/100 config
+RUN_PROGRESS 82/100 config
+RUN_PROGRESS 83/100 config
+RUN_PROGRESS 84/100 config
+RUN_PROGRESS 85/100 config
+RUN_PROGRESS 86/100 config
+RUN_PROGRESS 87/100 config
+RUN_PROGRESS 88/100 config
+RUN_PROGRESS 89/100 config
+RUN_PROGRESS 90/100 config
+RUN_PROGRESS 91/100 config
+RUN_PROGRESS 92/100 config
+RUN_PROGRESS 93/100 config
+RUN_PROGRESS 94/100 config
+RUN_PROGRESS 95/100 config
+RUN_PROGRESS 96/100 config
+RUN_PROGRESS 97/100 config
+RUN_PROGRESS 98/100 config
+RUN_PROGRESS 99/100 config
+RUN_PROGRESS 100/100 config
+RUN_METRIC inner_rmse=0.132319 outer_rmse=0.129128 step=4
+trace_C7-plsr-F3_within_s1_maxdiff = 0
+RUN_PROGRESS 6/8 refit
+RUN_PROGRESS 1/100 config
+RUN_PROGRESS 2/100 config
+RUN_PROGRESS 3/100 config
+RUN_PROGRESS 4/100 config
+RUN_PROGRESS 5/100 config
+RUN_PROGRESS 6/100 config
+RUN_PROGRESS 7/100 config
+RUN_PROGRESS 8/100 config
+RUN_PROGRESS 9/100 config
+RUN_PROGRESS 10/100 config
+RUN_PROGRESS 11/100 config
+RUN_PROGRESS 12/100 config
+RUN_PROGRESS 13/100 config
+RUN_PROGRESS 14/100 config
+RUN_PROGRESS 15/100 config
+RUN_PROGRESS 16/100 config
+RUN_PROGRESS 17/100 config
+RUN_PROGRESS 18/100 config
+RUN_PROGRESS 19/100 config
+RUN_PROGRESS 20/100 config
+RUN_METRIC inner_rmse=0.319279 outer_rmse=0.504098 step=0
+RUN_PROGRESS 21/100 config
+RUN_PROGRESS 22/100 config
+RUN_PROGRESS 23/100 config
+RUN_PROGRESS 24/100 config
+RUN_PROGRESS 25/100 config
+RUN_PROGRESS 26/100 config
+RUN_PROGRESS 27/100 config
+RUN_PROGRESS 28/100 config
+RUN_PROGRESS 29/100 config
+RUN_PROGRESS 30/100 config
+RUN_PROGRESS 31/100 config
+RUN_PROGRESS 32/100 config
+RUN_PROGRESS 33/100 config
+RUN_PROGRESS 34/100 config
+RUN_PROGRESS 35/100 config
+RUN_PROGRESS 36/100 config
+RUN_PROGRESS 37/100 config
+RUN_PROGRESS 38/100 config
+RUN_PROGRESS 39/100 config
+RUN_PROGRESS 40/100 config
+RUN_METRIC inner_rmse=0.32152 outer_rmse=0.25516 step=1
+RUN_PROGRESS 41/100 config
+RUN_PROGRESS 42/100 config
+RUN_PROGRESS 43/100 config
+RUN_PROGRESS 44/100 config
+RUN_PROGRESS 45/100 config
+RUN_PROGRESS 46/100 config
+RUN_PROGRESS 47/100 config
+RUN_PROGRESS 48/100 config
+RUN_PROGRESS 49/100 config
+RUN_PROGRESS 50/100 config
+RUN_PROGRESS 51/100 config
+RUN_PROGRESS 52/100 config
+RUN_PROGRESS 53/100 config
+RUN_PROGRESS 54/100 config
+RUN_PROGRESS 55/100 config
+RUN_PROGRESS 56/100 config
+RUN_PROGRESS 57/100 config
+RUN_PROGRESS 58/100 config
+RUN_PROGRESS 59/100 config
+RUN_PROGRESS 60/100 config
+RUN_METRIC inner_rmse=0.362148 outer_rmse=0.187071 step=2
+RUN_PROGRESS 61/100 config
+RUN_PROGRESS 62/100 config
+RUN_PROGRESS 63/100 config
+RUN_PROGRESS 64/100 config
+RUN_PROGRESS 65/100 config
+RUN_PROGRESS 66/100 config
+RUN_PROGRESS 67/100 config
+RUN_PROGRESS 68/100 config
+RUN_PROGRESS 69/100 config
+RUN_PROGRESS 70/100 config
+RUN_PROGRESS 71/100 config
+RUN_PROGRESS 72/100 config
+RUN_PROGRESS 73/100 config
+RUN_PROGRESS 74/100 config
+RUN_PROGRESS 75/100 config
+RUN_PROGRESS 76/100 config
+RUN_PROGRESS 77/100 config
+RUN_PROGRESS 78/100 config
+RUN_PROGRESS 79/100 config
+RUN_PROGRESS 80/100 config
+RUN_METRIC inner_rmse=0.394214 outer_rmse=0.272718 step=3
+RUN_PROGRESS 81/100 config
+RUN_PROGRESS 82/100 config
+RUN_PROGRESS 83/100 config
+RUN_PROGRESS 84/100 config
+RUN_PROGRESS 85/100 config
+RUN_PROGRESS 86/100 config
+RUN_PROGRESS 87/100 config
+RUN_PROGRESS 88/100 config
+RUN_PROGRESS 89/100 config
+RUN_PROGRESS 90/100 config
+RUN_PROGRESS 91/100 config
+RUN_PROGRESS 92/100 config
+RUN_PROGRESS 93/100 config
+RUN_PROGRESS 94/100 config
+RUN_PROGRESS 95/100 config
+RUN_PROGRESS 96/100 config
+RUN_PROGRESS 97/100 config
+RUN_PROGRESS 98/100 config
+RUN_PROGRESS 99/100 config
+RUN_PROGRESS 100/100 config
+RUN_METRIC inner_rmse=0.103606 outer_rmse=0.564421 step=4
+trace_C4c-cars-plsr_lodo_s1_maxdiff = 0
+RUN_PROGRESS 7/8 refit
+RUN_PROGRESS 1/100 config
+RUN_PROGRESS 2/100 config
+RUN_PROGRESS 3/100 config
+RUN_PROGRESS 4/100 config
+RUN_PROGRESS 5/100 config
+RUN_PROGRESS 6/100 config
+RUN_PROGRESS 7/100 config
+RUN_PROGRESS 8/100 config
+RUN_PROGRESS 9/100 config
+RUN_PROGRESS 10/100 config
+RUN_PROGRESS 11/100 config
+RUN_PROGRESS 12/100 config
+RUN_PROGRESS 13/100 config
+RUN_PROGRESS 14/100 config
+RUN_PROGRESS 15/100 config
+RUN_PROGRESS 16/100 config
+RUN_PROGRESS 17/100 config
+RUN_PROGRESS 18/100 config
+RUN_PROGRESS 19/100 config
+RUN_PROGRESS 20/100 config
+RUN_METRIC inner_rmse=0.325732 outer_rmse=0.219119 step=0
+RUN_PROGRESS 21/100 config
+RUN_PROGRESS 22/100 config
+RUN_PROGRESS 23/100 config
+RUN_PROGRESS 24/100 config
+RUN_PROGRESS 25/100 config
+RUN_PROGRESS 26/100 config
+RUN_PROGRESS 27/100 config
+RUN_PROGRESS 28/100 config
+RUN_PROGRESS 29/100 config
+RUN_PROGRESS 30/100 config
+RUN_PROGRESS 31/100 config
+RUN_PROGRESS 32/100 config
+RUN_PROGRESS 33/100 config
+RUN_PROGRESS 34/100 config
+RUN_PROGRESS 35/100 config
+RUN_PROGRESS 36/100 config
+RUN_PROGRESS 37/100 config
+RUN_PROGRESS 38/100 config
+RUN_PROGRESS 39/100 config
+RUN_PROGRESS 40/100 config
+RUN_METRIC inner_rmse=0.321687 outer_rmse=0.365058 step=1
+RUN_PROGRESS 41/100 config
+RUN_PROGRESS 42/100 config
+RUN_PROGRESS 43/100 config
+RUN_PROGRESS 44/100 config
+RUN_PROGRESS 45/100 config
+RUN_PROGRESS 46/100 config
+RUN_PROGRESS 47/100 config
+RUN_PROGRESS 48/100 config
+RUN_PROGRESS 49/100 config
+RUN_PROGRESS 50/100 config
+RUN_PROGRESS 51/100 config
+RUN_PROGRESS 52/100 config
+RUN_PROGRESS 53/100 config
+RUN_PROGRESS 54/100 config
+RUN_PROGRESS 55/100 config
+RUN_PROGRESS 56/100 config
+RUN_PROGRESS 57/100 config
+RUN_PROGRESS 58/100 config
+RUN_PROGRESS 59/100 config
+RUN_PROGRESS 60/100 config
+RUN_METRIC inner_rmse=0.350838 outer_rmse=0.161831 step=2
+RUN_PROGRESS 61/100 config
+RUN_PROGRESS 62/100 config
+RUN_PROGRESS 63/100 config
+RUN_PROGRESS 64/100 config
+RUN_PROGRESS 65/100 config
+RUN_PROGRESS 66/100 config
+RUN_PROGRESS 67/100 config
+RUN_PROGRESS 68/100 config
+RUN_PROGRESS 69/100 config
+RUN_PROGRESS 70/100 config
+RUN_PROGRESS 71/100 config
+RUN_PROGRESS 72/100 config
+RUN_PROGRESS 73/100 config
+RUN_PROGRESS 74/100 config
+RUN_PROGRESS 75/100 config
+RUN_PROGRESS 76/100 config
+RUN_PROGRESS 77/100 config
+RUN_PROGRESS 78/100 config
+RUN_PROGRESS 79/100 config
+RUN_PROGRESS 80/100 config
+RUN_METRIC inner_rmse=0.396363 outer_rmse=0.274522 step=3
+RUN_PROGRESS 81/100 config
+RUN_PROGRESS 82/100 config
+RUN_PROGRESS 83/100 config
+RUN_PROGRESS 84/100 config
+RUN_PROGRESS 85/100 config
+RUN_PROGRESS 86/100 config
+RUN_PROGRESS 87/100 config
+RUN_PROGRESS 88/100 config
+RUN_PROGRESS 89/100 config
+RUN_PROGRESS 90/100 config
+RUN_PROGRESS 91/100 config
+RUN_PROGRESS 92/100 config
+RUN_PROGRESS 93/100 config
+RUN_PROGRESS 94/100 config
+RUN_PROGRESS 95/100 config
+RUN_PROGRESS 96/100 config
+RUN_PROGRESS 97/100 config
+RUN_PROGRESS 98/100 config
+RUN_PROGRESS 99/100 config
+RUN_PROGRESS 100/100 config
+RUN_METRIC inner_rmse=0.105819 outer_rmse=0.575581 step=4
+trace_C4c-cars-plsr_lodo_s2_maxdiff = 0
+RUN_PROGRESS 8/8 refit
+seconds = 81.4906

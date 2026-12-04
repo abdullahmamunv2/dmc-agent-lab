@@ -1,0 +1,17 @@
+{
+  "id": "r20261129-152111-c6f9",
+  "name": "status probe",
+  "group": "scratch",
+  "agent": "Research Engineer",
+  "command": "date; uptime; for f in _clean_rerun/outputs/logs/C7-svr-F3__within*.log; do echo $(basename $f) $(grep RUN_PROGRESS $f | tail -1); done; ls _clean_rerun/outputs/fits | wc -l; ls _clean_rerun/outputs outputs",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T15:21:11.352953-06:00",
+  "ended": "2026-11-29T15:21:11.651648-06:00",
+  "wall_s": 0.298,
+  "code": "git:2e0b91453b91+untracked:f533b51305f78bd7",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "note": "the run wrote no metrics.json, so it measured nothing the ledger can show",
+  "threads": 8,
+  "device": "mps"
+}

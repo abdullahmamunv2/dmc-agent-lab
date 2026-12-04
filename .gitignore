@@ -2,3 +2,7 @@ data/cubes
 __pycache__/
 *.pyc
 .venv/
+_clean_rerun/
+.DS_Store
+literature/library/pdf/
+literature/library/text/

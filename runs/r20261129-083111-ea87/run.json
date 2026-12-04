@@ -1,0 +1,17 @@
+{
+  "id": "r20261129-083111-ea87",
+  "name": "status probe",
+  "group": "scratch",
+  "agent": "Research Engineer",
+  "command": "date; for d in runs/r20261129-08*; do .venv/bin/python -I -c \"import json,sys;r=json.load(open(sys.argv[1]));print(r['id'],r.get('status'),r.get('exit'),r['name'][:50])\" $d/run.json; done | grep -v scratch; echo; ls outputs/fits | wc -l; ls outputs/ ; ps -o etime,command -ax | grep -E 'fit.py|analysis|run_all|clean_rerun|check.py' | grep -v grep | cut -c1-150; tail -5 _clean_rerun/outputs/logs/*.log 2\u003e/dev/null | tail -20",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T08:31:11.813802-06:00",
+  "ended": "2026-11-29T08:31:13.765229-06:00",
+  "wall_s": 1.951,
+  "code": "git:2e0b91453b91+untracked:5413fa27b57fe355",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "note": "the run wrote no metrics.json, so it measured nothing the ledger can show",
+  "threads": 1,
+  "device": "mps"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "r20261129-082244-83db",
+  "name": "within batch: C5, C6, C8, C1-F1, C7-svr-F1s, C7-svr-F3",
+  "group": "within-all",
+  "agent": "Research Engineer",
+  "command": "bash src/batch_within.sh",
+  "params": {
+    "conditions": [
+      "C5-hgb",
+      "C6-cnn1d-pixaug",
+      "C8-day-plus-residual",
+      "C1-plsr-prep-F1",
+      "C7-svr-F1s",
+      "C7-svr-F3"
+    ],
+    "protocol": "within",
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "seed": 0,
+  "status": "failed",
+  "exit": 127,
+  "started": "2026-11-29T08:22:44.356486-06:00",
+  "ended": "2026-11-29T08:22:44.647131-06:00",
+  "wall_s": 0.29,
+  "code": "git:2e0b91453b91+untracked:367b75878450b3f8",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "threads": 1,
+  "device": "mps"
+}

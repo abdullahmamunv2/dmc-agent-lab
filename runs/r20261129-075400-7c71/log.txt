@@ -1,0 +1,44 @@
+B0 1 configurations
+B2 1 configurations
+B4 1 configurations
+B1 20 configurations
+B3 1 configurations
+C1 20 configurations
+C2a 20 configurations
+C2b 20 configurations
+C3a 20 configurations
+C3b 20 configurations
+C4a 20 configurations
+C4b 20 configurations
+C4c 20 configurations
+C5 20 configurations
+C6 20 configurations
+C8 20 configurations
+C7-PLSR 20 configurations
+C7-SVR 20 configurations
+{
+ "lodo_inner.csv": 1000,
+ "lodo_outer.csv": 250,
+ "within_inner_seed0.csv": 1000,
+ "within_inner_seed1.csv": 1000,
+ "within_inner_seed2.csv": 1000,
+ "within_outer_seed0.csv": 250,
+ "within_outer_seed1.csv": 250,
+ "within_outer_seed2.csv": 250
+}
+==> splits/lodo_inner.csv <==
+outer_fold,row_id,inner_fold
+0,50,0
+0,51,0
+
+==> splits/within_outer_seed0.csv <==
+row_id,outer_fold
+0,3
+1,3
+17b96e26d4615aced290c798f185f13bcc7010951702d32ebf3e41af88d332d3  configs/B0.json
+38ab2f35ce864b61cf037f4234392b240e8b5cab4d948236389265b415900ab1  configs/B1.json
+17b96e26d4615aced290c798f185f13bcc7010951702d32ebf3e41af88d332d3  configs/B2.json
+518db7e4c93706629d0bd260953523961a5032347f0bc696076d1a2a76a46c9a  configs/B3.json
+17b96e26d4615aced290c798f185f13bcc7010951702d32ebf3e41af88d332d3  configs/B4.json
+[{'prep': {'band_lo': 400, 'deriv': 0, 'scatter': 'msc', 'window': 0}}, {'prep': {'band_lo': 450, 'deriv': 1, 'scatter': 'msc', 'window': 15}}, {'prep': {'band_lo': 400, 'deriv': 1, 'scatter': 'msc', 'window': 15}}]
+{'clf': 'lda', 'knn_k': 15, 'logreg_C': 7.257005721594282, 'output': 'soft', 'pca_k': 20, 'prep': {'band_lo': 400, 'deriv': 1, 'scatter': 'raw', 'window': 11}, 'svc_C': 244.91024634012064}

@@ -1,0 +1,32 @@
+{
+  "id": "r20261129-071452-f6b3",
+  "name": "probe csv layout + cube structure",
+  "group": "audit",
+  "agent": "Research Engineer",
+  "command": ".venv/bin/python -I audit/probe.py",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T07:14:52.562288-06:00",
+  "ended": "2026-11-29T07:14:59.897713-06:00",
+  "wall_s": 7.335,
+  "code": "git:2e0b91453b91+untracked:f577de5ed561b2cb",
+  "data": {
+    "/Users/abdullahalmamun/dmc-lab-study/data/SpectroFood_dataset.csv": "7e2f2eb0b44a1e1cfcd580ca2bc13473d22cba0529b175904d43983e31fb707d"
+  },
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "metrics": {
+    "n_cube_files": 5,
+    "n_lines": 1060
+  },
+  "threads": 8,
+  "device": "mps",
+  "pipeline": [
+    "csv layout",
+    "cube headers"
+  ],
+  "progress": {
+    "done": 2,
+    "total": 2,
+    "unit": "step"
+  }
+}

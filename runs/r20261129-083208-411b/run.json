@@ -1,0 +1,41 @@
+{
+  "id": "r20261129-083208-411b",
+  "name": "within batch (driver): C5, C8, C1-F1, C7-svr-F1s, C7-svr-F3 x seeds 0-2",
+  "group": "within-all",
+  "agent": "Research Engineer",
+  "command": "bash src/batch_within.sh",
+  "params": {
+    "C6": "not run: too slow on CPU, MPS crash (amendments 1-2)",
+    "conditions": [
+      "C5-hgb",
+      "C8-day-plus-residual",
+      "C1-plsr-prep-F1",
+      "C7-svr-F1s",
+      "C7-svr-F3"
+    ],
+    "protocol": "within",
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "seed": 0,
+  "status": "stopped",
+  "started": "2026-11-29T08:32:08.987075-06:00",
+  "ended": "2026-11-29T08:37:42.611946-06:00",
+  "wall_s": 333.618,
+  "code": "git:2e0b91453b91+untracked:68205e9559fca7e3",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "threads": 1,
+  "device": "mps",
+  "pipeline": [
+    "15 condition-seeds",
+    "merge metrics"
+  ],
+  "progress": {
+    "done": 6,
+    "total": 15,
+    "unit": "condition"
+  }
+}

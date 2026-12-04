@@ -1,0 +1,40 @@
+{
+  "id": "r20261129-075416-64fd",
+  "name": "stage0 cube features",
+  "group": "stage0",
+  "agent": "Research Engineer",
+  "command": ".venv/bin/python -I src/cube_features.py \u0026\u0026 .venv/bin/python -I -c \"import numpy as np;z=np.load('features/cube_features.npz');print({k:z[k].shape for k in z.files});print(z['texture'][:2]);print(z['shape'][:2])\"",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T07:54:16.835057-06:00",
+  "ended": "2026-11-29T07:54:55.032502-06:00",
+  "wall_s": 38.197,
+  "code": "git:2e0b91453b91+untracked:779683ff5414c8e3",
+  "data": {
+    "/Users/abdullahalmamun/dmc-lab-study/audit/masks.npz": "cde38723e95f6d851b6793924eb33a64a3488c29505701f4799a075cddeb0189",
+    "/Users/abdullahalmamun/dmc-lab-study/checksums/inputs.csv": "a36c6720fd8b9a1e911c0d5b6783b338e12866268d73871c6d986dbeb3d2f9ea"
+  },
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "metrics": {
+    "F1_max": 0.9999151632451174,
+    "F1_min": 0.16789759863846698,
+    "glare_fraction_mean": 0.4207232470657931,
+    "n_fallback_clipped": 14,
+    "n_mushrooms": 250,
+    "seconds": 36.64782214164734
+  },
+  "threads": 8,
+  "device": "mps",
+  "pipeline": [
+    "verify cube",
+    "mask features",
+    "texture",
+    "pixel samples",
+    "write"
+  ],
+  "progress": {
+    "done": 5,
+    "total": 5,
+    "unit": "cube file"
+  }
+}

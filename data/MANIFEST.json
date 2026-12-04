@@ -1,0 +1,22 @@
+[
+  {
+    "path": "audit/zenodo/record_10302438.json",
+    "url": "https://zenodo.org/api/records/10302438",
+    "bytes": 6342,
+    "sha256": "231442aa2b790f7724abd03bd525ff956d182b644fdd97be53a92b97c3c8139b",
+    "md5": "6ebae57d53def97a203b7bfc47135695",
+    "verified": "",
+    "fetched": "2026-11-29T13:15:30.052227Z",
+    "note": "Zenodo API metadata for the mushroom cube record (published file checksums)"
+  },
+  {
+    "path": "audit/zenodo/record_8362947.json",
+    "url": "https://zenodo.org/api/records/8362947",
+    "bytes": 5560,
+    "sha256": "d4b58053a0dc74a17765e7f117e65dcaaa791c78ad6512be3927cba281ecaf74",
+    "md5": "2e14692f856bb126f4f1061423da5397",
+    "verified": "",
+    "fetched": "2026-11-29T13:15:31.211279Z",
+    "note": "Zenodo API metadata for SpectroFood record (published file checksums)"
+  }
+]

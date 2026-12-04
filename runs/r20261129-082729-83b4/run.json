@@ -1,0 +1,36 @@
+{
+  "id": "r20261129-082729-83b4",
+  "name": "clean-copy-rerun-compare",
+  "group": "reproducibility",
+  "agent": "Research Engineer",
+  "command": "bash src/clean_rerun.sh",
+  "params": {
+    "copy": "_clean_rerun",
+    "method": "rerun-compare"
+  },
+  "seed": 0,
+  "status": "stopped",
+  "started": "2026-11-29T08:27:29.590864-06:00",
+  "ended": "2026-11-29T08:31:29.824989-06:00",
+  "wall_s": 240.232,
+  "code": "git:2e0b91453b91+untracked:9165cffd777651ea",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "threads": 1,
+  "device": "mps",
+  "pipeline": [
+    "copy code",
+    "fresh environment",
+    "fetch+verify",
+    "audit",
+    "splits",
+    "features",
+    "fits",
+    "analysis",
+    "compare"
+  ],
+  "progress": {
+    "done": 5,
+    "total": 5,
+    "unit": "cube file"
+  }
+}

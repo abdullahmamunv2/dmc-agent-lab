@@ -1,0 +1,74 @@
+prereg_1se fold 0 selected B3-plsr-plain
+sel_prereg_1se_fold0_selected_index_in_complexity = 4
+prereg_1se fold 1 selected B4-size-only
+sel_prereg_1se_fold1_selected_index_in_complexity = 3
+prereg_1se fold 2 selected B3-plsr-plain
+sel_prereg_1se_fold2_selected_index_in_complexity = 4
+prereg_1se fold 3 selected B0-global-mean
+sel_prereg_1se_fold3_selected_index_in_complexity = 0
+prereg_1se fold 4 selected B1-day-classifier
+sel_prereg_1se_fold4_selected_index_in_complexity = 2
+sel_prereg_1se_pooled_rmse = 0.374287
+sel_prereg_1se_rmse_day1 = 0.440487
+sel_prereg_1se_rmse_day2 = 0.213789
+sel_prereg_1se_rmse_day3 = 0.275629
+sel_prereg_1se_rmse_day4 = 0.082643
+sel_prereg_1se_rmse_day5 = 0.61475
+sel_prereg_1se_days_beating_B1 = 1
+sel_prereg_1se_pooled_rmse_without_day11 = 0.283961
+argmin fold 0 selected C7-plsr-F3
+sel_argmin_fold0_selected_index_in_complexity = 13
+argmin fold 1 selected C7-plsr-F1s
+sel_argmin_fold1_selected_index_in_complexity = 12
+argmin fold 2 selected C7-plsr-F3
+sel_argmin_fold2_selected_index_in_complexity = 13
+argmin fold 3 selected C7-plsr-F3
+sel_argmin_fold3_selected_index_in_complexity = 13
+argmin fold 4 selected C2a-svr-linear
+sel_argmin_fold4_selected_index_in_complexity = 9
+sel_argmin_pooled_rmse = 0.298134
+sel_argmin_rmse_day1 = 0.108922
+sel_argmin_rmse_day2 = 0.194704
+sel_argmin_rmse_day3 = 0.135722
+sel_argmin_rmse_day4 = 0.190794
+sel_argmin_rmse_day5 = 0.582943
+sel_argmin_days_beating_B1 = 3
+sel_argmin_pooled_rmse_without_day11 = 0.161707
+argmin_C_only fold 0 selected C7-plsr-F3
+sel_argmin_C_only_fold0_selected_index_in_complexity = 13
+argmin_C_only fold 1 selected C7-plsr-F1s
+sel_argmin_C_only_fold1_selected_index_in_complexity = 12
+argmin_C_only fold 2 selected C7-plsr-F3
+sel_argmin_C_only_fold2_selected_index_in_complexity = 13
+argmin_C_only fold 3 selected C7-plsr-F3
+sel_argmin_C_only_fold3_selected_index_in_complexity = 13
+argmin_C_only fold 4 selected C2a-svr-linear
+sel_argmin_C_only_fold4_selected_index_in_complexity = 9
+sel_argmin_C_only_pooled_rmse = 0.298134
+sel_argmin_C_only_rmse_day1 = 0.108922
+sel_argmin_C_only_rmse_day2 = 0.194704
+sel_argmin_C_only_rmse_day3 = 0.135722
+sel_argmin_C_only_rmse_day4 = 0.190794
+sel_argmin_C_only_rmse_day5 = 0.582943
+sel_argmin_C_only_days_beating_B1 = 3
+sel_argmin_C_only_pooled_rmse_without_day11 = 0.161707
+1se_C_only fold 0 selected C1-plsr-prep
+sel_1se_C_only_fold0_selected_index_in_complexity = 5
+1se_C_only fold 1 selected C1-plsr-prep
+sel_1se_C_only_fold1_selected_index_in_complexity = 5
+1se_C_only fold 2 selected C1-plsr-prep
+sel_1se_C_only_fold2_selected_index_in_complexity = 5
+1se_C_only fold 3 selected C1-plsr-prep
+sel_1se_C_only_fold3_selected_index_in_complexity = 5
+1se_C_only fold 4 selected C1-plsr-prep
+sel_1se_C_only_fold4_selected_index_in_complexity = 5
+sel_1se_C_only_pooled_rmse = 0.321339
+sel_1se_C_only_rmse_day1 = 0.258814
+sel_1se_C_only_rmse_day2 = 0.221938
+sel_1se_C_only_rmse_day3 = 0.131955
+sel_1se_C_only_rmse_day4 = 0.274347
+sel_1se_C_only_rmse_day5 = 0.554414
+sel_1se_C_only_days_beating_B1 = 3
+sel_1se_C_only_pooled_rmse_without_day11 = 0.228539
+lodo_C7plsrF3_inner_se_over_score_median = 0.269693
+seconds = 0.12088

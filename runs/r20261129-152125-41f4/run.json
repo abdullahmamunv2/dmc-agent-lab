@@ -1,0 +1,28 @@
+{
+  "id": "r20261129-152125-41f4",
+  "name": "clean-copy compare (run times excluded from max diff)",
+  "group": "reproducibility",
+  "agent": "Research Engineer",
+  "command": ".venv/bin/python -I src/compare.py . _clean_rerun",
+  "params": {
+    "copy": "_clean_rerun",
+    "method": "rerun-compare",
+    "rerun_of": "r20261129-084230-b8ab"
+  },
+  "seed": 0,
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T15:21:25.829955-06:00",
+  "ended": "2026-11-29T15:21:27.525893-06:00",
+  "wall_s": 1.695,
+  "code": "git:2e0b91453b91+untracked:f203e15633807557",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "metrics": {
+    "all_identical": 1,
+    "files_compared": 130,
+    "files_identical": 130,
+    "max_abs_diff": 0
+  },
+  "threads": 8,
+  "device": "mps"
+}

@@ -1,0 +1,284 @@
+RUN_PROGRESS 1/1 config
+RUN_METRIC inner_rmse=0.407463 outer_rmse=0.271984 step=0
+B0-global-mean lodo: 0.000 s/fit, projected 0.0 min
+RUN_PROGRESS 1/1 config
+RUN_METRIC inner_rmse=0.295063 outer_rmse=0.29657 step=0
+B0-global-mean within: 0.000 s/fit, projected 0.0 min
+RUN_PROGRESS 1/24 check
+RUN_PROGRESS 1/2 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.367271 outer_rmse=0.0240915 step=0
+B1-day-classifier lodo: 0.093 s/fit, projected 0.6 min
+RUN_PROGRESS 1/2 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.116768 outer_rmse=0.0520317 step=0
+B1-day-classifier within: 0.006 s/fit, projected 0.1 min
+RUN_PROGRESS 2/24 check
+RUN_PROGRESS 1/1 config
+RUN_METRIC inner_rmse=0.0393034 outer_rmse=0.0432967 step=0
+B2-within-day-mean within: 0.000 s/fit, projected 0.0 min
+RUN_PROGRESS 3/24 check
+RUN_PROGRESS 1/1 config
+RUN_METRIC inner_rmse=0.337506 outer_rmse=0.440487 step=0
+B3-plsr-plain lodo: 0.001 s/fit, projected 0.0 min
+RUN_PROGRESS 1/1 config
+RUN_METRIC inner_rmse=0.119689 outer_rmse=0.0985969 step=0
+B3-plsr-plain within: 0.002 s/fit, projected 0.0 min
+RUN_PROGRESS 4/24 check
+RUN_PROGRESS 1/1 config
+RUN_METRIC inner_rmse=0.377275 outer_rmse=0.154715 step=0
+B4-size-only lodo: 0.001 s/fit, projected 0.0 min
+RUN_PROGRESS 1/1 config
+RUN_METRIC inner_rmse=0.189941 outer_rmse=0.181176 step=0
+B4-size-only within: 0.000 s/fit, projected 0.0 min
+RUN_PROGRESS 5/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.321938 outer_rmse=0.258814 step=0
+C1-plsr-prep lodo: 0.002 s/fit, projected 0.0 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.131568 outer_rmse=0.139443 step=0
+C1-plsr-prep within: 0.002 s/fit, projected 0.0 min
+RUN_PROGRESS 6/24 check
+RUN_PROGRESS 1/2 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.435596 outer_rmse=0.265296 step=0
+C2a-svr-linear lodo: 2.559 s/fit, projected 17.7 min
+RUN_PROGRESS 1/2 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.15523 outer_rmse=0.0665905 step=0
+C2a-svr-linear within: 2.999 s/fit, projected 62.2 min
+RUN_PROGRESS 7/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.366058 outer_rmse=0.135481 step=0
+C2b-svr-rbf lodo: 0.003 s/fit, projected 0.0 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.140922 outer_rmse=0.102759 step=0
+C2b-svr-rbf within: 0.004 s/fit, projected 0.1 min
+RUN_PROGRESS 8/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.385253 outer_rmse=0.140793 step=0
+C3a-gpr lodo: 0.114 s/fit, projected 0.8 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.196772 outer_rmse=0.185378 step=0
+C3a-gpr within: 0.096 s/fit, projected 1.9 min
+RUN_PROGRESS 9/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.343075 outer_rmse=0.388384 step=0
+C3b-local-plsr lodo: 0.033 s/fit, projected 0.2 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.13487 outer_rmse=0.124334 step=0
+C3b-local-plsr within: 0.046 s/fit, projected 0.9 min
+RUN_PROGRESS 10/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.371191 outer_rmse=0.247428 step=0
+C4a-vip-plsr lodo: 0.002 s/fit, projected 0.0 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.172706 outer_rmse=0.136798 step=0
+C4a-vip-plsr within: 0.002 s/fit, projected 0.0 min
+RUN_PROGRESS 11/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.416269 outer_rmse=0.262461 step=0
+C4b-ipls lodo: 0.029 s/fit, projected 0.2 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.184723 outer_rmse=0.176794 step=0
+C4b-ipls within: 0.049 s/fit, projected 1.0 min
+RUN_PROGRESS 12/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.321971 outer_rmse=0.504245 step=0
+C4c-cars-plsr lodo: 0.024 s/fit, projected 0.5 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.141424 outer_rmse=0.138506 step=0
+C4c-cars-plsr within: 0.039 s/fit, projected 0.8 min
+RUN_PROGRESS 13/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.381017 outer_rmse=0.120306 step=0
+C5-hgb lodo: 0.389 s/fit, projected 2.6 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.173186 outer_rmse=0.172902 step=0
+C5-hgb within: 0.161 s/fit, projected 3.3 min
+RUN_PROGRESS 14/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.342604 outer_rmse=0.0824363 step=0
+C8-day-plus-residual lodo: 0.006 s/fit, projected 0.0 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.0373263 outer_rmse=0.0307549 step=0
+C8-day-plus-residual within: 0.002 s/fit, projected 0.0 min
+RUN_PROGRESS 15/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.342019 outer_rmse=0.227171 step=0
+C1-plsr-prep-F1 lodo: 0.002 s/fit, projected 0.0 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.137995 outer_rmse=0.136132 step=0
+C1-plsr-prep-F1 within: 0.002 s/fit, projected 0.0 min
+RUN_PROGRESS 16/24 check
+RUN_PROGRESS 1/2 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.376171 outer_rmse=0.243343 step=0
+C2a-svr-linear-F1 lodo: 2.415 s/fit, projected 16.7 min
+RUN_PROGRESS 1/2 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.122267 outer_rmse=0.0818249 step=0
+C2a-svr-linear-F1 within: 3.079 s/fit, projected 63.9 min
+RUN_PROGRESS 17/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.312416 outer_rmse=0.171544 step=0
+C7-plsr-F1s lodo: 0.002 s/fit, projected 0.0 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.123137 outer_rmse=0.115497 step=0
+C7-plsr-F1s within: 0.003 s/fit, projected 0.1 min
+RUN_PROGRESS 18/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.275447 outer_rmse=0.108922 step=0
+C7-plsr-F3 lodo: 0.008 s/fit, projected 0.1 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.126265 outer_rmse=0.161499 step=0
+C7-plsr-F3 within: 0.007 s/fit, projected 0.1 min
+RUN_PROGRESS 19/24 check
+RUN_PROGRESS 1/2 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.365049 outer_rmse=0.246619 step=0
+C7-svr-F1s lodo: 2.820 s/fit, projected 19.0 min
+RUN_PROGRESS 1/2 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.123866 outer_rmse=0.0787855 step=0
+C7-svr-F1s within: 3.418 s/fit, projected 69.2 min
+RUN_PROGRESS 20/24 check
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.316654 outer_rmse=0.128325 step=0
+C7-svr-F3 lodo: 0.065 s/fit, projected 0.4 min
+RUN_PROGRESS 1/2 config
+RUN_PROGRESS 2/2 config
+RUN_METRIC inner_rmse=0.132612 outer_rmse=0.123649 step=0
+C7-svr-F3 within: 0.075 s/fit, projected 1.5 min
+RUN_PROGRESS 21/24 check
+RUN_PROGRESS 1/2 config
+/Users/abdullahalmamun/dmc-lab-study/src/models.py:46: RuntimeWarning: invalid value encountered in divide
+  S = (S - S.mean(1, keepdims=True)) / S.std(1, keepdims=True)
+Traceback (most recent call last):
+  File "/Users/abdullahalmamun/dmc-lab-study/src/check.py", line 73, in <module>
+    main()
+    ~~~~^^
+  File "/Users/abdullahalmamun/dmc-lab-study/src/check.py", line 35, in main
+    res, *_ = fit.run(name, meth, prot, f, 0, quick=True, out_dir=OUT)
+              ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/abdullahalmamun/dmc-lab-study/src/fit.py", line 86, in run
+    IP[ci, [pos[r] for r in b]] = m.predict(X[b], info(b))
+                                  ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/abdullahalmamun/dmc-lab-study/src/models.py", line 469, in predict
+    Zp = self.f.transform(P.reshape(-1, P.shape[2]))
+  File "/Users/abdullahalmamun/dmc-lab-study/src/models.py", line 83, in transform
+    return (self._raw(X, False) - self.mu) / self.sd
+            ~~~~~~~~~^^^^^^^^^^
+  File "/Users/abdullahalmamun/dmc-lab-study/src/models.py", line 65, in _raw
+    parts.append(self._spec(X[:, a:b], fit))
+                 ~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/abdullahalmamun/dmc-lab-study/src/models.py", line 55, in _spec
+    S = savgol_filter(S, self.p["window"], 2, deriv=self.p["deriv"], axis=1)
+  File "/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/scipy/signal/_savitzky_golay.py", line 386, in savgol_filter
+    y = _fit_edges_polyfit(x, window_length, polyorder, deriv, delta, axis, y)
+  File "/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/scipy/signal/_savitzky_golay.py", line 252, in _fit_edges_polyfit
+    y = _fit_edge(x, 0, window_length, 0, halflen, axis,
+              polyorder, deriv, delta, y)
+  File "/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/scipy/signal/_savitzky_golay.py", line 212, in _fit_edge
+    poly_coeffs = _pu.polyfit(
+        xp.arange(
+            0, window_stop - window_start, dtype=x.dtype, device=xp_device(x)
+        ), xx_edge, polyorder, xp=xp
+    )
+  File "/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/scipy/signal/_polyutils.py", line 213, in polyfit
+    c, _, rank, _ = _lstsq(lhs, y, rcond=rcond, xp=xp)
+                    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/scipy/signal/_polyutils.py", line 87, in _lstsq
+    return s_lstsq(a, b, cond=rcond)
+  File "/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/scipy/linalg/_basic.py", line 1396, in lstsq
+    b1 = np.atleast_1d(_asarray_validated(b, check_finite=check_finite))
+                       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/scipy/_lib/_util.py", line 409, in _asarray_validated
+    a = toarray(a)
+  File "/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py", line 685, in asarray_chkfinite
+    raise ValueError(
+        "array must not contain infs or NaNs")
+ValueError: array must not contain infs or NaNs

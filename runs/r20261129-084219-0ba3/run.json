@@ -1,0 +1,17 @@
+{
+  "id": "r20261129-084219-0ba3",
+  "name": "rewrite SHA256SUMS with npz content hashes",
+  "group": "stage0",
+  "agent": "Research Engineer",
+  "command": ".venv/bin/python -I -c \"import sys; sys.path.insert(0,'src'); import splits; splits.write_sums()\" \u0026\u0026 grep npz splits/SHA256SUMS \u0026\u0026 rm -rf scratch_fits scratch_src scratch_out scratch_common.py",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T08:42:19.720665-06:00",
+  "ended": "2026-11-29T08:42:21.610485-06:00",
+  "wall_s": 1.889,
+  "code": "git:2e0b91453b91+untracked:bc5c5407d670312d",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "note": "the run wrote no metrics.json, so it measured nothing the ledger can show",
+  "threads": 2,
+  "device": "mps"
+}

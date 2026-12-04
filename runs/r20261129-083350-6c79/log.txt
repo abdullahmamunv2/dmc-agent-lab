@@ -1,0 +1,42 @@
+[('B0-global-mean', 'lodo'), ('B0-global-mean', 'within'), ('B1-day-classifier', 'lodo'), ('B1-day-classifier', 'within'), ('B2-within-day-mean', 'within'), ('B3-plsr-plain', 'lodo'), ('B3-plsr-plain', 'within'), ('B4-size-only', 'lodo'), ('B4-size-only', 'within'), ('C1-plsr-prep', 'lodo'), ('C1-plsr-prep', 'within'), ('C1-plsr-prep-F1', 'lodo'), ('C1-plsr-prep-F1', 'within'), ('C2b-svr-rbf', 'lodo'), ('C2b-svr-rbf', 'within'), ('C3a-gpr', 'lodo'), ('C3a-gpr', 'within'), ('C3b-local-plsr', 'lodo'), ('C3b-local-plsr', 'within'), ('C4a-vip-plsr', 'lodo'), ('C4a-vip-plsr', 'within'), ('C4b-ipls', 'lodo'), ('C4b-ipls', 'within'), ('C4c-cars-plsr', 'lodo'), ('C4c-cars-plsr', 'within'), ('C5-hgb', 'lodo'), ('C5-hgb', 'within'), ('C7-plsr-F1s', 'lodo'), ('C7-plsr-F1s', 'within'), ('C7-plsr-F3', 'lodo'), ('C7-plsr-F3', 'within'), ('C7-svr-F3', 'lodo'), ('C7-svr-F3', 'within'), ('C8-day-plus-residual', 'lodo'), ('C8-day-plus-residual', 'within')]
+      67
+RUN_PROGRESS 2/8 stage
+RUN_PROGRESS 3/8 stage
+RUN_PROGRESS 4/8 stage
+RUN_PROGRESS 5/8 stage
+RUN_PROGRESS 6/8 stage
+RUN_PROGRESS 7/8 stage
+{
+ "H1": {
+  "delta": 0.061448616803793654,
+  "ci_low": 0.04237870837354735,
+  "ci_high": 0.08027420424385999,
+  "p_one_sided": 1.0,
+  "days_won": 1,
+  "p_holm": 1.0,
+  "supported": false
+ },
+ "H2": {
+  "delta": 0.7400844525942493,
+  "ci_low": 0.5637819964581342,
+  "ci_high": 0.9233532704224048,
+  "p_one_sided": 1.0,
+  "days_won": 2,
+  "mean_log_ratio_mean_of_repeats": 0.7295486171697507,
+  "p_holm": 1.0,
+  "supported": false,
+  "partially_supported": false
+ },
+ "bars": {
+  "bar1_days_met": 0,
+  "bar2_days_met": 0,
+  "pooled_rpd": 0.7873898444689899,
+  "bar3_met": false,
+  "necessary_met": false,
+  "replacement": false,
+  "screening": false,
+  "sel_needed_lodo": 0.18793060294606448
+ },
+ "H3": false
+}
+RUN_PROGRESS 8/8 stage

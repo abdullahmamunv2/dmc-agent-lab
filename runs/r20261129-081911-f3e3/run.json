@@ -1,0 +1,90 @@
+{
+  "id": "r20261129-081911-f3e3",
+  "name": "B0-global-mean",
+  "group": "lodo-baselines",
+  "agent": "Research Engineer",
+  "command": ".venv/bin/python -I src/fit.py --name B0-global-mean --method B0 --protocol lodo --features none --seed 0",
+  "params": {
+    "features": "none",
+    "method": "B0",
+    "protocol": "lodo"
+  },
+  "seed": 0,
+  "goal": "rmse:min",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T08:19:11.329124-06:00",
+  "ended": "2026-11-29T08:19:12.48484-06:00",
+  "wall_s": 1.155,
+  "code": "git:2e0b91453b91+untracked:10254483f7171c5d",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "metrics": {
+    "mean_inner_fit_seconds": 0.000024831295013427736,
+    "rmse": 0.36799053187297837,
+    "rmse_block1": 0.2719838724655838,
+    "rmse_block2": 0.24386787534475873,
+    "rmse_block3": 0.19876012738809024,
+    "rmse_block4": 0.08264301900335377,
+    "rmse_block5": 0.7051970883412149,
+    "seconds": 0.06276106834411621
+  },
+  "curves": {
+    "inner_rmse": [
+      [
+        0,
+        0.407463
+      ],
+      [
+        1,
+        0.413751
+      ],
+      [
+        2,
+        0.422332
+      ],
+      [
+        3,
+        0.436587
+      ],
+      [
+        4,
+        0.124535
+      ]
+    ],
+    "outer_rmse": [
+      [
+        0,
+        0.271984
+      ],
+      [
+        1,
+        0.243868
+      ],
+      [
+        2,
+        0.19876
+      ],
+      [
+        3,
+        0.082643
+      ],
+      [
+        4,
+        0.705197
+      ]
+    ]
+  },
+  "threads": 4,
+  "device": "mps",
+  "pipeline": [
+    "outer fold",
+    "inner tuning",
+    "refit",
+    "score"
+  ],
+  "progress": {
+    "done": 5,
+    "total": 5,
+    "unit": "config"
+  }
+}

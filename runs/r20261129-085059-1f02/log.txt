@@ -1,0 +1,19 @@
+Sun Nov 29 08:51:55 CST 2026
+C2a-svr-linear-F1__lodo__s0.log RUN_PROGRESS 100/100 config
+C2a-svr-linear-F1__within__s0.log RUN_PROGRESS 100/100 config
+C2a-svr-linear-F1__within__s1.log RUN_PROGRESS 100/100 config
+C2a-svr-linear-F1__within__s2.log RUN_PROGRESS 70/100 config
+C2a-svr-linear__lodo__s0.log RUN_PROGRESS 100/100 config
+C2a-svr-linear__within__s0.log RUN_PROGRESS 100/100 config
+C2a-svr-linear__within__s1.log RUN_PROGRESS 100/100 config
+C2a-svr-linear__within__s2.log RUN_PROGRESS 100/100 config
+C7-svr-F1s__lodo__s0.log RUN_PROGRESS 100/100 config
+C7-svr-F1s__within__s0.log RUN_PROGRESS 70/100 config
+C7-svr-F1s__within__s1.log RUN_PROGRESS 70/100 config
+C7-svr-F1s__within__s2.log RUN_PROGRESS 67/100 config
+C7-svr-F3__lodo__s0.log RUN_PROGRESS 50/100 config
+C7-svr-F3__within__s0.log RUN_PROGRESS 19/100 config
+C7-svr-F3__within__s1.log RUN_PROGRESS 10/100 config
+C7-svr-F3__within__s2.log RUN_PROGRESS 10/100 config
+      37
+      77

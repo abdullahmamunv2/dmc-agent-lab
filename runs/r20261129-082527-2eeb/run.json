@@ -1,0 +1,17 @@
+{
+  "id": "r20261129-082527-2eeb",
+  "name": "status probe",
+  "group": "scratch",
+  "agent": "Research Engineer",
+  "command": "date; ls outputs/fits | wc -l; ls outputs/fits; cat outputs/check/stage1.json 2\u003e/dev/null | tail -30; ps -o etime,command -ax | grep fit.py | grep -v grep | sed 's/--features.*//'",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T08:25:27.398237-06:00",
+  "ended": "2026-11-29T08:25:27.770687-06:00",
+  "wall_s": 0.372,
+  "code": "git:2e0b91453b91+untracked:58e5d7c870087074",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "note": "the run wrote no metrics.json, so it measured nothing the ledger can show",
+  "threads": 1,
+  "device": "mps"
+}

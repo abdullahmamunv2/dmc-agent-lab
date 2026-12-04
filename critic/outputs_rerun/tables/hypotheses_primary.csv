@@ -1,0 +1,3 @@
+hypothesis,delta,ci_low,ci_high,p_one_sided,days_won,p_holm,supported,mean_log_ratio_mean_of_repeats,partially_supported
+H1,0.0308060816,0.01204416175,0.0499831653,0.99970003,1,1,False,,
+H2,0.7400844526,0.5637819965,0.9233532704,1,2,1,False,0.7295486172,False

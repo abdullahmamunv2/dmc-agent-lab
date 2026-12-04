@@ -1,0 +1,90 @@
+{
+  "id": "r20261129-081925-9762",
+  "name": "C2b-svr-rbf",
+  "group": "lodo-candidates",
+  "agent": "Research Engineer",
+  "command": ".venv/bin/python -I src/fit.py --name C2b-svr-rbf --method C2b --protocol lodo --features F0 --seed 0",
+  "params": {
+    "features": "F0",
+    "method": "C2b",
+    "protocol": "lodo"
+  },
+  "seed": 0,
+  "goal": "rmse:min",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T08:19:25.537177-06:00",
+  "ended": "2026-11-29T08:19:29.638574-06:00",
+  "wall_s": 4.101,
+  "code": "git:2e0b91453b91+untracked:5c3c8b2e5f96a400",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "metrics": {
+    "mean_inner_fit_seconds": 0.007407426834106445,
+    "rmse": 0.32745053211802033,
+    "rmse_block1": 0.2317255715908122,
+    "rmse_block2": 0.2382073380117784,
+    "rmse_block3": 0.16677505835309409,
+    "rmse_block4": 0.1888977604384956,
+    "rmse_block5": 0.6018168280488424,
+    "seconds": 3.183150053024292
+  },
+  "curves": {
+    "inner_rmse": [
+      [
+        0,
+        0.341475
+      ],
+      [
+        1,
+        0.355943
+      ],
+      [
+        2,
+        0.310726
+      ],
+      [
+        3,
+        0.376153
+      ],
+      [
+        4,
+        0.105541
+      ]
+    ],
+    "outer_rmse": [
+      [
+        0,
+        0.231726
+      ],
+      [
+        1,
+        0.238207
+      ],
+      [
+        2,
+        0.166775
+      ],
+      [
+        3,
+        0.188898
+      ],
+      [
+        4,
+        0.601817
+      ]
+    ]
+  },
+  "threads": 2,
+  "device": "mps",
+  "pipeline": [
+    "outer fold",
+    "inner tuning",
+    "refit",
+    "score"
+  ],
+  "progress": {
+    "done": 100,
+    "total": 100,
+    "unit": "config"
+  }
+}

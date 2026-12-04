@@ -1,0 +1,90 @@
+{
+  "id": "r20261129-081937-ac84",
+  "name": "C5-hgb",
+  "group": "lodo-candidates",
+  "agent": "Research Engineer",
+  "command": ".venv/bin/python -I src/fit.py --name C5-hgb --method C5 --protocol lodo --features F0 --seed 0",
+  "params": {
+    "features": "F0",
+    "method": "C5",
+    "protocol": "lodo"
+  },
+  "seed": 0,
+  "goal": "rmse:min",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T08:19:37.368216-06:00",
+  "ended": "2026-11-29T08:28:31.25495-06:00",
+  "wall_s": 533.901,
+  "code": "git:2e0b91453b91+untracked:458d9f603f3a0593",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "metrics": {
+    "mean_inner_fit_seconds": 1.2989091128110886,
+    "rmse": 0.34770809834113936,
+    "rmse_block1": 0.17397965317968384,
+    "rmse_block2": 0.22662721541578995,
+    "rmse_block3": 0.12520223497679292,
+    "rmse_block4": 0.3654091729659026,
+    "rmse_block5": 0.6112907086171114,
+    "seconds": 532.6204710006714
+  },
+  "curves": {
+    "inner_rmse": [
+      [
+        0,
+        0.342174
+      ],
+      [
+        1,
+        0.330932
+      ],
+      [
+        2,
+        0.345764
+      ],
+      [
+        3,
+        0.388347
+      ],
+      [
+        4,
+        0.10102
+      ]
+    ],
+    "outer_rmse": [
+      [
+        0,
+        0.17398
+      ],
+      [
+        1,
+        0.226627
+      ],
+      [
+        2,
+        0.125202
+      ],
+      [
+        3,
+        0.365409
+      ],
+      [
+        4,
+        0.611291
+      ]
+    ]
+  },
+  "threads": 1,
+  "device": "mps",
+  "pipeline": [
+    "outer fold",
+    "inner tuning",
+    "refit",
+    "score"
+  ],
+  "progress": {
+    "done": 100,
+    "total": 100,
+    "unit": "config"
+  }
+}

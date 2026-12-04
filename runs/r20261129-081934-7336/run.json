@@ -1,0 +1,90 @@
+{
+  "id": "r20261129-081934-7336",
+  "name": "C4b-ipls",
+  "group": "lodo-candidates",
+  "agent": "Research Engineer",
+  "command": ".venv/bin/python -I src/fit.py --name C4b-ipls --method C4b --protocol lodo --features F0 --seed 0",
+  "params": {
+    "features": "F0",
+    "method": "C4b",
+    "protocol": "lodo"
+  },
+  "seed": 0,
+  "goal": "rmse:min",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T08:19:34.886251-06:00",
+  "ended": "2026-11-29T08:20:06.671128-06:00",
+  "wall_s": 31.791,
+  "code": "git:2e0b91453b91+untracked:458d9f603f3a0593",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "metrics": {
+    "mean_inner_fit_seconds": 0.07517362713813781,
+    "rmse": 0.352519530188063,
+    "rmse_block1": 0.22843462438589718,
+    "rmse_block2": 0.25023536266495516,
+    "rmse_block3": 0.39039542751112083,
+    "rmse_block4": 0.15618650266154424,
+    "rmse_block5": 0.5742361605110221,
+    "seconds": 30.730125188827515
+  },
+  "curves": {
+    "inner_rmse": [
+      [
+        0,
+        0.347719
+      ],
+      [
+        1,
+        0.360682
+      ],
+      [
+        2,
+        0.332975
+      ],
+      [
+        3,
+        0.415178
+      ],
+      [
+        4,
+        0.100545
+      ]
+    ],
+    "outer_rmse": [
+      [
+        0,
+        0.228435
+      ],
+      [
+        1,
+        0.250235
+      ],
+      [
+        2,
+        0.390395
+      ],
+      [
+        3,
+        0.156187
+      ],
+      [
+        4,
+        0.574236
+      ]
+    ]
+  },
+  "threads": 1,
+  "device": "mps",
+  "pipeline": [
+    "outer fold",
+    "inner tuning",
+    "refit",
+    "score"
+  ],
+  "progress": {
+    "done": 100,
+    "total": 100,
+    "unit": "config"
+  }
+}

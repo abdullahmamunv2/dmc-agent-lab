@@ -1,0 +1,59 @@
+{
+  "id": "r20261129-081942-614d",
+  "name": "C2a-svr-linear-F1",
+  "group": "lodo-candidates",
+  "agent": "Research Engineer",
+  "command": ".venv/bin/python -I src/fit.py --name C2a-svr-linear-F1 --method C2a --protocol lodo --features F1 --seed 0",
+  "params": {
+    "features": "F1",
+    "method": "C2a",
+    "protocol": "lodo"
+  },
+  "seed": 0,
+  "goal": "rmse:min",
+  "status": "stopped",
+  "started": "2026-11-29T08:19:42.139479-06:00",
+  "ended": "2026-11-29T08:37:38.397223-06:00",
+  "wall_s": 1076.264,
+  "code": "git:2e0b91453b91+untracked:458d9f603f3a0593",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "metrics": {
+    "inner_rmse": 0.325699,
+    "outer_rmse": 0.265292
+  },
+  "curves": {
+    "inner_rmse": [
+      [
+        0,
+        0.327069
+      ],
+      [
+        1,
+        0.325699
+      ]
+    ],
+    "outer_rmse": [
+      [
+        0,
+        0.170849
+      ],
+      [
+        1,
+        0.265292
+      ]
+    ]
+  },
+  "threads": 1,
+  "device": "mps",
+  "pipeline": [
+    "outer fold",
+    "inner tuning",
+    "refit",
+    "score"
+  ],
+  "progress": {
+    "done": 48,
+    "total": 100,
+    "unit": "config"
+  }
+}

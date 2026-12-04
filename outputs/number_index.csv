@@ -1,0 +1,711 @@
+file,row,column,value
+outputs/tables/b1_within_per_day.csv,day=day 1,block,1
+outputs/tables/b1_within_per_day.csv,day=day 1,n,50
+outputs/tables/b1_within_per_day.csv,day=day 1,sd_day,0.008405303308
+outputs/tables/b1_within_per_day.csv,day=day 1,rmse,0.008424829643
+outputs/tables/b1_within_per_day.csv,day=day 1,rmse_b2,0.008424902116
+outputs/tables/b1_within_per_day.csv,day=day 1,mse_ratio_vs_b2,0.9999827956
+outputs/tables/b1_within_per_day.csv,day=day 1,within_r2,1.736815996e-05
+outputs/tables/b1_within_per_day.csv,day=day 1,r_pearson,0.09123229745
+outputs/tables/b1_within_per_day.csv,day=day 1,r_spearman,-0.1063247982
+outputs/tables/b1_within_per_day.csv,day=day 1,bias,1.19201812e-07
+outputs/tables/b1_within_per_day.csv,day=day 3,block,2
+outputs/tables/b1_within_per_day.csv,day=day 3,n,50
+outputs/tables/b1_within_per_day.csv,day=day 3,sd_day,0.01164158453
+outputs/tables/b1_within_per_day.csv,day=day 3,rmse,0.1095707328
+outputs/tables/b1_within_per_day.csv,day=day 3,rmse_b2,0.01184269794
+outputs/tables/b1_within_per_day.csv,day=day 3,mse_ratio_vs_b2,85.60277196
+outputs/tables/b1_within_per_day.csv,day=day 3,within_r2,-84.65423426
+outputs/tables/b1_within_per_day.csv,day=day 3,r_pearson,0.07578828263
+outputs/tables/b1_within_per_day.csv,day=day 3,r_spearman,0.2556345246
+outputs/tables/b1_within_per_day.csv,day=day 3,bias,0.0212316638
+outputs/tables/b1_within_per_day.csv,day=day 5,block,3
+outputs/tables/b1_within_per_day.csv,day=day 5,n,50
+outputs/tables/b1_within_per_day.csv,day=day 5,sd_day,0.0294806908
+outputs/tables/b1_within_per_day.csv,day=day 5,rmse,0.08720601719
+outputs/tables/b1_within_per_day.csv,day=day 5,rmse_b2,0.02996161354
+outputs/tables/b1_within_per_day.csv,day=day 5,mse_ratio_vs_b2,8.471542782
+outputs/tables/b1_within_per_day.csv,day=day 5,within_r2,-7.39664299
+outputs/tables/b1_within_per_day.csv,day=day 5,r_pearson,0.1271438557
+outputs/tables/b1_within_per_day.csv,day=day 5,r_spearman,0.3798479392
+outputs/tables/b1_within_per_day.csv,day=day 5,bias,0.02575041151
+outputs/tables/b1_within_per_day.csv,day=day 7,block,4
+outputs/tables/b1_within_per_day.csv,day=day 7,n,50
+outputs/tables/b1_within_per_day.csv,day=day 7,sd_day,0.08319010519
+outputs/tables/b1_within_per_day.csv,day=day 7,rmse,0.1001093567
+outputs/tables/b1_within_per_day.csv,day=day 7,rmse_b2,0.08356191345
+outputs/tables/b1_within_per_day.csv,day=day 7,mse_ratio_vs_b2,1.435266635
+outputs/tables/b1_within_per_day.csv,day=day 7,within_r2,-0.431895703
+outputs/tables/b1_within_per_day.csv,day=day 7,r_pearson,0.4417956816
+outputs/tables/b1_within_per_day.csv,day=day 7,r_spearman,0.5852081284
+outputs/tables/b1_within_per_day.csv,day=day 7,bias,0.03822767361
+outputs/tables/b1_within_per_day.csv,day=day 11,block,5
+outputs/tables/b1_within_per_day.csv,day=day 11,n,50
+outputs/tables/b1_within_per_day.csv,day=day 11,sd_day,0.008032509594
+outputs/tables/b1_within_per_day.csv,day=day 11,rmse,0.1281177253
+outputs/tables/b1_within_per_day.csv,day=day 11,rmse_b2,0.008050156988
+outputs/tables/b1_within_per_day.csv,day=day 11,mse_ratio_vs_b2,253.2851565
+outputs/tables/b1_within_per_day.csv,day=day 11,within_r2,-252.3393889
+outputs/tables/b1_within_per_day.csv,day=day 11,r_pearson,-0.07792092347
+outputs/tables/b1_within_per_day.csv,day=day 11,r_spearman,0.01409532679
+outputs/tables/b1_within_per_day.csv,day=day 11,bias,-0.04689052142
+outputs/tables/bars.csv,row=0,bar1_days_met,0
+outputs/tables/bars.csv,row=0,bar2_days_met,0
+outputs/tables/bars.csv,row=0,pooled_rpd,0.8451558853
+outputs/tables/bars.csv,row=0,sel_needed_lodo,0.1750856272
+outputs/tables/h3_cube_features.csv,learner=PLSR|test=F3 vs F1|protocol=lodo,delta,-0.1019306225
+outputs/tables/h3_cube_features.csv,learner=PLSR|test=F3 vs F1|protocol=lodo,ci_low,-0.1205578353
+outputs/tables/h3_cube_features.csv,learner=PLSR|test=F3 vs F1|protocol=lodo,ci_high,-0.08316920842
+outputs/tables/h3_cube_features.csv,learner=PLSR|test=F3 vs F1|protocol=lodo,p_one_sided,9.9990001e-05
+outputs/tables/h3_cube_features.csv,learner=PLSR|test=F3 vs F1|protocol=lodo,p_holm,0.000799920008
+outputs/tables/h3_cube_features.csv,learner=PLSR|test=F3 vs F1|protocol=within,delta,0.3540062727
+outputs/tables/h3_cube_features.csv,learner=PLSR|test=F3 vs F1|protocol=within,ci_low,0.1040731452
+outputs/tables/h3_cube_features.csv,learner=PLSR|test=F3 vs F1|protocol=within,ci_high,0.6087078768
+outputs/tables/h3_cube_features.csv,learner=PLSR|test=F3 vs F1|protocol=within,p_one_sided,0.9980002
+outputs/tables/h3_cube_features.csv,learner=PLSR|test=F3 vs F1|protocol=within,p_holm,1
+outputs/tables/h3_cube_features.csv,learner=PLSR|test=F3 vs F1s|protocol=lodo,delta,-0.02868535049
+outputs/tables/h3_cube_features.csv,learner=PLSR|test=F3 vs F1s|protocol=lodo,ci_low,-0.0417247305
+outputs/tables/h3_cube_features.csv,learner=PLSR|test=F3 vs F1s|protocol=lodo,ci_high,-0.01569287063
+outputs/tables/h3_cube_features.csv,learner=PLSR|test=F3 vs F1s|protocol=lodo,p_one_sided,9.9990001e-05
+outputs/tables/h3_cube_features.csv,learner=PLSR|test=F3 vs F1s|protocol=lodo,p_holm,0.000799920008
+outputs/tables/h3_cube_features.csv,learner=PLSR|test=F3 vs F1s|protocol=within,delta,0.4212601784
+outputs/tables/h3_cube_features.csv,learner=PLSR|test=F3 vs F1s|protocol=within,ci_low,0.185913077
+outputs/tables/h3_cube_features.csv,learner=PLSR|test=F3 vs F1s|protocol=within,ci_high,0.6492823789
+outputs/tables/h3_cube_features.csv,learner=PLSR|test=F3 vs F1s|protocol=within,p_one_sided,0.99970003
+outputs/tables/h3_cube_features.csv,learner=PLSR|test=F3 vs F1s|protocol=within,p_holm,1
+outputs/tables/h3_cube_features.csv,learner=SVR|test=F3 vs F1|protocol=lodo,delta,-0.03728391436
+outputs/tables/h3_cube_features.csv,learner=SVR|test=F3 vs F1|protocol=lodo,ci_low,-0.0537029156
+outputs/tables/h3_cube_features.csv,learner=SVR|test=F3 vs F1|protocol=lodo,ci_high,-0.02052641088
+outputs/tables/h3_cube_features.csv,learner=SVR|test=F3 vs F1|protocol=lodo,p_one_sided,9.9990001e-05
+outputs/tables/h3_cube_features.csv,learner=SVR|test=F3 vs F1|protocol=lodo,p_holm,0.000799920008
+outputs/tables/h3_cube_features.csv,learner=SVR|test=F3 vs F1|protocol=within,delta,-0.1548526875
+outputs/tables/h3_cube_features.csv,learner=SVR|test=F3 vs F1|protocol=within,ci_low,-0.3801211908
+outputs/tables/h3_cube_features.csv,learner=SVR|test=F3 vs F1|protocol=within,ci_high,0.07400711397
+outputs/tables/h3_cube_features.csv,learner=SVR|test=F3 vs F1|protocol=within,p_one_sided,0.09379062094
+outputs/tables/h3_cube_features.csv,learner=SVR|test=F3 vs F1|protocol=within,p_holm,0.3751624838
+outputs/tables/h3_cube_features.csv,learner=SVR|test=F3 vs F1s|protocol=lodo,delta,-0.02287180292
+outputs/tables/h3_cube_features.csv,learner=SVR|test=F3 vs F1s|protocol=lodo,ci_low,-0.03864351377
+outputs/tables/h3_cube_features.csv,learner=SVR|test=F3 vs F1s|protocol=lodo,ci_high,-0.006656913715
+outputs/tables/h3_cube_features.csv,learner=SVR|test=F3 vs F1s|protocol=lodo,p_one_sided,0.003599640036
+outputs/tables/h3_cube_features.csv,learner=SVR|test=F3 vs F1s|protocol=lodo,p_holm,0.01799820018
+outputs/tables/h3_cube_features.csv,learner=SVR|test=F3 vs F1s|protocol=within,delta,0.03146491753
+outputs/tables/h3_cube_features.csv,learner=SVR|test=F3 vs F1s|protocol=within,ci_low,-0.171830721
+outputs/tables/h3_cube_features.csv,learner=SVR|test=F3 vs F1s|protocol=within,ci_high,0.2252040196
+outputs/tables/h3_cube_features.csv,learner=SVR|test=F3 vs F1s|protocol=within,p_one_sided,0.602839716
+outputs/tables/h3_cube_features.csv,learner=SVR|test=F3 vs F1s|protocol=within,p_holm,1
+outputs/tables/headline_lodo_per_day.csv,day=day 1,block,1
+outputs/tables/headline_lodo_per_day.csv,day=day 1,n,50
+outputs/tables/headline_lodo_per_day.csv,day=day 1,sd_day,0.008405303308
+outputs/tables/headline_lodo_per_day.csv,day=day 1,rmse,0.4404866441
+outputs/tables/headline_lodo_per_day.csv,day=day 1,bias,-0.4001604791
+outputs/tables/headline_lodo_per_day.csv,day=day 1,sep,0.1859890127
+outputs/tables/headline_lodo_per_day.csv,day=day 1,r_within,-0.1126476819
+outputs/tables/headline_lodo_per_day.csv,day=day 1,rmse_b1,0.02415180385
+outputs/tables/headline_lodo_per_day.csv,day=day 1,delta_rmse_vs_b1,0.4163348402
+outputs/tables/headline_lodo_per_day.csv,day=day 1,delta_ci_low,0.3612841877
+outputs/tables/headline_lodo_per_day.csv,day=day 1,delta_ci_high,0.4726274529
+outputs/tables/headline_lodo_per_day.csv,day=day 1,train_min,0.07058945
+outputs/tables/headline_lodo_per_day.csv,day=day 1,train_max,0.868619618
+outputs/tables/headline_lodo_per_day.csv,day=day 1,share_outside_training_range,0.56
+outputs/tables/headline_lodo_per_day.csv,day=day 3,block,2
+outputs/tables/headline_lodo_per_day.csv,day=day 3,n,50
+outputs/tables/headline_lodo_per_day.csv,day=day 3,sd_day,0.01164158453
+outputs/tables/headline_lodo_per_day.csv,day=day 3,rmse,0.2137889931
+outputs/tables/headline_lodo_per_day.csv,day=day 3,bias,0.1510988139
+outputs/tables/headline_lodo_per_day.csv,day=day 3,sep,0.1527799605
+outputs/tables/headline_lodo_per_day.csv,day=day 3,r_within,0.2268121713
+outputs/tables/headline_lodo_per_day.csv,day=day 3,rmse_b1,0.1801654816
+outputs/tables/headline_lodo_per_day.csv,day=day 3,delta_rmse_vs_b1,0.03362351154
+outputs/tables/headline_lodo_per_day.csv,day=day 3,delta_ci_low,-0.02049066953
+outputs/tables/headline_lodo_per_day.csv,day=day 3,delta_ci_high,0.08961535668
+outputs/tables/headline_lodo_per_day.csv,day=day 3,train_min,0.056475189
+outputs/tables/headline_lodo_per_day.csv,day=day 3,train_max,0.868619618
+outputs/tables/headline_lodo_per_day.csv,day=day 3,share_outside_training_range,0
+outputs/tables/headline_lodo_per_day.csv,day=day 5,block,3
+outputs/tables/headline_lodo_per_day.csv,day=day 5,n,50
+outputs/tables/headline_lodo_per_day.csv,day=day 5,sd_day,0.0294806908
+outputs/tables/headline_lodo_per_day.csv,day=day 5,rmse,0.2756294387
+outputs/tables/headline_lodo_per_day.csv,day=day 5,bias,0.19853897
+outputs/tables/headline_lodo_per_day.csv,day=day 5,sep,0.1931317222
+outputs/tables/headline_lodo_per_day.csv,day=day 5,r_within,0.3987869214
+outputs/tables/headline_lodo_per_day.csv,day=day 5,rmse_b1,0.2442790698
+outputs/tables/headline_lodo_per_day.csv,day=day 5,delta_rmse_vs_b1,0.03135036889
+outputs/tables/headline_lodo_per_day.csv,day=day 5,delta_ci_low,-0.01340138042
+outputs/tables/headline_lodo_per_day.csv,day=day 5,delta_ci_high,0.07603505553
+outputs/tables/headline_lodo_per_day.csv,day=day 5,train_min,0.056475189
+outputs/tables/headline_lodo_per_day.csv,day=day 5,train_max,0.868619618
+outputs/tables/headline_lodo_per_day.csv,day=day 5,share_outside_training_range,0
+outputs/tables/headline_lodo_per_day.csv,day=day 7,block,4
+outputs/tables/headline_lodo_per_day.csv,day=day 7,n,50
+outputs/tables/headline_lodo_per_day.csv,day=day 7,sd_day,0.08319010519
+outputs/tables/headline_lodo_per_day.csv,day=day 7,rmse,0.082643019
+outputs/tables/headline_lodo_per_day.csv,day=day 7,bias,-0.00690556737
+outputs/tables/headline_lodo_per_day.csv,day=day 7,sep,0.08319010519
+outputs/tables/headline_lodo_per_day.csv,day=day 7,r_within,nan
+outputs/tables/headline_lodo_per_day.csv,day=day 7,rmse_b1,0.3453440203
+outputs/tables/headline_lodo_per_day.csv,day=day 7,delta_rmse_vs_b1,-0.2627010013
+outputs/tables/headline_lodo_per_day.csv,day=day 7,delta_ci_low,-0.3183200132
+outputs/tables/headline_lodo_per_day.csv,day=day 7,delta_ci_high,-0.2072763676
+outputs/tables/headline_lodo_per_day.csv,day=day 7,train_min,0.056475189
+outputs/tables/headline_lodo_per_day.csv,day=day 7,train_max,0.868619618
+outputs/tables/headline_lodo_per_day.csv,day=day 7,share_outside_training_range,0
+outputs/tables/headline_lodo_per_day.csv,day=day 11,block,5
+outputs/tables/headline_lodo_per_day.csv,day=day 11,n,50
+outputs/tables/headline_lodo_per_day.csv,day=day 11,sd_day,0.008032509594
+outputs/tables/headline_lodo_per_day.csv,day=day 11,rmse,0.6147496736
+outputs/tables/headline_lodo_per_day.csv,day=day 11,bias,-0.6126676108
+outputs/tables/headline_lodo_per_day.csv,day=day 11,sep,0.05106578354
+outputs/tables/headline_lodo_per_day.csv,day=day 11,r_within,0.536316358
+outputs/tables/headline_lodo_per_day.csv,day=day 11,rmse_b1,0.6147496736
+outputs/tables/headline_lodo_per_day.csv,day=day 11,delta_rmse_vs_b1,0
+outputs/tables/headline_lodo_per_day.csv,day=day 11,delta_ci_low,0
+outputs/tables/headline_lodo_per_day.csv,day=day 11,delta_ci_high,0
+outputs/tables/headline_lodo_per_day.csv,day=day 11,train_min,0.056475189
+outputs/tables/headline_lodo_per_day.csv,day=day 11,train_max,0.630632411
+outputs/tables/headline_lodo_per_day.csv,day=day 11,share_outside_training_range,1
+outputs/tables/headline_within_per_day.csv,day=day 1,block,1
+outputs/tables/headline_within_per_day.csv,day=day 1,n,50
+outputs/tables/headline_within_per_day.csv,day=day 1,sd_day,0.008405303308
+outputs/tables/headline_within_per_day.csv,day=day 1,rmse,0.01994156338
+outputs/tables/headline_within_per_day.csv,day=day 1,rmse_b2,0.008424902116
+outputs/tables/headline_within_per_day.csv,day=day 1,mse_ratio_vs_b2,5.602587898
+outputs/tables/headline_within_per_day.csv,day=day 1,within_r2,-4.576683014
+outputs/tables/headline_within_per_day.csv,day=day 1,r_pearson,0.02399320921
+outputs/tables/headline_within_per_day.csv,day=day 1,r_spearman,-0.07515361326
+outputs/tables/headline_within_per_day.csv,day=day 1,bias,0.00211000552
+outputs/tables/headline_within_per_day.csv,day=day 3,block,2
+outputs/tables/headline_within_per_day.csv,day=day 3,n,50
+outputs/tables/headline_within_per_day.csv,day=day 3,sd_day,0.01164158453
+outputs/tables/headline_within_per_day.csv,day=day 3,rmse,0.02030360359
+outputs/tables/headline_within_per_day.csv,day=day 3,rmse_b2,0.01184269794
+outputs/tables/headline_within_per_day.csv,day=day 3,mse_ratio_vs_b2,2.939306986
+outputs/tables/headline_within_per_day.csv,day=day 3,within_r2,-1.932709321
+outputs/tables/headline_within_per_day.csv,day=day 3,r_pearson,0.1736781213
+outputs/tables/headline_within_per_day.csv,day=day 3,r_spearman,0.1268621197
+outputs/tables/headline_within_per_day.csv,day=day 3,bias,0.0007715021888
+outputs/tables/headline_within_per_day.csv,day=day 5,block,3
+outputs/tables/headline_within_per_day.csv,day=day 5,n,50
+outputs/tables/headline_within_per_day.csv,day=day 5,sd_day,0.0294806908
+outputs/tables/headline_within_per_day.csv,day=day 5,rmse,0.0242838822
+outputs/tables/headline_within_per_day.csv,day=day 5,rmse_b2,0.02996161354
+outputs/tables/headline_within_per_day.csv,day=day 5,mse_ratio_vs_b2,0.6569099482
+outputs/tables/headline_within_per_day.csv,day=day 5,within_r2,0.341591799
+outputs/tables/headline_within_per_day.csv,day=day 5,r_pearson,0.6075531665
+outputs/tables/headline_within_per_day.csv,day=day 5,r_spearman,0.6019474567
+outputs/tables/headline_within_per_day.csv,day=day 5,bias,-0.001880083169
+outputs/tables/headline_within_per_day.csv,day=day 7,block,4
+outputs/tables/headline_within_per_day.csv,day=day 7,n,50
+outputs/tables/headline_within_per_day.csv,day=day 7,sd_day,0.08319010519
+outputs/tables/headline_within_per_day.csv,day=day 7,rmse,0.07240624463
+outputs/tables/headline_within_per_day.csv,day=day 7,rmse_b2,0.08356191345
+outputs/tables/headline_within_per_day.csv,day=day 7,mse_ratio_vs_b2,0.7508190692
+outputs/tables/headline_within_per_day.csv,day=day 7,within_r2,0.2492823949
+outputs/tables/headline_within_per_day.csv,day=day 7,r_pearson,0.5128786412
+outputs/tables/headline_within_per_day.csv,day=day 7,r_spearman,0.451274848
+outputs/tables/headline_within_per_day.csv,day=day 7,bias,-0.0006896873503
+outputs/tables/headline_within_per_day.csv,day=day 11,block,5
+outputs/tables/headline_within_per_day.csv,day=day 11,n,50
+outputs/tables/headline_within_per_day.csv,day=day 11,sd_day,0.008032509594
+outputs/tables/headline_within_per_day.csv,day=day 11,rmse,0.01796815375
+outputs/tables/headline_within_per_day.csv,day=day 11,rmse_b2,0.008050156988
+outputs/tables/headline_within_per_day.csv,day=day 11,mse_ratio_vs_b2,4.981936764
+outputs/tables/headline_within_per_day.csv,day=day 11,within_r2,-3.978038901
+outputs/tables/headline_within_per_day.csv,day=day 11,r_pearson,0.1721798651
+outputs/tables/headline_within_per_day.csv,day=day 11,r_spearman,0.1394429607
+outputs/tables/headline_within_per_day.csv,day=day 11,bias,-5.059753583e-05
+outputs/tables/hypotheses_primary.csv,hypothesis=H1,delta,0.0308060816
+outputs/tables/hypotheses_primary.csv,hypothesis=H1,ci_low,0.01204416175
+outputs/tables/hypotheses_primary.csv,hypothesis=H1,ci_high,0.0499831653
+outputs/tables/hypotheses_primary.csv,hypothesis=H1,p_one_sided,0.99970003
+outputs/tables/hypotheses_primary.csv,hypothesis=H1,days_won,1
+outputs/tables/hypotheses_primary.csv,hypothesis=H1,p_holm,1
+outputs/tables/hypotheses_primary.csv,hypothesis=H2,delta,0.7400844526
+outputs/tables/hypotheses_primary.csv,hypothesis=H2,ci_low,0.5637819965
+outputs/tables/hypotheses_primary.csv,hypothesis=H2,ci_high,0.9233532704
+outputs/tables/hypotheses_primary.csv,hypothesis=H2,p_one_sided,1
+outputs/tables/hypotheses_primary.csv,hypothesis=H2,days_won,2
+outputs/tables/hypotheses_primary.csv,hypothesis=H2,p_holm,1
+outputs/tables/hypotheses_primary.csv,hypothesis=H2,mean_log_ratio_mean_of_repeats,0.7295486172
+outputs/tables/label_check.csv,day=day 1,block,1
+outputs/tables/label_check.csv,day=day 1,mean,0.0712535397
+outputs/tables/label_check.csv,day=day 1,sd,0.008405303308
+outputs/tables/label_check.csv,day=day 1,min,0.056475189
+outputs/tables/label_check.csv,day=day 1,max,0.094643512
+outputs/tables/label_check.csv,day=day 1,n_above_0_5,0
+outputs/tables/label_check.csv,day=day 3,block,2
+outputs/tables/label_check.csv,day=day 3,mean,0.09386246048
+outputs/tables/label_check.csv,day=day 3,sd,0.01164158453
+outputs/tables/label_check.csv,day=day 3,min,0.07058945
+outputs/tables/label_check.csv,day=day 3,max,0.119388379
+outputs/tables/label_check.csv,day=day 3,n_above_0_5,0
+outputs/tables/label_check.csv,day=day 5,block,3
+outputs/tables/label_check.csv,day=day 5,mean,0.1314541118
+outputs/tables/label_check.csv,day=day 5,sd,0.0294806908
+outputs/tables/label_check.csv,day=day 5,min,0.089505992
+outputs/tables/label_check.csv,day=day 5,max,0.217257002
+outputs/tables/label_check.csv,day=day 5,n_above_0_5,0
+outputs/tables/label_check.csv,day=day 7,block,4
+outputs/tables/label_check.csv,day=day 7,mean,0.2942632438
+outputs/tables/label_check.csv,day=day 7,sd,0.08319010519
+outputs/tables/label_check.csv,day=day 7,min,0.158736349
+outputs/tables/label_check.csv,day=day 7,max,0.630632411
+outputs/tables/label_check.csv,day=day 7,n_above_0_5,1
+outputs/tables/label_check.csv,day=day 11,block,5
+outputs/tables/label_check.csv,day=day 11,mean,0.8528605939
+outputs/tables/label_check.csv,day=day 11,sd,0.008032509594
+outputs/tables/label_check.csv,day=day 11,min,0.835830212
+outputs/tables/label_check.csv,day=day 11,max,0.868619618
+outputs/tables/label_check.csv,day=day 11,n_above_0_5,50
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B0-global-mean,lodo_rmse,0.3679905319
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B0-global-mean,lodo_rmse_block1,0.2719838725
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B0-global-mean,lodo_rmse_block2,0.2438678753
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B0-global-mean,lodo_rmse_block3,0.1987601274
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B0-global-mean,lodo_rmse_block4,0.082643019
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B0-global-mean,lodo_rmse_block5,0.7051970883
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B0-global-mean,lodo_times_selected,1
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B0-global-mean,within_log_mse_ratio,4.787947104
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B0-global-mean,within_r2_mean,-1175.226402
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B0-global-mean,within_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B2-within-day-mean,within_log_mse_ratio,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B2-within-day-mean,within_r2_mean,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B2-within-day-mean,within_times_selected,4
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B1-day-classifier,lodo_rmse,0.3434806626
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B1-day-classifier,lodo_rmse_block1,0.02415180385
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B1-day-classifier,lodo_rmse_block2,0.1801654816
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B1-day-classifier,lodo_rmse_block3,0.2442790698
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B1-day-classifier,lodo_rmse_block4,0.3453440203
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B1-day-classifier,lodo_rmse_block5,0.6147496736
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B1-day-classifier,lodo_times_selected,1
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B1-day-classifier,within_log_mse_ratio,2.475687259
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B1-day-classifier,within_r2_mean,-68.96442889
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B1-day-classifier,within_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B4-size-only,lodo_rmse,0.3211336069
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B4-size-only,lodo_rmse_block1,0.1547154448
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B4-size-only,lodo_rmse_block2,0.2137889931
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B4-size-only,lodo_rmse_block3,0.1118428817
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B4-size-only,lodo_rmse_block4,0.1545351369
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B4-size-only,lodo_rmse_block5,0.6400011142
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B4-size-only,lodo_times_selected,1
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B4-size-only,within_log_mse_ratio,4.301281416
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B4-size-only,within_r2_mean,-407.8163092
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B4-size-only,within_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B3-plsr-plain,lodo_rmse,0.4049943573
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B3-plsr-plain,lodo_rmse_block1,0.4404866441
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B3-plsr-plain,lodo_rmse_block2,0.2143577951
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B3-plsr-plain,lodo_rmse_block3,0.2756294387
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B3-plsr-plain,lodo_rmse_block4,0.3162567097
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B3-plsr-plain,lodo_rmse_block5,0.6357157426
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B3-plsr-plain,lodo_times_selected,2
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B3-plsr-plain,within_log_mse_ratio,3.629759441
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B3-plsr-plain,within_r2_mean,-114.3141586
+outputs/tables/leaderboard_not_for_choosing.csv,condition=B3-plsr-plain,within_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C1-plsr-prep,lodo_rmse,0.321339373
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C1-plsr-prep,lodo_rmse_block1,0.2588139239
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C1-plsr-prep,lodo_rmse_block2,0.2219381259
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C1-plsr-prep,lodo_rmse_block3,0.1319548757
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C1-plsr-prep,lodo_rmse_block4,0.2743470763
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C1-plsr-prep,lodo_rmse_block5,0.5544144449
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C1-plsr-prep,lodo_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C1-plsr-prep,within_log_mse_ratio,3.792707886
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C1-plsr-prep,within_r2_mean,-136.6021682
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C1-plsr-prep,within_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4a-vip-plsr,lodo_rmse,0.5367269527
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4a-vip-plsr,lodo_rmse_block1,0.9341540828
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4a-vip-plsr,lodo_rmse_block2,0.3189214635
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4a-vip-plsr,lodo_rmse_block3,0.2734487335
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4a-vip-plsr,lodo_rmse_block4,0.14992041
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4a-vip-plsr,lodo_rmse_block5,0.6072676669
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4a-vip-plsr,lodo_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4a-vip-plsr,within_log_mse_ratio,3.638551415
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4a-vip-plsr,within_r2_mean,-115.0874484
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4a-vip-plsr,within_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4b-ipls,lodo_rmse,0.3525195302
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4b-ipls,lodo_rmse_block1,0.2284346244
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4b-ipls,lodo_rmse_block2,0.2502353627
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4b-ipls,lodo_rmse_block3,0.3903954275
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4b-ipls,lodo_rmse_block4,0.1561865027
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4b-ipls,lodo_rmse_block5,0.5742361605
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4b-ipls,lodo_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4b-ipls,within_log_mse_ratio,4.210950045
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4b-ipls,within_r2_mean,-207.3411431
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4b-ipls,within_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C8-day-plus-residual,lodo_rmse,0.3258490488
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C8-day-plus-residual,lodo_rmse_block1,0.06833390669
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C8-day-plus-residual,lodo_rmse_block2,0.178816854
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C8-day-plus-residual,lodo_rmse_block3,0.2021268761
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C8-day-plus-residual,lodo_rmse_block4,0.3544239081
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C8-day-plus-residual,lodo_rmse_block5,0.5725132682
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C8-day-plus-residual,lodo_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C8-day-plus-residual,within_log_mse_ratio,0.8195175273
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C8-day-plus-residual,within_r2_mean,-2.549209522
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C8-day-plus-residual,within_times_selected,11
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2a-svr-linear,lodo_rmse,0.3359699229
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2a-svr-linear,lodo_rmse_block1,0.2532124616
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2a-svr-linear,lodo_rmse_block2,0.2537459605
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2a-svr-linear,lodo_rmse_block3,0.1635599034
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2a-svr-linear,lodo_rmse_block4,0.2632505549
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2a-svr-linear,lodo_rmse_block5,0.5829431238
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2a-svr-linear,lodo_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2a-svr-linear,within_log_mse_ratio,3.713781753
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2a-svr-linear,within_r2_mean,-129.5812537
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2a-svr-linear,within_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C3b-local-plsr,lodo_rmse,0.3803387489
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C3b-local-plsr,lodo_rmse_block1,0.3013712732
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C3b-local-plsr,lodo_rmse_block2,0.3309204286
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C3b-local-plsr,lodo_rmse_block3,0.2982212086
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C3b-local-plsr,lodo_rmse_block4,0.2853586607
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C3b-local-plsr,lodo_rmse_block5,0.5937923802
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C3b-local-plsr,lodo_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C3b-local-plsr,within_log_mse_ratio,3.736489485
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C3b-local-plsr,within_r2_mean,-119.1749959
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C3b-local-plsr,within_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4c-cars-plsr,lodo_rmse,0.353611776
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4c-cars-plsr,lodo_rmse_block1,0.3741613888
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4c-cars-plsr,lodo_rmse_block2,0.2599109967
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4c-cars-plsr,lodo_rmse_block3,0.1454582384
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4c-cars-plsr,lodo_rmse_block4,0.2662871654
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4c-cars-plsr,lodo_rmse_block5,0.5706040799
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4c-cars-plsr,lodo_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4c-cars-plsr,within_log_mse_ratio,3.904583914
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4c-cars-plsr,within_r2_mean,-134.1415351
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C4c-cars-plsr,within_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-plsr-F1s,lodo_rmse,0.2832551418
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-plsr-F1s,lodo_rmse_block1,0.1001543019
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-plsr-F1s,lodo_rmse_block2,0.1947039266
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-plsr-F1s,lodo_rmse_block3,0.1593330192
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-plsr-F1s,lodo_rmse_block4,0.1649909089
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-plsr-F1s,lodo_rmse_block5,0.5482862962
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-plsr-F1s,lodo_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-plsr-F1s,within_log_mse_ratio,3.337634118
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-plsr-F1s,within_r2_mean,-89.1182236
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-plsr-F1s,within_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-plsr-F3,lodo_rmse,0.2545697913
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-plsr-F3,lodo_rmse_block1,0.1089215491
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-plsr-F3,lodo_rmse_block2,0.1464022811
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-plsr-F3,lodo_rmse_block3,0.1357223134
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-plsr-F3,lodo_rmse_block4,0.1907939949
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-plsr-F3,lodo_rmse_block5,0.4857040937
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-plsr-F3,lodo_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-plsr-F3,within_log_mse_ratio,3.76245583
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-plsr-F3,within_r2_mean,-162.8926308
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-plsr-F3,within_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-svr-F1s,lodo_rmse,0.3023110895
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-svr-F1s,lodo_rmse_block1,0.1244394732
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-svr-F1s,lodo_rmse_block2,0.1784503486
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-svr-F1s,lodo_rmse_block3,0.1352401027
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-svr-F1s,lodo_rmse_block4,0.2224572014
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-svr-F1s,lodo_rmse_block5,0.5846821127
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-svr-F1s,lodo_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-svr-F1s,within_log_mse_ratio,3.406902587
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-svr-F1s,within_r2_mean,-104.9210108
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-svr-F1s,within_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-svr-F3,lodo_rmse,0.2794392866
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-svr-F3,lodo_rmse_block1,0.09403555775
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-svr-F3,lodo_rmse_block2,0.1362500201
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-svr-F3,lodo_rmse_block3,0.2315473834
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-svr-F3,lodo_rmse_block4,0.2962565688
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-svr-F3,lodo_rmse_block5,0.4707894167
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-svr-F3,lodo_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-svr-F3,within_log_mse_ratio,3.441510149
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-svr-F3,within_r2_mean,-96.29570024
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C7-svr-F3,within_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C3a-gpr,lodo_rmse,0.3428197034
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C3a-gpr,lodo_rmse_block1,0.2065689708
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C3a-gpr,lodo_rmse_block2,0.181006343
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C3a-gpr,lodo_rmse_block3,0.3044802607
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C3a-gpr,lodo_rmse_block4,0.2586134686
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C3a-gpr,lodo_rmse_block5,0.5938043061
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C3a-gpr,lodo_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C3a-gpr,within_log_mse_ratio,3.172906532
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C3a-gpr,within_r2_mean,-99.19041057
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C3a-gpr,within_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2b-svr-rbf,lodo_rmse,0.3274505321
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2b-svr-rbf,lodo_rmse_block1,0.2317255716
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2b-svr-rbf,lodo_rmse_block2,0.238207338
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2b-svr-rbf,lodo_rmse_block3,0.1667750584
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2b-svr-rbf,lodo_rmse_block4,0.1888977604
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2b-svr-rbf,lodo_rmse_block5,0.601816828
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2b-svr-rbf,lodo_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2b-svr-rbf,within_log_mse_ratio,3.376748856
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2b-svr-rbf,within_r2_mean,-91.45681344
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2b-svr-rbf,within_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C5-hgb,lodo_rmse,0.3477080983
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C5-hgb,lodo_rmse_block1,0.1739796532
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C5-hgb,lodo_rmse_block2,0.2266272154
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C5-hgb,lodo_rmse_block3,0.125202235
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C5-hgb,lodo_rmse_block4,0.365409173
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C5-hgb,lodo_rmse_block5,0.6112907086
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C5-hgb,lodo_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C5-hgb,within_log_mse_ratio,3.115466094
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C5-hgb,within_r2_mean,-163.7237145
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C5-hgb,within_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C1-plsr-prep-F1,lodo_rmse,0.3565004138
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C1-plsr-prep-F1,lodo_rmse_block1,0.2424884065
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C1-plsr-prep-F1,lodo_rmse_block2,0.3207871721
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C1-plsr-prep-F1,lodo_rmse_block3,0.3024090789
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C1-plsr-prep-F1,lodo_rmse_block4,0.2773197558
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C1-plsr-prep-F1,lodo_rmse_block5,0.5526302472
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C1-plsr-prep-F1,lodo_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C1-plsr-prep-F1,within_log_mse_ratio,3.40261804
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C1-plsr-prep-F1,within_r2_mean,-100.1328299
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C1-plsr-prep-F1,within_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2a-svr-linear-F1,lodo_rmse,0.3167232009
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2a-svr-linear-F1,lodo_rmse_block1,0.1637079323
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2a-svr-linear-F1,lodo_rmse_block2,0.219860547
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2a-svr-linear-F1,lodo_rmse_block3,0.1228302633
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2a-svr-linear-F1,lodo_rmse_block4,0.2633579635
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2a-svr-linear-F1,lodo_rmse_block5,0.5847942307
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2a-svr-linear-F1,lodo_times_selected,0
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2a-svr-linear-F1,within_log_mse_ratio,3.542734854
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2a-svr-linear-F1,within_r2_mean,-122.20473
+outputs/tables/leaderboard_not_for_choosing.csv,condition=C2a-svr-linear-F1,within_times_selected,0
+outputs/tables/literature_family.csv,hypothesis=H4|test=C2a(MSC) vs C1(SNV)|protocol=lodo,delta,-0.009549746995
+outputs/tables/literature_family.csv,hypothesis=H4|test=C2a(MSC) vs C1(SNV)|protocol=lodo,ci_low,-0.0231366839
+outputs/tables/literature_family.csv,hypothesis=H4|test=C2a(MSC) vs C1(SNV)|protocol=lodo,ci_high,0.005446867246
+outputs/tables/literature_family.csv,hypothesis=H4|test=C2a(MSC) vs C1(SNV)|protocol=lodo,p_one_sided,0.100689931
+outputs/tables/literature_family.csv,hypothesis=H4|test=C2a(MSC) vs C1(SNV)|protocol=lodo,p_holm,0.302069793
+outputs/tables/literature_family.csv,hypothesis=H5|test=best of C3a/C3b vs C1|protocol=lodo,delta,0.04213972573
+outputs/tables/literature_family.csv,hypothesis=H5|test=best of C3a/C3b vs C1|protocol=lodo,ci_low,0.02968321523
+outputs/tables/literature_family.csv,hypothesis=H5|test=best of C3a/C3b vs C1|protocol=lodo,ci_high,0.05516488078
+outputs/tables/literature_family.csv,hypothesis=H5|test=best of C3a/C3b vs C1|protocol=lodo,p_one_sided,1
+outputs/tables/literature_family.csv,hypothesis=H5|test=best of C3a/C3b vs C1|protocol=lodo,p_holm,1
+outputs/tables/literature_family.csv,hypothesis=H6|test=C4c vs C1|protocol=lodo,delta,0.03227240304
+outputs/tables/literature_family.csv,hypothesis=H6|test=C4c vs C1|protocol=lodo,ci_low,0.02455357462
+outputs/tables/literature_family.csv,hypothesis=H6|test=C4c vs C1|protocol=lodo,ci_high,0.04036236318
+outputs/tables/literature_family.csv,hypothesis=H6|test=C4c vs C1|protocol=lodo,p_one_sided,1
+outputs/tables/literature_family.csv,hypothesis=H6|test=C4c vs C1|protocol=lodo,p_holm,1
+outputs/tables/literature_family.csv,hypothesis=H4|test=C2a(MSC) vs C1(SNV)|protocol=within,delta,0.08478477977
+outputs/tables/literature_family.csv,hypothesis=H4|test=C2a(MSC) vs C1(SNV)|protocol=within,ci_low,-0.06336617383
+outputs/tables/literature_family.csv,hypothesis=H4|test=C2a(MSC) vs C1(SNV)|protocol=within,ci_high,0.2303832935
+outputs/tables/literature_family.csv,hypothesis=H4|test=C2a(MSC) vs C1(SNV)|protocol=within,p_one_sided,0.8604139586
+outputs/tables/literature_family.csv,hypothesis=H4|test=C2a(MSC) vs C1(SNV)|protocol=within,p_holm,1
+outputs/tables/literature_family.csv,hypothesis=H5|test=best of C3a/C3b vs C1|protocol=within,delta,-0.5901294365
+outputs/tables/literature_family.csv,hypothesis=H5|test=best of C3a/C3b vs C1|protocol=within,ci_low,-0.8291649314
+outputs/tables/literature_family.csv,hypothesis=H5|test=best of C3a/C3b vs C1|protocol=within,ci_high,-0.3878983533
+outputs/tables/literature_family.csv,hypothesis=H5|test=best of C3a/C3b vs C1|protocol=within,p_one_sided,9.9990001e-05
+outputs/tables/literature_family.csv,hypothesis=H5|test=best of C3a/C3b vs C1|protocol=within,p_holm,0.000299970003
+outputs/tables/literature_family.csv,hypothesis=H6|test=C4c vs C1|protocol=within,delta,0.09086547403
+outputs/tables/literature_family.csv,hypothesis=H6|test=C4c vs C1|protocol=within,ci_low,-0.01075821653
+outputs/tables/literature_family.csv,hypothesis=H6|test=C4c vs C1|protocol=within,ci_high,0.1939134498
+outputs/tables/literature_family.csv,hypothesis=H6|test=C4c vs C1|protocol=within,p_one_sided,0.9599040096
+outputs/tables/literature_family.csv,hypothesis=H6|test=C4c vs C1|protocol=within,p_holm,1
+outputs/tables/secondary_family.csv,condition=C1-plsr-prep|protocol=lodo,delta,-0.02214128965
+outputs/tables/secondary_family.csv,condition=C1-plsr-prep|protocol=lodo,ci_low,-0.03893375963
+outputs/tables/secondary_family.csv,condition=C1-plsr-prep|protocol=lodo,ci_high,-0.005527321365
+outputs/tables/secondary_family.csv,condition=C1-plsr-prep|protocol=lodo,p_one_sided,0.005299470053
+outputs/tables/secondary_family.csv,condition=C1-plsr-prep|protocol=lodo,p_holm,0.1377862214
+outputs/tables/secondary_family.csv,condition=C1-plsr-prep|protocol=within,delta,3.81768103
+outputs/tables/secondary_family.csv,condition=C1-plsr-prep|protocol=within,ci_low,3.588462162
+outputs/tables/secondary_family.csv,condition=C1-plsr-prep|protocol=within,ci_high,4.078577905
+outputs/tables/secondary_family.csv,condition=C1-plsr-prep|protocol=within,p_one_sided,1
+outputs/tables/secondary_family.csv,condition=C1-plsr-prep|protocol=within,p_holm,1
+outputs/tables/secondary_family.csv,condition=C4a-vip-plsr|protocol=lodo,delta,0.1932462901
+outputs/tables/secondary_family.csv,condition=C4a-vip-plsr|protocol=lodo,ci_low,0.1581531711
+outputs/tables/secondary_family.csv,condition=C4a-vip-plsr|protocol=lodo,ci_high,0.2341333464
+outputs/tables/secondary_family.csv,condition=C4a-vip-plsr|protocol=lodo,p_one_sided,1
+outputs/tables/secondary_family.csv,condition=C4a-vip-plsr|protocol=lodo,p_holm,1
+outputs/tables/secondary_family.csv,condition=C4a-vip-plsr|protocol=within,delta,3.644269542
+outputs/tables/secondary_family.csv,condition=C4a-vip-plsr|protocol=within,ci_low,3.414626693
+outputs/tables/secondary_family.csv,condition=C4a-vip-plsr|protocol=within,ci_high,3.909517604
+outputs/tables/secondary_family.csv,condition=C4a-vip-plsr|protocol=within,p_one_sided,1
+outputs/tables/secondary_family.csv,condition=C4a-vip-plsr|protocol=within,p_holm,1
+outputs/tables/secondary_family.csv,condition=C4b-ipls|protocol=lodo,delta,0.009038867571
+outputs/tables/secondary_family.csv,condition=C4b-ipls|protocol=lodo,ci_low,-0.008220604276
+outputs/tables/secondary_family.csv,condition=C4b-ipls|protocol=lodo,ci_high,0.02637880976
+outputs/tables/secondary_family.csv,condition=C4b-ipls|protocol=lodo,p_one_sided,0.8481151885
+outputs/tables/secondary_family.csv,condition=C4b-ipls|protocol=lodo,p_holm,1
+outputs/tables/secondary_family.csv,condition=C4b-ipls|protocol=within,delta,4.224482227
+outputs/tables/secondary_family.csv,condition=C4b-ipls|protocol=within,ci_low,4.023055497
+outputs/tables/secondary_family.csv,condition=C4b-ipls|protocol=within,ci_high,4.474573112
+outputs/tables/secondary_family.csv,condition=C4b-ipls|protocol=within,p_one_sided,1
+outputs/tables/secondary_family.csv,condition=C4b-ipls|protocol=within,p_holm,1
+outputs/tables/secondary_family.csv,condition=C8-day-plus-residual|protocol=lodo,delta,-0.01763161383
+outputs/tables/secondary_family.csv,condition=C8-day-plus-residual|protocol=lodo,ci_low,-0.02149146704
+outputs/tables/secondary_family.csv,condition=C8-day-plus-residual|protocol=lodo,ci_high,-0.01384153113
+outputs/tables/secondary_family.csv,condition=C8-day-plus-residual|protocol=lodo,p_one_sided,9.9990001e-05
+outputs/tables/secondary_family.csv,condition=C8-day-plus-residual|protocol=lodo,p_holm,0.003199680032
+outputs/tables/secondary_family.csv,condition=C8-day-plus-residual|protocol=within,delta,0.8265816781
+outputs/tables/secondary_family.csv,condition=C8-day-plus-residual|protocol=within,ci_low,0.6367954638
+outputs/tables/secondary_family.csv,condition=C8-day-plus-residual|protocol=within,ci_high,1.018104859
+outputs/tables/secondary_family.csv,condition=C8-day-plus-residual|protocol=within,p_one_sided,1
+outputs/tables/secondary_family.csv,condition=C8-day-plus-residual|protocol=within,p_holm,1
+outputs/tables/secondary_family.csv,condition=C2a-svr-linear|protocol=lodo,delta,-0.007510739709
+outputs/tables/secondary_family.csv,condition=C2a-svr-linear|protocol=lodo,ci_low,-0.02304747572
+outputs/tables/secondary_family.csv,condition=C2a-svr-linear|protocol=lodo,ci_high,0.008058324689
+outputs/tables/secondary_family.csv,condition=C2a-svr-linear|protocol=lodo,p_one_sided,0.1727827217
+outputs/tables/secondary_family.csv,condition=C2a-svr-linear|protocol=lodo,p_holm,1
+outputs/tables/secondary_family.csv,condition=C2a-svr-linear|protocol=within,delta,3.752204472
+outputs/tables/secondary_family.csv,condition=C2a-svr-linear|protocol=within,ci_low,3.513564746
+outputs/tables/secondary_family.csv,condition=C2a-svr-linear|protocol=within,ci_high,4.009870078
+outputs/tables/secondary_family.csv,condition=C2a-svr-linear|protocol=within,p_one_sided,1
+outputs/tables/secondary_family.csv,condition=C2a-svr-linear|protocol=within,p_holm,1
+outputs/tables/secondary_family.csv,condition=C3b-local-plsr|protocol=lodo,delta,0.0368580863
+outputs/tables/secondary_family.csv,condition=C3b-local-plsr|protocol=lodo,ci_low,0.01868668529
+outputs/tables/secondary_family.csv,condition=C3b-local-plsr|protocol=lodo,ci_high,0.05500769327
+outputs/tables/secondary_family.csv,condition=C3b-local-plsr|protocol=lodo,p_one_sided,0.99990001
+outputs/tables/secondary_family.csv,condition=C3b-local-plsr|protocol=lodo,p_holm,1
+outputs/tables/secondary_family.csv,condition=C3b-local-plsr|protocol=within,delta,3.768583653
+outputs/tables/secondary_family.csv,condition=C3b-local-plsr|protocol=within,ci_low,3.516579471
+outputs/tables/secondary_family.csv,condition=C3b-local-plsr|protocol=within,ci_high,4.045508226
+outputs/tables/secondary_family.csv,condition=C3b-local-plsr|protocol=within,p_one_sided,1
+outputs/tables/secondary_family.csv,condition=C3b-local-plsr|protocol=within,p_holm,1
+outputs/tables/secondary_family.csv,condition=C4c-cars-plsr|protocol=lodo,delta,0.01013111339
+outputs/tables/secondary_family.csv,condition=C4c-cars-plsr|protocol=lodo,ci_low,-0.007151019782
+outputs/tables/secondary_family.csv,condition=C4c-cars-plsr|protocol=lodo,ci_high,0.02759007189
+outputs/tables/secondary_family.csv,condition=C4c-cars-plsr|protocol=lodo,p_one_sided,0.8707129287
+outputs/tables/secondary_family.csv,condition=C4c-cars-plsr|protocol=lodo,p_holm,1
+outputs/tables/secondary_family.csv,condition=C4c-cars-plsr|protocol=within,delta,3.908546504
+outputs/tables/secondary_family.csv,condition=C4c-cars-plsr|protocol=within,ci_low,3.667825368
+outputs/tables/secondary_family.csv,condition=C4c-cars-plsr|protocol=within,ci_high,4.182423967
+outputs/tables/secondary_family.csv,condition=C4c-cars-plsr|protocol=within,p_one_sided,1
+outputs/tables/secondary_family.csv,condition=C4c-cars-plsr|protocol=within,p_holm,1
+outputs/tables/secondary_family.csv,condition=C7-plsr-F1s|protocol=lodo,delta,-0.06022552082
+outputs/tables/secondary_family.csv,condition=C7-plsr-F1s|protocol=lodo,ci_low,-0.0755455855
+outputs/tables/secondary_family.csv,condition=C7-plsr-F1s|protocol=lodo,ci_high,-0.04569716829
+outputs/tables/secondary_family.csv,condition=C7-plsr-F1s|protocol=lodo,p_one_sided,9.9990001e-05
+outputs/tables/secondary_family.csv,condition=C7-plsr-F1s|protocol=lodo,p_holm,0.003199680032
+outputs/tables/secondary_family.csv,condition=C7-plsr-F1s|protocol=within,delta,3.34283947
+outputs/tables/secondary_family.csv,condition=C7-plsr-F1s|protocol=within,ci_low,3.083633362
+outputs/tables/secondary_family.csv,condition=C7-plsr-F1s|protocol=within,ci_high,3.623144021
+outputs/tables/secondary_family.csv,condition=C7-plsr-F1s|protocol=within,p_one_sided,1
+outputs/tables/secondary_family.csv,condition=C7-plsr-F1s|protocol=within,p_holm,1
+outputs/tables/secondary_family.csv,condition=C7-plsr-F3|protocol=lodo,delta,-0.08891087131
+outputs/tables/secondary_family.csv,condition=C7-plsr-F3|protocol=lodo,ci_low,-0.1066086419
+outputs/tables/secondary_family.csv,condition=C7-plsr-F3|protocol=lodo,ci_high,-0.07142214839
+outputs/tables/secondary_family.csv,condition=C7-plsr-F3|protocol=lodo,p_one_sided,9.9990001e-05
+outputs/tables/secondary_family.csv,condition=C7-plsr-F3|protocol=lodo,p_holm,0.003199680032
+outputs/tables/secondary_family.csv,condition=C7-plsr-F3|protocol=within,delta,3.764099648
+outputs/tables/secondary_family.csv,condition=C7-plsr-F3|protocol=within,ci_low,3.530563762
+outputs/tables/secondary_family.csv,condition=C7-plsr-F3|protocol=within,ci_high,4.006355963
+outputs/tables/secondary_family.csv,condition=C7-plsr-F3|protocol=within,p_one_sided,1
+outputs/tables/secondary_family.csv,condition=C7-plsr-F3|protocol=within,p_holm,1
+outputs/tables/secondary_family.csv,condition=C7-svr-F1s|protocol=lodo,delta,-0.04116957314
+outputs/tables/secondary_family.csv,condition=C7-svr-F1s|protocol=lodo,ci_low,-0.055919538
+outputs/tables/secondary_family.csv,condition=C7-svr-F1s|protocol=lodo,ci_high,-0.02676743529
+outputs/tables/secondary_family.csv,condition=C7-svr-F1s|protocol=lodo,p_one_sided,9.9990001e-05
+outputs/tables/secondary_family.csv,condition=C7-svr-F1s|protocol=lodo,p_holm,0.003199680032
+outputs/tables/secondary_family.csv,condition=C7-svr-F1s|protocol=within,delta,3.429288701
+outputs/tables/secondary_family.csv,condition=C7-svr-F1s|protocol=within,ci_low,3.174719121
+outputs/tables/secondary_family.csv,condition=C7-svr-F1s|protocol=within,ci_high,3.693010752
+outputs/tables/secondary_family.csv,condition=C7-svr-F1s|protocol=within,p_one_sided,1
+outputs/tables/secondary_family.csv,condition=C7-svr-F1s|protocol=within,p_holm,1
+outputs/tables/secondary_family.csv,condition=C7-svr-F3|protocol=lodo,delta,-0.06404137607
+outputs/tables/secondary_family.csv,condition=C7-svr-F3|protocol=lodo,ci_low,-0.08628025281
+outputs/tables/secondary_family.csv,condition=C7-svr-F3|protocol=lodo,ci_high,-0.0420651281
+outputs/tables/secondary_family.csv,condition=C7-svr-F3|protocol=lodo,p_one_sided,9.9990001e-05
+outputs/tables/secondary_family.csv,condition=C7-svr-F3|protocol=lodo,p_holm,0.003199680032
+outputs/tables/secondary_family.csv,condition=C7-svr-F3|protocol=within,delta,3.460753619
+outputs/tables/secondary_family.csv,condition=C7-svr-F3|protocol=within,ci_low,3.215576604
+outputs/tables/secondary_family.csv,condition=C7-svr-F3|protocol=within,ci_high,3.697712768
+outputs/tables/secondary_family.csv,condition=C7-svr-F3|protocol=within,p_one_sided,1
+outputs/tables/secondary_family.csv,condition=C7-svr-F3|protocol=within,p_holm,1
+outputs/tables/secondary_family.csv,condition=C3a-gpr|protocol=lodo,delta,-0.0006609592193
+outputs/tables/secondary_family.csv,condition=C3a-gpr|protocol=lodo,ci_low,-0.01660770261
+outputs/tables/secondary_family.csv,condition=C3a-gpr|protocol=lodo,ci_high,0.01483639189
+outputs/tables/secondary_family.csv,condition=C3a-gpr|protocol=lodo,p_one_sided,0.4670532947
+outputs/tables/secondary_family.csv,condition=C3a-gpr|protocol=lodo,p_holm,1
+outputs/tables/secondary_family.csv,condition=C3a-gpr|protocol=within,delta,3.19070713
+outputs/tables/secondary_family.csv,condition=C3a-gpr|protocol=within,ci_low,2.909112465
+outputs/tables/secondary_family.csv,condition=C3a-gpr|protocol=within,ci_high,3.480147871
+outputs/tables/secondary_family.csv,condition=C3a-gpr|protocol=within,p_one_sided,1
+outputs/tables/secondary_family.csv,condition=C3a-gpr|protocol=within,p_holm,1
+outputs/tables/secondary_family.csv,condition=C2b-svr-rbf|protocol=lodo,delta,-0.0160301305
+outputs/tables/secondary_family.csv,condition=C2b-svr-rbf|protocol=lodo,ci_low,-0.03132999024
+outputs/tables/secondary_family.csv,condition=C2b-svr-rbf|protocol=lodo,ci_high,-0.001178951977
+outputs/tables/secondary_family.csv,condition=C2b-svr-rbf|protocol=lodo,p_one_sided,0.01839816018
+outputs/tables/secondary_family.csv,condition=C2b-svr-rbf|protocol=lodo,p_holm,0.4599540046
+outputs/tables/secondary_family.csv,condition=C2b-svr-rbf|protocol=within,delta,3.401677281
+outputs/tables/secondary_family.csv,condition=C2b-svr-rbf|protocol=within,ci_low,3.136818408
+outputs/tables/secondary_family.csv,condition=C2b-svr-rbf|protocol=within,ci_high,3.67109186
+outputs/tables/secondary_family.csv,condition=C2b-svr-rbf|protocol=within,p_one_sided,1
+outputs/tables/secondary_family.csv,condition=C2b-svr-rbf|protocol=within,p_holm,1
+outputs/tables/secondary_family.csv,condition=C5-hgb|protocol=lodo,delta,0.004227435724
+outputs/tables/secondary_family.csv,condition=C5-hgb|protocol=lodo,ci_low,-0.01287097978
+outputs/tables/secondary_family.csv,condition=C5-hgb|protocol=lodo,ci_high,0.0215020844
+outputs/tables/secondary_family.csv,condition=C5-hgb|protocol=lodo,p_one_sided,0.6869313069
+outputs/tables/secondary_family.csv,condition=C5-hgb|protocol=lodo,p_holm,1
+outputs/tables/secondary_family.csv,condition=C5-hgb|protocol=within,delta,3.150900948
+outputs/tables/secondary_family.csv,condition=C5-hgb|protocol=within,ci_low,2.759410177
+outputs/tables/secondary_family.csv,condition=C5-hgb|protocol=within,ci_high,3.458414664
+outputs/tables/secondary_family.csv,condition=C5-hgb|protocol=within,p_one_sided,1
+outputs/tables/secondary_family.csv,condition=C5-hgb|protocol=within,p_holm,1
+outputs/tables/secondary_family.csv,condition=C1-plsr-prep-F1|protocol=lodo,delta,0.01301975116
+outputs/tables/secondary_family.csv,condition=C1-plsr-prep-F1|protocol=lodo,ci_low,-0.007360667167
+outputs/tables/secondary_family.csv,condition=C1-plsr-prep-F1|protocol=lodo,ci_high,0.0333573209
+outputs/tables/secondary_family.csv,condition=C1-plsr-prep-F1|protocol=lodo,p_one_sided,0.8911108889
+outputs/tables/secondary_family.csv,condition=C1-plsr-prep-F1|protocol=lodo,p_holm,1
+outputs/tables/secondary_family.csv,condition=C1-plsr-prep-F1|protocol=within,delta,3.410093376
+outputs/tables/secondary_family.csv,condition=C1-plsr-prep-F1|protocol=within,ci_low,3.116033298
+outputs/tables/secondary_family.csv,condition=C1-plsr-prep-F1|protocol=within,ci_high,3.703533024
+outputs/tables/secondary_family.csv,condition=C1-plsr-prep-F1|protocol=within,p_one_sided,1
+outputs/tables/secondary_family.csv,condition=C1-plsr-prep-F1|protocol=within,p_holm,1
+outputs/tables/secondary_family.csv,condition=C2a-svr-linear-F1|protocol=lodo,delta,-0.0267574617
+outputs/tables/secondary_family.csv,condition=C2a-svr-linear-F1|protocol=lodo,ci_low,-0.04204570303
+outputs/tables/secondary_family.csv,condition=C2a-svr-linear-F1|protocol=lodo,ci_high,-0.01148813272
+outputs/tables/secondary_family.csv,condition=C2a-svr-linear-F1|protocol=lodo,p_one_sided,0.000299970003
+outputs/tables/secondary_family.csv,condition=C2a-svr-linear-F1|protocol=lodo,p_holm,0.008099190081
+outputs/tables/secondary_family.csv,condition=C2a-svr-linear-F1|protocol=within,delta,3.615606306
+outputs/tables/secondary_family.csv,condition=C2a-svr-linear-F1|protocol=within,ci_low,3.333759078
+outputs/tables/secondary_family.csv,condition=C2a-svr-linear-F1|protocol=within,ci_high,3.890447779
+outputs/tables/secondary_family.csv,condition=C2a-svr-linear-F1|protocol=within,p_one_sided,1
+outputs/tables/secondary_family.csv,condition=C2a-svr-linear-F1|protocol=within,p_holm,1
+outputs/tables/selection.csv,protocol=lodo|seed=0|fold=0,best_s,0.275446736
+outputs/tables/selection.csv,protocol=lodo|seed=0|fold=0,best_se,0.06796732598
+outputs/tables/selection.csv,protocol=lodo|seed=0|fold=0,selected_s,0.3375059724
+outputs/tables/selection.csv,protocol=lodo|seed=0|fold=1,best_s,0.2551620094
+outputs/tables/selection.csv,protocol=lodo|seed=0|fold=1,best_se,0.07294517147
+outputs/tables/selection.csv,protocol=lodo|seed=0|fold=1,selected_s,0.3021812912
+outputs/tables/selection.csv,protocol=lodo|seed=0|fold=2,best_s,0.2800384439
+outputs/tables/selection.csv,protocol=lodo|seed=0|fold=2,best_se,0.06938087515
+outputs/tables/selection.csv,protocol=lodo|seed=0|fold=2,selected_s,0.3415327948
+outputs/tables/selection.csv,protocol=lodo|seed=0|fold=3,best_s,0.35719725
+outputs/tables/selection.csv,protocol=lodo|seed=0|fold=3,best_se,0.1271237657
+outputs/tables/selection.csv,protocol=lodo|seed=0|fold=3,selected_s,0.4365873652
+outputs/tables/selection.csv,protocol=lodo|seed=0|fold=4,best_s,0.09232222628
+outputs/tables/selection.csv,protocol=lodo|seed=0|fold=4,best_se,0.02291725933
+outputs/tables/selection.csv,protocol=lodo|seed=0|fold=4,selected_s,0.1087813185
+outputs/tables/selection.csv,protocol=within|seed=0|fold=0,best_s,0.03531848972
+outputs/tables/selection.csv,protocol=within|seed=0|fold=0,best_se,0.005245269408
+outputs/tables/selection.csv,protocol=within|seed=0|fold=0,selected_s,0.03930338207
+outputs/tables/selection.csv,protocol=within|seed=0|fold=1,best_s,0.02909212421
+outputs/tables/selection.csv,protocol=within|seed=0|fold=1,best_se,0.002795451557
+outputs/tables/selection.csv,protocol=within|seed=0|fold=1,selected_s,0.02909212421
+outputs/tables/selection.csv,protocol=within|seed=0|fold=2,best_s,0.03737355801
+outputs/tables/selection.csv,protocol=within|seed=0|fold=2,best_se,0.004367039615
+outputs/tables/selection.csv,protocol=within|seed=0|fold=2,selected_s,0.03737355801
+outputs/tables/selection.csv,protocol=within|seed=0|fold=3,best_s,0.03600178914
+outputs/tables/selection.csv,protocol=within|seed=0|fold=3,best_se,0.004664623031
+outputs/tables/selection.csv,protocol=within|seed=0|fold=3,selected_s,0.03600178914
+outputs/tables/selection.csv,protocol=within|seed=0|fold=4,best_s,0.03649619801
+outputs/tables/selection.csv,protocol=within|seed=0|fold=4,best_se,0.004387083037
+outputs/tables/selection.csv,protocol=within|seed=0|fold=4,selected_s,0.03649619801
+outputs/tables/selection.csv,protocol=within|seed=1|fold=0,best_s,0.03617315797
+outputs/tables/selection.csv,protocol=within|seed=1|fold=0,best_se,0.005402466137
+outputs/tables/selection.csv,protocol=within|seed=1|fold=0,selected_s,0.03617315797
+outputs/tables/selection.csv,protocol=within|seed=1|fold=1,best_s,0.03816246609
+outputs/tables/selection.csv,protocol=within|seed=1|fold=1,best_se,0.005823825381
+outputs/tables/selection.csv,protocol=within|seed=1|fold=1,selected_s,0.04176367087
+outputs/tables/selection.csv,protocol=within|seed=1|fold=2,best_s,0.03741792297
+outputs/tables/selection.csv,protocol=within|seed=1|fold=2,best_se,0.00276120658
+outputs/tables/selection.csv,protocol=within|seed=1|fold=2,selected_s,0.03741792297
+outputs/tables/selection.csv,protocol=within|seed=1|fold=3,best_s,0.03550049392
+outputs/tables/selection.csv,protocol=within|seed=1|fold=3,best_se,0.004467872782
+outputs/tables/selection.csv,protocol=within|seed=1|fold=3,selected_s,0.03550049392
+outputs/tables/selection.csv,protocol=within|seed=1|fold=4,best_s,0.02797879414
+outputs/tables/selection.csv,protocol=within|seed=1|fold=4,best_se,0.001132780777
+outputs/tables/selection.csv,protocol=within|seed=1|fold=4,selected_s,0.02797879414
+outputs/tables/selection.csv,protocol=within|seed=2|fold=0,best_s,0.03392778543
+outputs/tables/selection.csv,protocol=within|seed=2|fold=0,best_se,0.005459309951
+outputs/tables/selection.csv,protocol=within|seed=2|fold=0,selected_s,0.03392778543
+outputs/tables/selection.csv,protocol=within|seed=2|fold=1,best_s,0.03610165426
+outputs/tables/selection.csv,protocol=within|seed=2|fold=1,best_se,0.003961801349
+outputs/tables/selection.csv,protocol=within|seed=2|fold=1,selected_s,0.03610165426
+outputs/tables/selection.csv,protocol=within|seed=2|fold=2,best_s,0.03979271498
+outputs/tables/selection.csv,protocol=within|seed=2|fold=2,best_se,0.005820035486
+outputs/tables/selection.csv,protocol=within|seed=2|fold=2,selected_s,0.04383943285
+outputs/tables/selection.csv,protocol=within|seed=2|fold=3,best_s,0.03705170979
+outputs/tables/selection.csv,protocol=within|seed=2|fold=3,best_se,0.007335521304
+outputs/tables/selection.csv,protocol=within|seed=2|fold=3,selected_s,0.04394465663
+outputs/tables/selection.csv,protocol=within|seed=2|fold=4,best_s,0.03080969164
+outputs/tables/selection.csv,protocol=within|seed=2|fold=4,best_se,0.00100153919
+outputs/tables/selection.csv,protocol=within|seed=2|fold=4,selected_s,0.03080969164

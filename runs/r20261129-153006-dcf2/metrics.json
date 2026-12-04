@@ -1,0 +1,11 @@
+{
+ "trace_C8-day-plus-residual_within_s1_maxdiff": 0.0,
+ "trace_C8-day-plus-residual_within_s2_maxdiff": 0.0,
+ "trace_B1-day-classifier_within_s1_maxdiff": 0.0,
+ "trace_B1-day-classifier_within_s2_maxdiff": 0.0,
+ "trace_C1-plsr-prep_within_s2_maxdiff": 0.0,
+ "trace_C7-plsr-F3_within_s1_maxdiff": 0.0,
+ "trace_C4c-cars-plsr_lodo_s1_maxdiff": 0.0,
+ "trace_C4c-cars-plsr_lodo_s2_maxdiff": 0.0,
+ "seconds": 81.49063205718994
+}

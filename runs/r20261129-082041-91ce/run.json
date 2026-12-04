@@ -1,0 +1,58 @@
+{
+  "id": "r20261129-082041-91ce",
+  "name": "within C2a-svr-linear-F1",
+  "group": "within-all",
+  "agent": "Research Engineer",
+  "command": ".venv/bin/python -I src/fit.py --name C2a-svr-linear-F1 --method C2a --protocol within --features F1 --seed 0,1,2",
+  "params": {
+    "features": "F1",
+    "method": "C2a",
+    "protocol": "within",
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "seed": 0,
+  "goal": "within_log_mse_ratio:min",
+  "status": "stopped",
+  "started": "2026-11-29T08:20:41.963825-06:00",
+  "ended": "2026-11-29T08:37:41.499108-06:00",
+  "wall_s": 1019.525,
+  "code": "git:2e0b91453b91+untracked:058745ba872ed7c3",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "metrics": {
+    "inner_rmse": 0.115499,
+    "outer_rmse": 0.11116
+  },
+  "curves": {
+    "inner_rmse": [
+      [
+        0,
+        0.116126
+      ],
+      [
+        1,
+        0.115499
+      ]
+    ],
+    "outer_rmse": [
+      [
+        0,
+        0.0787274
+      ],
+      [
+        1,
+        0.11116
+      ]
+    ]
+  },
+  "threads": 1,
+  "device": "mps",
+  "progress": {
+    "done": 47,
+    "total": 100,
+    "unit": "config"
+  }
+}

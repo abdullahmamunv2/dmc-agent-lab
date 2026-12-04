@@ -1,0 +1,25 @@
+Sun Nov 29 15:21:11 CST 2026
+15:21  up 20:20, 1 user, load averages: 9.38 15.02 25.80
+C7-svr-F3__within__s0.log RUN_PROGRESS 100/100 config
+C7-svr-F3__within__s1.log RUN_PROGRESS 100/100 config
+C7-svr-F3__within__s2.log RUN_PROGRESS 100/100 config
+      85
+_clean_rerun/outputs:
+analysis.json
+fetch_verification.json
+figures
+fits
+logs
+number_index.csv
+tables
+
+outputs:
+REPRODUCIBILITY-CHECK.md
+analysis.json
+analysis_metrics.json
+check
+figures
+fits
+logs
+number_index.csv
+tables

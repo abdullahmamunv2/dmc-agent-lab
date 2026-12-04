@@ -1,0 +1,31 @@
+{
+  "id": "r20261129-083048-f487",
+  "name": "clean-copy-rerun-compare",
+  "group": "reproducibility",
+  "agent": "Research Engineer",
+  "command": "set -e; rm -rf _clean_rerun; mkdir _clean_rerun; rsync -a --exclude data --exclude outputs --exclude runs --exclude .venv --exclude features --exclude _clean_rerun --exclude .git ./ _clean_rerun/; mkdir -p _clean_rerun/data; ln -s ../../data/SpectroFood_dataset.csv _clean_rerun/data/SpectroFood_dataset.csv; ln -s \"$(readlink data/cubes)\" _clean_rerun/data/cubes; cd _clean_rerun; uv venv --python 3.13.14 .venv; uv pip sync --python .venv/bin/python requirements.lock; .venv/bin/python -V; JOBS=6 ./run_all.sh fetch audit splits features fits analysis index; cd ..; while [ ! -f outputs/analysis.json ]; do sleep 30; done; sleep 90; .venv/bin/python -I src/compare.py . _clean_rerun",
+  "params": {
+    "copy": "_clean_rerun",
+    "method": "rerun-compare"
+  },
+  "seed": 0,
+  "status": "stopped",
+  "started": "2026-11-29T08:30:48.179753-06:00",
+  "ended": "2026-11-29T08:31:29.097472-06:00",
+  "wall_s": 40.917,
+  "code": "git:2e0b91453b91+untracked:8fefb6eef220213f",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "threads": 1,
+  "device": "mps",
+  "pipeline": [
+    "copy code",
+    "fresh environment",
+    "fetch+verify",
+    "audit",
+    "splits",
+    "features",
+    "fits",
+    "analysis",
+    "compare"
+  ]
+}

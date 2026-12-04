@@ -1,0 +1,10 @@
+[
+ {
+  "prep": {
+   "band_lo": 400,
+   "deriv": 0,
+   "scatter": "raw",
+   "window": 0
+  }
+ }
+]

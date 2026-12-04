@@ -1,0 +1,84 @@
+RUN_PROGRESS 1/5 config
+RUN_METRIC inner_rmse=0.119689 outer_rmse=0.0985969 step=0
+RUN_PROGRESS 2/5 config
+RUN_METRIC inner_rmse=0.120553 outer_rmse=0.118168 step=1
+RUN_PROGRESS 3/5 config
+RUN_METRIC inner_rmse=0.118426 outer_rmse=0.105587 step=2
+RUN_PROGRESS 4/5 config
+RUN_METRIC inner_rmse=0.121906 outer_rmse=0.126132 step=3
+RUN_PROGRESS 5/5 config
+RUN_METRIC inner_rmse=0.130642 outer_rmse=0.114549 step=4
+seed 0: {
+ "rmse": 0.11301732263916464,
+ "seconds": 1.2216856479644775,
+ "mean_inner_fit_seconds": 0.008885204792022705,
+ "rmse_block1": 0.11916948547906557,
+ "rmse_block2": 0.1289842629890198,
+ "rmse_block3": 0.07789110151662963,
+ "rmse_block4": 0.10187009267170088,
+ "rmse_block5": 0.12877006732173635,
+ "within_r2_block1": -201.41001641493293,
+ "within_r2_block2": -114.25162057554854,
+ "within_r2_block3": -5.963407210552036,
+ "within_r2_block4": -0.46975300148884336,
+ "within_r2_block5": -255.16222156319947,
+ "within_log_mse_ratio": 3.5857974692255916,
+ "within_r2_mean": -115.45140375314436
+}
+RUN_METRIC rmse=0.113017 within_log_mse_ratio=3.5858 step=0
+RUN_PROGRESS 1/5 config
+RUN_METRIC inner_rmse=0.124329 outer_rmse=0.0998192 step=0
+RUN_PROGRESS 2/5 config
+RUN_METRIC inner_rmse=0.133294 outer_rmse=0.126137 step=1
+RUN_PROGRESS 3/5 config
+RUN_METRIC inner_rmse=0.129908 outer_rmse=0.108394 step=2
+RUN_PROGRESS 4/5 config
+RUN_METRIC inner_rmse=0.10565 outer_rmse=0.121031 step=3
+RUN_PROGRESS 5/5 config
+RUN_METRIC inner_rmse=0.119436 outer_rmse=0.116109 step=4
+seed 1: {
+ "rmse": 0.11467654704396864,
+ "seconds": 1.3876049518585205,
+ "mean_inner_fit_seconds": 0.004800677299499512,
+ "rmse_block1": 0.11807833424021864,
+ "rmse_block2": 0.10582580706412278,
+ "rmse_block3": 0.09187852638135452,
+ "rmse_block4": 0.12239432245478703,
+ "rmse_block5": 0.13111035036466184,
+ "within_r2_block1": -189.9846910018746,
+ "within_r2_block2": -78.56053352303331,
+ "within_r2_block3": -8.721191593386907,
+ "within_r2_block4": -1.196871063652122,
+ "within_r2_block5": -261.3358459881847,
+ "within_log_mse_ratio": 3.6519358555581105,
+ "within_r2_mean": -107.95982663402633
+}
+RUN_METRIC rmse=0.114677 within_log_mse_ratio=3.65194 step=1
+RUN_PROGRESS 1/5 config
+RUN_METRIC inner_rmse=0.122128 outer_rmse=0.105711 step=0
+RUN_PROGRESS 2/5 config
+RUN_METRIC inner_rmse=0.119086 outer_rmse=0.113638 step=1
+RUN_PROGRESS 3/5 config
+RUN_METRIC inner_rmse=0.124567 outer_rmse=0.129953 step=2
+RUN_PROGRESS 4/5 config
+RUN_METRIC inner_rmse=0.119359 outer_rmse=0.11738 step=3
+RUN_PROGRESS 5/5 config
+RUN_METRIC inner_rmse=0.130471 outer_rmse=0.110383 step=4
+seed 2: {
+ "rmse": 0.11570522953639607,
+ "seconds": 1.1295480728149414,
+ "mean_inner_fit_seconds": 0.01320117712020874,
+ "rmse_block1": 0.13609870436589971,
+ "rmse_block2": 0.11106441040934469,
+ "rmse_block3": 0.08633181588533623,
+ "rmse_block4": 0.11598725889994217,
+ "rmse_block5": 0.12318325153817292,
+ "within_r2_block1": -264.4756157070775,
+ "within_r2_block2": -89.94600304746604,
+ "within_r2_block3": -6.817106901933339,
+ "within_r2_block4": -0.9033461274631538,
+ "within_r2_block5": -235.5141555048137,
+ "within_log_mse_ratio": 3.651544998557042,
+ "within_r2_mean": -119.53124545775077
+}
+RUN_METRIC rmse=0.115705 within_log_mse_ratio=3.65154 step=2

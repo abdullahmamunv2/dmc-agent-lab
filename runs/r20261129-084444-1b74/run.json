@@ -1,0 +1,16 @@
+{
+  "id": "r20261129-084444-1b74",
+  "name": "status probe",
+  "group": "scratch",
+  "agent": "Research Engineer",
+  "command": "sleep 50; date; for f in C2a-svr-linear__lodo__s0 C7-svr-F1s__lodo__s0 C2a-svr-linear__within__s0 C7-svr-F1s__within__s0; do echo $f $(grep RUN_PROGRESS outputs/logs/$f.log | tail -1); done; ls _clean_rerun/outputs/logs 2\u003e/dev/null | wc -l; tail -3 runs/r20261129-084230-b8ab/log.txt 2\u003e/dev/null",
+  "status": "failed",
+  "exit": 1,
+  "started": "2026-11-29T08:44:44.533504-06:00",
+  "ended": "2026-11-29T08:45:34.922551-06:00",
+  "wall_s": 50.388,
+  "code": "git:2e0b91453b91+untracked:744b1ea347bbab57",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "threads": 1,
+  "device": "mps"
+}

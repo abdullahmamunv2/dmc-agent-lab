@@ -1,0 +1,16 @@
+Sun Nov 29 08:37:18 CST 2026
+      70
+   17:55 .venv/bin/python -I src/fit.py --name C2a-svr-linear --method C2a --protocol lodo --features F0 --seed 0
+   17:36 .venv/bin/python -I src/fit.py --name C2a-svr-linear-F1 --method C2a --protocol lodo --features F1 --seed 0
+   17:23 .venv/bin/python -I src/fit.py --name C7-svr-F1s --method C7-SVR --protocol lodo --features F1s --seed 0
+   16:56 .venv/bin/python -I src/fit.py --name C2a-svr-linear --method C2a --protocol within --features F0 --seed 0,1,2
+   16:36 .venv/bin/python -I src/fit.py --name C2a-svr-linear-F1 --method C2a --protocol within --features F1 --seed 0,1
+   05:09 /Users/abdullahalmamun/dmc-lab-study/.venv/bin/python -I /Users/abdullahalmamun/dmc-lab-study/src/fit.py --name
+   05:09 /Users/abdullahalmamun/dmc-lab-study/.venv/bin/python -I /Users/abdullahalmamun/dmc-lab-study/src/fit.py --name
+   05:09 /Users/abdullahalmamun/dmc-lab-study/.venv/bin/python -I /Users/abdullahalmamun/dmc-lab-study/src/fit.py --name
+   05:01 /Users/abdullahalmamun/dmc-lab-study/.venv/bin/python -I /Users/abdullahalmamun/dmc-lab-study/src/fit.py --name
+   05:01 /Users/abdullahalmamun/dmc-lab-study/.venv/bin/python -I /Users/abdullahalmamun/dmc-lab-study/src/fit.py --name
+   05:01 /Users/abdullahalmamun/dmc-lab-study/.venv/bin/python -I /Users/abdullahalmamun/dmc-lab-study/src/fit.py --name
+RUN_PROGRESS 15/100 config
+/Users/abdullahalmamun/dmc-lab-study/.venv/lib/python3.13/site-packages/sklearn/svm/_base.py:337: ConvergenceWarning: Solver terminated early (max_iter=10000000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.
+  warnings.warn(

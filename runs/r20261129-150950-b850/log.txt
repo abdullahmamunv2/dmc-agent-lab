@@ -1,0 +1,36 @@
+Sun Nov 29 15:09:50 CST 2026
+15:09  up 20:09, 1 user, load averages: 38.88 51.84 42.65
+      81
+fetch_verification.json
+fits
+logs
+C2a-svr-linear-F1__lodo__s0.log RUN_PROGRESS 100/100 config
+C2a-svr-linear-F1__within__s0.log RUN_PROGRESS 100/100 config
+C2a-svr-linear-F1__within__s1.log RUN_PROGRESS 100/100 config
+C2a-svr-linear-F1__within__s2.log RUN_PROGRESS 100/100 config
+C2a-svr-linear__lodo__s0.log RUN_PROGRESS 100/100 config
+C2a-svr-linear__within__s0.log RUN_PROGRESS 100/100 config
+C2a-svr-linear__within__s1.log RUN_PROGRESS 100/100 config
+C2a-svr-linear__within__s2.log RUN_PROGRESS 100/100 config
+C2b-svr-rbf__lodo__s0.log RUN_PROGRESS 100/100 config
+C2b-svr-rbf__within__s0.log RUN_PROGRESS 100/100 config
+C2b-svr-rbf__within__s1.log RUN_PROGRESS 100/100 config
+C2b-svr-rbf__within__s2.log RUN_PROGRESS 100/100 config
+C7-svr-F1s__lodo__s0.log RUN_PROGRESS 100/100 config
+C7-svr-F1s__within__s0.log RUN_PROGRESS 100/100 config
+C7-svr-F1s__within__s1.log RUN_PROGRESS 100/100 config
+C7-svr-F1s__within__s2.log RUN_PROGRESS 100/100 config
+C7-svr-F3__lodo__s0.log RUN_PROGRESS 100/100 config
+C7-svr-F3__within__s0.log RUN_PROGRESS 28/100 config
+C7-svr-F3__within__s1.log RUN_PROGRESS 27/100 config
+C7-svr-F3__within__s2.log RUN_PROGRESS 7/100 config
+6
+analysis.json
+analysis_metrics.json
+check
+figures
+fits
+logs
+number_index.csv
+tables
+710 numbers indexed in /Users/abdullahalmamun/dmc-lab-study/outputs/number_index.csv

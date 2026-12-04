@@ -1,0 +1,17 @@
+{
+  "id": "r20261129-151220-9164",
+  "name": "status probe: processes and load",
+  "group": "scratch",
+  "agent": "Research Engineer",
+  "command": "date; uptime; ps -o pid,ppid,etime,time,pcpu,command -ax | grep -E 'dmc-lab-study|src/|run_all|clean_rerun' | grep -v grep | cut -c1-200; echo ---; ps -o pcpu,time,command -ax -r | head -15 | cut -c1-150; ls _clean_rerun/outputs/fits | wc -l",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T15:12:20.096156-06:00",
+  "ended": "2026-11-29T15:12:23.320067-06:00",
+  "wall_s": 3.223,
+  "code": "git:2e0b91453b91+untracked:64825794c8d2bc7b",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "note": "the run wrote no metrics.json, so it measured nothing the ledger can show",
+  "threads": 4,
+  "device": "mps"
+}

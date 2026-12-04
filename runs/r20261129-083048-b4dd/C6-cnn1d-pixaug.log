@@ -1,0 +1,49 @@
+*** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[MPSNDArray arrayViewWithShape:strides:]: unrecognized selector sent to instance 0x16311d840'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000181c9f2ec __exceptionPreprocess + 176
+	1   libobjc.A.dylib                     0x0000000181786788 objc_exception_throw + 60
+	2   CoreFoundation                      0x0000000181d5156c -[NSObject(NSObject) __retain_OA] + 0
+	3   CoreFoundation                      0x0000000181c08f3c ___forwarding___ + 1580
+	4   CoreFoundation                      0x0000000181c08850 _CF_forwarding_prep_0 + 96
+	5   libtorch_cpu.dylib                  0x000000031dc8b6bc _ZN2at6native3mps20getStridedMPSNDArrayERKNS_10TensorBaseEP10MPSNDArray + 924
+	6   libtorch_cpu.dylib                  0x000000031dc8b278 _ZN2at6native3mps13getMPSNDArrayERKNS_10TensorBaseEP7NSArrayIP8NSNumberES9_ + 392
+	7   libtorch_cpu.dylib                  0x000000031dd27794 ___ZN2at6nativeL19_mps_linear_nographERKNS_6TensorES3_S3_RS1__block_invoke + 212
+	8   libtorch_cpu.dylib                  0x000000031dc86884 ___ZN2at3mps26dispatch_sync_with_rethrowEPU28objcproto17OS_dispatch_queue8NSObjectU13block_pointerFvvE_block_invoke + 32
+	9   libdispatch.dylib                   0x000000018199a3e8 _dispatch_client_callout + 20
+	10  libdispatch.dylib                   0x00000001819a98d8 _dispatch_lane_barrier_sync_invoke_and_complete + 56
+	11  libtorch_cpu.dylib                  0x000000031dc85a50 _ZN2at3mps26dispatch_sync_with_rethrowEPU28objcproto17OS_dispatch_queue8NSObjectU13block_pointerFvvE + 124
+	12  libtorch_cpu.dylib                  0x000000031dd27590 _ZN2at6nativeL19_mps_linear_nographERKNS_6TensorES3_S3_RS1_ + 568
+	13  libtorch_cpu.dylib                  0x000000031dd26ab8 _ZN2at6native11_mps_linearERKNS_6TensorES3_RKNSt3__18optionalIS1_EE + 6904
+	14  libtorch_cpu.dylib                  0x000000031c625024 _ZN3c104impl28wrap_kernel_functor_unboxed_INS0_6detail24WrapFunctionIntoFunctor_INS_26CompileTimeFunctionPointerIFN2at6TensorENS_14DispatchKeySetERKS6_S9_RKNSt3__18optionalIS6_EEEXadL_ZN5torch8au	15  libtorch_cpu.dylib                  0x0000000319d64c5c _ZN2at4_ops6linear4callERKNS_6TensorES4_RKNSt3__18optionalIS2_EE + 340
+	16  libtorch_python.dylib               0x00000001463b7ef8 _ZN5torch8autogradL18THPVariable_linearEP7_objectS2_S2_ + 1452
+	17  python3.13                          0x00000001052e6750 cfunction_call + 76
+	18  python3.13                          0x000000010507f4c0 _PyEval_EvalFrameDefault + 39636
+	19  python3.13                          0x0000000105326128 method_vectorcall.llvm.14227655720999699516 + 444
+	20  python3.13                          0x0000000105082e94 _PyEval_EvalFrameDefault + 54440
+	21  python3.13                          0x0000000105326128 method_vectorcall.llvm.14227655720999699516 + 444
+	22  python3.13                          0x0000000105082e94 _PyEval_EvalFrameDefault + 54440
+	23  python3.13                          0x00000001050d7f4c _PyObject_Call_Prepend + 152
+	24  python3.13                          0x00000001050d7a30 slot_tp_call + 216
+	25  python3.13                          0x0000000105088270 _PyEval_EvalFrameDefault + 75908
+	26  python3.13                          0x0000000105326128 method_vectorcall.llvm.14227655720999699516 + 444
+	27  python3.13                          0x0000000105082e94 _PyEval_EvalFrameDefault + 54440
+	28  python3.13                          0x0000000105326128 method_vectorcall.llvm.14227655720999699516 + 444
+	29  python3.13                          0x0000000105082e94 _PyEval_EvalFrameDefault + 54440
+	30  python3.13                          0x00000001050d7f4c _PyObject_Call_Prepend + 152
+	31  python3.13                          0x00000001050d7a30 slot_tp_call + 216
+	32  python3.13                          0x000000010507f4c0 _PyEval_EvalFrameDefault + 39636
+	33  python3.13                          0x000000010517ce84 PyEval_EvalCode + 132
+	34  python3.13                          0x0000000105189c64 run_eval_code_obj + 132
+	35  python3.13                          0x0000000105188da4 run_mod.llvm.17918253900635834704 + 148
+	36  python3.13                          0x00000001050fd94c pyrun_file + 164
+	37  python3.13                          0x00000001050fb744 _PyRun_SimpleFileObject + 256
+	38  python3.13                          0x00000001050fb4bc _PyRun_AnyFileObject + 80
+	39  python3.13                          0x00000001050fb3b0 pymain_run_file_obj + 164
+	40  python3.13                          0x00000001050fb1f0 pymain_run_file + 76
+	41  python3.13                          0x000000010523f188 Py_RunMain + 972
+	42  python3.13                          0x00000001051f821c pymain_main.llvm.15045981589627109223 + 468
+	43  python3.13                          0x00000001051f803c main + 36
+	44  dyld                                0x00000001817c20e0 start + 2360
+)
+libc++abi: terminating due to uncaught exception of type NSException

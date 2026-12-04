@@ -1,0 +1,17 @@
+{
+  "id": "r20261129-074658-443b",
+  "name": "env probe",
+  "group": "scratch",
+  "agent": "Research Engineer",
+  "command": ".venv/bin/python -V; .venv/bin/python -m pip --version; uv pip list --python .venv/bin/python 2\u003e\u00261 | head -60; .venv/bin/python -c \"import torch;print('torch',torch.__version__)\" ; .venv/bin/python -c \"import skimage;print('skimage',skimage.__version__)\"; ls -la data data/cubes/ ; df -h . ; cat .gitignore; git -C . log --oneline | head; sysctl -n machdep.cpu.brand_string",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T07:46:58.961346-06:00",
+  "ended": "2026-11-29T07:46:59.272248-06:00",
+  "wall_s": 0.31,
+  "code": "git:2e0b91453b91+untracked:9cd2aadbf0b9dbac",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "note": "the run wrote no metrics.json, so it measured nothing the ledger can show",
+  "threads": 8,
+  "device": "mps"
+}

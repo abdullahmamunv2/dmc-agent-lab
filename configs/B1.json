@@ -1,0 +1,282 @@
+[
+ {
+  "clf": "lda",
+  "knn_k": 15,
+  "logreg_C": 7.257005721594282,
+  "output": "soft",
+  "pca_k": 20,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 11
+  },
+  "svc_C": 244.91024634012064
+ },
+ {
+  "clf": "svc",
+  "knn_k": 5,
+  "logreg_C": 0.3447679044520657,
+  "output": "soft",
+  "pca_k": 10,
+  "prep": {
+   "band_lo": 450,
+   "deriv": 1,
+   "scatter": "snv",
+   "window": 11
+  },
+  "svc_C": 715.5682161754861
+ },
+ {
+  "clf": "knn",
+  "knn_k": 5,
+  "logreg_C": 14.68588598920087,
+  "output": "soft",
+  "pca_k": 10,
+  "prep": {
+   "band_lo": 450,
+   "deriv": 1,
+   "scatter": "snv",
+   "window": 11
+  },
+  "svc_C": 3.7251107093913975
+ },
+ {
+  "clf": "logreg",
+  "knn_k": 5,
+  "logreg_C": 0.22365810539197561,
+  "output": "hard",
+  "pca_k": 20,
+  "prep": {
+   "band_lo": 450,
+   "deriv": 0,
+   "scatter": "snv",
+   "window": 0
+  },
+  "svc_C": 214.03233140986038
+ },
+ {
+  "clf": "knn",
+  "knn_k": 15,
+  "logreg_C": 30.20289640158668,
+  "output": "hard",
+  "pca_k": 20,
+  "prep": {
+   "band_lo": 450,
+   "deriv": 1,
+   "scatter": "snv",
+   "window": 11
+  },
+  "svc_C": 159.82437247411463
+ },
+ {
+  "clf": "logreg",
+  "knn_k": 15,
+  "logreg_C": 5.1941934527521365,
+  "output": "soft",
+  "pca_k": 3,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 0,
+   "scatter": "snv",
+   "window": 0
+  },
+  "svc_C": 0.3744666535741566
+ },
+ {
+  "clf": "svc",
+  "knn_k": 3,
+  "logreg_C": 1.2229065947034368,
+  "output": "hard",
+  "pca_k": 20,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 11
+  },
+  "svc_C": 0.5563260205698556
+ },
+ {
+  "clf": "knn",
+  "knn_k": 15,
+  "logreg_C": 0.07348546010248476,
+  "output": "hard",
+  "pca_k": 3,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 15
+  },
+  "svc_C": 29.548945587266825
+ },
+ {
+  "clf": "knn",
+  "knn_k": 3,
+  "logreg_C": 2.93586436439536,
+  "output": "soft",
+  "pca_k": 3,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "snv",
+   "window": 11
+  },
+  "svc_C": 6.30666786178003
+ },
+ {
+  "clf": "svc",
+  "knn_k": 3,
+  "logreg_C": 40.68125410377031,
+  "output": "soft",
+  "pca_k": 5,
+  "prep": {
+   "band_lo": 450,
+   "deriv": 1,
+   "scatter": "snv",
+   "window": 15
+  },
+  "svc_C": 46.458679515124714
+ },
+ {
+  "clf": "svc",
+  "knn_k": 15,
+  "logreg_C": 0.06942729492430151,
+  "output": "soft",
+  "pca_k": 3,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "msc",
+   "window": 21
+  },
+  "svc_C": 26.9974456075579
+ },
+ {
+  "clf": "lda",
+  "knn_k": 5,
+  "logreg_C": 0.014246287546874322,
+  "output": "soft",
+  "pca_k": 3,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 2,
+   "scatter": "raw",
+   "window": 11
+  },
+  "svc_C": 0.2559642090152666
+ },
+ {
+  "clf": "svc",
+  "knn_k": 3,
+  "logreg_C": 0.044181257379025486,
+  "output": "hard",
+  "pca_k": 3,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 2,
+   "scatter": "raw",
+   "window": 21
+  },
+  "svc_C": 4.544376997725272
+ },
+ {
+  "clf": "lda",
+  "knn_k": 15,
+  "logreg_C": 3.1191797630561817,
+  "output": "soft",
+  "pca_k": 5,
+  "prep": {
+   "band_lo": 450,
+   "deriv": 2,
+   "scatter": "raw",
+   "window": 11
+  },
+  "svc_C": 42.20057397195011
+ },
+ {
+  "clf": "logreg",
+  "knn_k": 5,
+  "logreg_C": 0.061140564858657986,
+  "output": "hard",
+  "pca_k": 20,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 21
+  },
+  "svc_C": 0.11331477543586006
+ },
+ {
+  "clf": "logreg",
+  "knn_k": 9,
+  "logreg_C": 4.950379839402113,
+  "output": "hard",
+  "pca_k": 5,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 11
+  },
+  "svc_C": 7.492121411354239
+ },
+ {
+  "clf": "logreg",
+  "knn_k": 3,
+  "logreg_C": 2.6265282663264307,
+  "output": "soft",
+  "pca_k": 20,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 0,
+   "scatter": "raw",
+   "window": 0
+  },
+  "svc_C": 5.84579639343348
+ },
+ {
+  "clf": "svc",
+  "knn_k": 9,
+  "logreg_C": 0.274017219957637,
+  "output": "soft",
+  "pca_k": 10,
+  "prep": {
+   "band_lo": 450,
+   "deriv": 1,
+   "scatter": "snv",
+   "window": 15
+  },
+  "svc_C": 1.8703923501768474
+ },
+ {
+  "clf": "svc",
+  "knn_k": 9,
+  "logreg_C": 0.018054687897594655,
+  "output": "hard",
+  "pca_k": 10,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 11
+  },
+  "svc_C": 288.6757117172605
+ },
+ {
+  "clf": "knn",
+  "knn_k": 15,
+  "logreg_C": 46.439957763067945,
+  "output": "hard",
+  "pca_k": 5,
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 15
+  },
+  "svc_C": 521.4165242447222
+ }
+]

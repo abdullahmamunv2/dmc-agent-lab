@@ -1,0 +1,43 @@
+done C8-day-plus-residual__within__s0 (4 s)
+RUN_PROGRESS 1/21 condition
+done C8-day-plus-residual__within__s1 (4 s)
+RUN_PROGRESS 2/21 condition
+done C8-day-plus-residual__within__s2 (4 s)
+RUN_PROGRESS 3/21 condition
+done C1-plsr-prep-F1__within__s0 (4 s)
+RUN_PROGRESS 4/21 condition
+done C1-plsr-prep-F1__within__s1 (3 s)
+RUN_PROGRESS 5/21 condition
+done C1-plsr-prep-F1__within__s2 (4 s)
+RUN_PROGRESS 6/21 condition
+done C2a-svr-linear__within__s1 (358 s)
+RUN_PROGRESS 7/21 condition
+done C2a-svr-linear__within__s2 (362 s)
+RUN_PROGRESS 8/21 condition
+done C2a-svr-linear__within__s0 (363 s)
+RUN_PROGRESS 9/21 condition
+done C2a-svr-linear-F1__within__s1 (362 s)
+RUN_PROGRESS 10/21 condition
+done C2a-svr-linear-F1__within__s0 (369 s)
+RUN_PROGRESS 11/21 condition
+done C5-hgb__within__s1 (485 s)
+RUN_PROGRESS 12/21 condition
+done C5-hgb__within__s2 (487 s)
+RUN_PROGRESS 13/21 condition
+done C5-hgb__within__s0 (490 s)
+RUN_PROGRESS 14/21 condition
+done C7-svr-F1s__within__s1 (402 s)
+RUN_PROGRESS 15/21 condition
+done C7-svr-F1s__within__s0 (408 s)
+RUN_PROGRESS 16/21 condition
+done C2a-svr-linear-F1__within__s2 (415 s)
+RUN_PROGRESS 17/21 condition
+done C7-svr-F1s__within__s2 (425 s)
+RUN_PROGRESS 18/21 condition
+done C7-svr-F3__within__s0 (12613 s)
+RUN_PROGRESS 19/21 condition
+done C7-svr-F3__within__s1 (16143 s)
+RUN_PROGRESS 20/21 condition
+done C7-svr-F3__within__s2 (16144 s)
+RUN_PROGRESS 21/21 condition
+21/21 conditions ok in 16633 s

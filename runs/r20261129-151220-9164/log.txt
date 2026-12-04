@@ -1,0 +1,26 @@
+Sun Nov 29 15:12:22 CST 2026
+15:12  up 20:11, 1 user, load averages: 24.53 39.56 39.04
+33777  1357 07:56:23   0:00.04   0.0 /bin/bash -c source /Users/abdullahalmamun/.claude/shell-snapshots/snapshot-bash-1795956218496-q60jb0.sh 2>/dev/null || true && \builtin shopt -u extglob 2>/dev/nu
+47386 33037 06:29:53   0:00.01   0.0 bash src/clean_rerun.sh
+47402 47386 06:29:51   0:00.01   0.0 bash ./run_all.sh fetch audit splits features fits analysis index
+47539 47402 06:27:15   0:00.56   0.0 .venv/bin/python -I src/run_conditions.py --wave 1 --jobs 6
+52314 47539 03:55:08   4:09.94   8.5 /Users/abdullahalmamun/dmc-lab-study/_clean_rerun/.venv/bin/python -I /Users/abdullahalmamun/dmc-lab-study/_clean_rerun/src/fit.py --name C7-svr-F3 --method C7-SVR
+52350 47539 02:55:03   3:57.17   6.9 /Users/abdullahalmamun/dmc-lab-study/_clean_rerun/.venv/bin/python -I /Users/abdullahalmamun/dmc-lab-study/_clean_rerun/src/fit.py --name C7-svr-F3 --method C7-SVR
+52752 47539    52:43   2:07.36   6.7 /Users/abdullahalmamun/dmc-lab-study/_clean_rerun/.venv/bin/python -I /Users/abdullahalmamun/dmc-lab-study/_clean_rerun/src/fit.py --name C7-svr-F3 --method C7-SVR
+---
+ %CPU      TIME COMMAND
+ 63.2  22:30.75 /Users/abdullahalmamun/localoy-dev/Localoy Studio (dev).app/Contents/Resources/bin/arm64/localoyd -home /Users/abdullahalmamun/.localo
+ 38.3   3:31.36 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.Web
+ 36.3   2:38.13 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc/Contents/MacOS/com.apple.WebKit.GPU
+ 26.7   0:03.75 /Users/abdullahalmamun/.localoy-studio/bin/ffmpeg-9.0.2-2/ffmpeg -hide_banner -nostdin -loglevel error -y -filter_threads 4 -filter_co
+ 25.4   0:02.40 /Users/abdullahalmamun/.localoy-studio/bin/ffmpeg-9.0.2-2/ffmpeg -hide_banner -nostdin -loglevel error -y -filter_threads 4 -filter_co
+ 24.8   3:57.25 /Users/abdullahalmamun/dmc-lab-study/_clean_rerun/.venv/bin/python -I /Users/abdullahalmamun/dmc-lab-study/_clean_rerun/src/fit.py --n
+ 24.0   0:02.47 /Users/abdullahalmamun/.localoy-studio/bin/ffmpeg-9.0.2-2/ffmpeg -hide_banner -nostdin -loglevel error -y -filter_threads 4 -filter_co
+ 24.0   0:03.03 /Users/abdullahalmamun/.localoy-studio/bin/ffmpeg-9.0.2-2/ffmpeg -hide_banner -nostdin -loglevel error -y -filter_threads 4 -filter_co
+ 22.5   3:22.74 /Users/abdullahalmamun/Library/Application Support/Claude/claude-code/2.1.330/4262a1273231/claude.app/Contents/MacOS/claude --output-f
+ 21.4  15:36.70 /Applications/Claude.app/Contents/Frameworks/Claude Helper (Renderer).app/Contents/MacOS/Claude Helper (Renderer) --type=renderer --us
+ 21.0  68:06.11 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+ 11.9  29:26.34 /Applications/Claude.app/Contents/Frameworks/Claude Helper.app/Contents/MacOS/Claude Helper --type=gpu-process --gpu-recent-crash-coun
+ 11.9   0:00.60 /System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices/VTDecoderXPCService.xpc/Contents/MacOS/VTDecoderXPCService
+ 10.7   8:38.32 /Applications/Claude.app/Contents/Frameworks/Claude Helper (Renderer).app/Contents/MacOS/Claude Helper (Renderer) --type=renderer --us
+      81

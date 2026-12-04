@@ -1,0 +1,17 @@
+{
+  "id": "r20261129-150950-b850",
+  "name": "status probe",
+  "group": "scratch",
+  "agent": "Research Engineer",
+  "command": "date; uptime; ls _clean_rerun/outputs/fits | wc -l; ls _clean_rerun/outputs; for f in _clean_rerun/outputs/logs/C*svr*.log; do echo $(basename $f) $(grep RUN_PROGRESS $f | tail -1); done; grep -h \"== \" runs/r20261129-084230-b8ab/log.txt 2\u003e/dev/null; cat _clean_rerun/outputs/fetch_verification.json | grep -c '\"ok\": true'; ls outputs/; cat runs/r20261129-082745-74e2/log.txt | grep -i -E \"numbers indexed|error\" | head",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T15:09:50.65376-06:00",
+  "ended": "2026-11-29T15:09:51.140446-06:00",
+  "wall_s": 0.486,
+  "code": "git:2e0b91453b91+untracked:1704cb9aa5207293",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "note": "the run wrote no metrics.json, so it measured nothing the ledger can show",
+  "threads": 4,
+  "device": "mps"
+}

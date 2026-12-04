@@ -1,0 +1,7 @@
+Sun Nov 29 08:07:52 CST 2026
+41115    04:50  97.2 289904 .venv/bin/python -I src/check.py
+-rw-r--r--   1 abdullahalmamun  staff  7385 Nov 29 08:05 C7-svr-F1s__within__s0.json
+-rw-r--r--   1 abdullahalmamun  staff  7440 Nov 29 08:05 C7-svr-F3__lodo__s0.json
+-rw-r--r--   1 abdullahalmamun  staff  7380 Nov 29 08:05 C7-svr-F3__within__s0.json
+-rw-r--r--   1 abdullahalmamun  staff  7391 Nov 29 08:04 C8-day-plus-residual__lodo__s0.json
+-rw-r--r--   1 abdullahalmamun  staff  7315 Nov 29 08:04 C8-day-plus-residual__within__s0.json

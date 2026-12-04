@@ -1,0 +1,242 @@
+[
+ {
+  "C": 15.67667719550606,
+  "epsilon": 0.013981961408994055,
+  "gamma": 0.02576638574613589,
+  "kernel": "rbf",
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 11
+  }
+ },
+ {
+  "C": 244.91024634012064,
+  "epsilon": 0.0074249082318150125,
+  "gamma": 0.0034476790445206584,
+  "kernel": "rbf",
+  "prep": {
+   "band_lo": 450,
+   "deriv": 2,
+   "scatter": "raw",
+   "window": 21
+  }
+ },
+ {
+  "C": 369.05577292137576,
+  "epsilon": 0.07780155576901421,
+  "gamma": 0.0034179529120610124,
+  "kernel": "rbf",
+  "prep": {
+   "band_lo": 400,
+   "deriv": 2,
+   "scatter": "raw",
+   "window": 11
+  }
+ },
+ {
+  "C": 177.28619337514908,
+  "epsilon": 0.002753794429736143,
+  "gamma": 0.0037251107093914,
+  "kernel": "rbf",
+  "prep": {
+   "band_lo": 450,
+   "deriv": 1,
+   "scatter": "snv",
+   "window": 15
+  }
+ },
+ {
+  "C": 0.19237305096546492,
+  "epsilon": 0.00018255254802399022,
+  "gamma": 0.00012046852412030328,
+  "kernel": "rbf",
+  "prep": {
+   "band_lo": 450,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 15
+  }
+ },
+ {
+  "C": 673.9390723749767,
+  "epsilon": 0.0002636649136037843,
+  "gamma": 0.30223797682839143,
+  "kernel": "rbf",
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 11
+  }
+ },
+ {
+  "C": 157.2657885417949,
+  "epsilon": 0.0024234724484675954,
+  "gamma": 0.13246974647468437,
+  "kernel": "rbf",
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "msc",
+   "window": 21
+  }
+ },
+ {
+  "C": 76.30106835260405,
+  "epsilon": 0.005572619319129041,
+  "gamma": 0.01410889228367581,
+  "kernel": "rbf",
+  "prep": {
+   "band_lo": 400,
+   "deriv": 0,
+   "scatter": "raw",
+   "window": 0
+  }
+ },
+ {
+  "C": 12.229065947034353,
+  "epsilon": 0.0017538232373118048,
+  "gamma": 0.0011434638743472194,
+  "kernel": "rbf",
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "snv",
+   "window": 21
+  }
+ },
+ {
+  "C": 88.64876884973127,
+  "epsilon": 0.0004463248454508343,
+  "gamma": 0.0003474343017884357,
+  "kernel": "rbf",
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 15
+  }
+ },
+ {
+  "C": 29.548945587266825,
+  "epsilon": 0.006859416411328701,
+  "gamma": 0.02935864364395359,
+  "kernel": "rbf",
+  "prep": {
+   "band_lo": 450,
+   "deriv": 0,
+   "scatter": "raw",
+   "window": 0
+  }
+ },
+ {
+  "C": 407.74993653676063,
+  "epsilon": 0.0022379478892320475,
+  "gamma": 0.028330473395339312,
+  "kernel": "rbf",
+  "prep": {
+   "band_lo": 400,
+   "deriv": 0,
+   "scatter": "snv",
+   "window": 0
+  }
+ },
+ {
+  "C": 61.73405204074311,
+  "epsilon": 0.0001515920461138471,
+  "gamma": 0.046458679515124744,
+  "kernel": "rbf",
+  "prep": {
+   "band_lo": 450,
+   "deriv": 2,
+   "scatter": "raw",
+   "window": 21
+  }
+ },
+ {
+  "C": 0.48265670146304074,
+  "epsilon": 0.0011870158031597263,
+  "gamma": 0.100633960493153,
+  "kernel": "rbf",
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 11
+  }
+ },
+ {
+  "C": 2.8499883436971563,
+  "epsilon": 0.005135589606500232,
+  "gamma": 0.005680754927416799,
+  "kernel": "rbf",
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 15
+  }
+ },
+ {
+  "C": 685.1680046789689,
+  "epsilon": 0.009085962729593791,
+  "gamma": 0.0346924918082535,
+  "kernel": "rbf",
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "msc",
+   "window": 11
+  }
+ },
+ {
+  "C": 40.966918875030906,
+  "epsilon": 0.000575274081411669,
+  "gamma": 0.007332348382056162,
+  "kernel": "rbf",
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 11
+  }
+ },
+ {
+  "C": 31.191797630561783,
+  "epsilon": 0.0010328157319309925,
+  "gamma": 0.05000452302280253,
+  "kernel": "rbf",
+  "prep": {
+   "band_lo": 450,
+   "deriv": 0,
+   "scatter": "snv",
+   "window": 0
+  }
+ },
+ {
+  "C": 0.35705227567182923,
+  "epsilon": 0.0003888186473153669,
+  "gamma": 0.0029846999797850868,
+  "kernel": "rbf",
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 21
+  }
+ },
+ {
+  "C": 0.11331477543586006,
+  "epsilon": 0.007388193931449276,
+  "gamma": 0.04950379839402111,
+  "kernel": "rbf",
+  "prep": {
+   "band_lo": 450,
+   "deriv": 0,
+   "scatter": "snv",
+   "window": 0
+  }
+ }
+]

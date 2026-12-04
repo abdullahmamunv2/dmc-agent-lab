@@ -1,0 +1,222 @@
+[
+ {
+  "C": 5.547119471592121,
+  "epsilon": 0.013981961408994055,
+  "kernel": "linear",
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 11
+  }
+ },
+ {
+  "C": 194.86241836466357,
+  "epsilon": 0.03481410351917468,
+  "kernel": "linear",
+  "prep": {
+   "band_lo": 450,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 15
+  }
+ },
+ {
+  "C": 16.961746387290972,
+  "epsilon": 0.002054762512591136,
+  "kernel": "linear",
+  "prep": {
+   "band_lo": 400,
+   "deriv": 2,
+   "scatter": "raw",
+   "window": 11
+  }
+ },
+ {
+  "C": 0.019211659757411976,
+  "epsilon": 0.0006576107192827548,
+  "kernel": "linear",
+  "prep": {
+   "band_lo": 400,
+   "deriv": 0,
+   "scatter": "snv",
+   "window": 0
+  }
+ },
+ {
+  "C": 90.91283280651459,
+  "epsilon": 0.003860866271460547,
+  "kernel": "linear",
+  "prep": {
+   "band_lo": 450,
+   "deriv": 1,
+   "scatter": "snv",
+   "window": 11
+  }
+ },
+ {
+  "C": 0.9202884691104549,
+  "epsilon": 0.03222821784787408,
+  "kernel": "linear",
+  "prep": {
+   "band_lo": 400,
+   "deriv": 2,
+   "scatter": "raw",
+   "window": 21
+  }
+ },
+ {
+  "C": 0.0272675738800873,
+  "epsilon": 0.00011498870747119459,
+  "kernel": "linear",
+  "prep": {
+   "band_lo": 450,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 15
+  }
+ },
+ {
+  "C": 610.6267064873813,
+  "epsilon": 0.0002636649136037843,
+  "kernel": "linear",
+  "prep": {
+   "band_lo": 400,
+   "deriv": 0,
+   "scatter": "raw",
+   "window": 0
+  }
+ },
+ {
+  "C": 781.7928805172353,
+  "epsilon": 0.0249732861040606,
+  "kernel": "linear",
+  "prep": {
+   "band_lo": 450,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 15
+  }
+ },
+ {
+  "C": 4.00301666160172,
+  "epsilon": 0.010880242882938464,
+  "kernel": "linear",
+  "prep": {
+   "band_lo": 400,
+   "deriv": 2,
+   "scatter": "raw",
+   "window": 15
+  }
+ },
+ {
+  "C": 15.834527427829718,
+  "epsilon": 0.00026919058249260725,
+  "kernel": "linear",
+  "prep": {
+   "band_lo": 400,
+   "deriv": 0,
+   "scatter": "raw",
+   "window": 0
+  }
+ },
+ {
+  "C": 4.0666950653938425,
+  "epsilon": 0.0017538232373118048,
+  "kernel": "linear",
+  "prep": {
+   "band_lo": 400,
+   "deriv": 1,
+   "scatter": "raw",
+   "window": 11
+  }
+ },
+ {
+  "C": 0.08544009383166001,
+  "epsilon": 0.016246302350907744,
+  "kernel": "linear",
+  "prep": {
+   "band_lo": 450,
+   "deriv": 1,
+   "scatter": "msc",
+   "window": 15
+  }
+ },
+ {
+  "C": 6.952960214898167,
+  "epsilon": 0.00011385953381489422,
+  "kernel": "linear",
+  "prep": {
+   "band_lo": 450,
+   "deriv": 2,
+   "scatter": "raw",
+   "window": 11
+  }
+ },
+ {
+  "C": 0.05602402871263746,
+  "epsilon": 0.0004644769479292791,
+  "kernel": "linear",
+  "prep": {
+   "band_lo": 450,
+   "deriv": 0,
+   "scatter": "msc",
+   "window": 0
+  }
+ },
+ {
+  "C": 523.2875384294794,
+  "epsilon": 0.011103525577197588,
+  "kernel": "linear",
+  "prep": {
+   "band_lo": 450,
+   "deriv": 1,
+   "scatter": "snv",
+   "window": 21
+  }
+ },
+ {
+  "C": 11.62297461850217,
+  "epsilon": 0.05093845279011199,
+  "kernel": "linear",
+  "prep": {
+   "band_lo": 400,
+   "deriv": 2,
+   "scatter": "raw",
+   "window": 15
+  }
+ },
+ {
+  "C": 0.020004484210638857,
+  "epsilon": 0.01000691351354558,
+  "kernel": "linear",
+  "prep": {
+   "band_lo": 450,
+   "deriv": 2,
+   "scatter": "raw",
+   "window": 21
+  }
+ },
+ {
+  "C": 0.0715398336041232,
+  "epsilon": 0.0011870158031597263,
+  "kernel": "linear",
+  "prep": {
+   "band_lo": 400,
+   "deriv": 0,
+   "scatter": "raw",
+   "window": 0
+  }
+ },
+ {
+  "C": 0.3776954513878895,
+  "epsilon": 0.0012334805700860026,
+  "kernel": "linear",
+  "prep": {
+   "band_lo": 450,
+   "deriv": 1,
+   "scatter": "snv",
+   "window": 15
+  }
+ }
+]

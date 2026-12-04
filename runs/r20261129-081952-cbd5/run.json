@@ -1,0 +1,90 @@
+{
+  "id": "r20261129-081952-cbd5",
+  "name": "C7-plsr-F3",
+  "group": "lodo-cube",
+  "agent": "Research Engineer",
+  "command": ".venv/bin/python -I src/fit.py --name C7-plsr-F3 --method C7-PLSR --protocol lodo --features F3 --seed 0",
+  "params": {
+    "features": "F3",
+    "method": "C7-PLSR",
+    "protocol": "lodo"
+  },
+  "seed": 0,
+  "goal": "rmse:min",
+  "status": "done",
+  "exit": 0,
+  "started": "2026-11-29T08:19:52.418426-06:00",
+  "ended": "2026-11-29T08:19:59.157395-06:00",
+  "wall_s": 6.738,
+  "code": "git:2e0b91453b91+untracked:5057dc3dc3cd0228",
+  "env": "c81ff71500e1a081d230ac2842707af8028abe4decc848e4357d50636fb4c811",
+  "metrics": {
+    "mean_inner_fit_seconds": 0.012146913409233094,
+    "rmse": 0.25456979130774954,
+    "rmse_block1": 0.10892154913410325,
+    "rmse_block2": 0.14640228110508796,
+    "rmse_block3": 0.13572231338091495,
+    "rmse_block4": 0.19079399487453877,
+    "rmse_block5": 0.4857040936868424,
+    "seconds": 5.4060962200164795
+  },
+  "curves": {
+    "inner_rmse": [
+      [
+        0,
+        0.275447
+      ],
+      [
+        1,
+        0.266026
+      ],
+      [
+        2,
+        0.280038
+      ],
+      [
+        3,
+        0.357197
+      ],
+      [
+        4,
+        0.0949362
+      ]
+    ],
+    "outer_rmse": [
+      [
+        0,
+        0.108922
+      ],
+      [
+        1,
+        0.146402
+      ],
+      [
+        2,
+        0.135722
+      ],
+      [
+        3,
+        0.190794
+      ],
+      [
+        4,
+        0.485704
+      ]
+    ]
+  },
+  "threads": 1,
+  "device": "mps",
+  "pipeline": [
+    "outer fold",
+    "inner tuning",
+    "refit",
+    "score"
+  ],
+  "progress": {
+    "done": 100,
+    "total": 100,
+    "unit": "config"
+  }
+}
